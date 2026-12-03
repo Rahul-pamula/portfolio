@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T20:00:21.428Z",
+  "updatedAt": "2026-12-03T23:41:14.783Z",
   "contributions": {
-    "totalLastYear": 3436,
+    "totalLastYear": 3479,
     "days": [
       {
         "date": "2025-11-30",
@@ -1465,7 +1465,7 @@
       },
       {
         "date": "2026-09-18",
-        "count": 3,
+        "count": 5,
         "level": 1
       },
       {
@@ -1840,8 +1840,13 @@
       },
       {
         "date": "2026-12-02",
-        "count": 59,
+        "count": 60,
         "level": 2
+      },
+      {
+        "date": "2026-12-03",
+        "count": 40,
+        "level": 1
       }
     ]
   },
@@ -1878,818 +1883,306 @@
     "followers": 67,
     "following": 23,
     "created_at": "2023-12-12T15:29:11Z",
-    "updated_at": "2026-12-02T15:56:34Z"
+    "updated_at": "2026-12-02T20:18:42Z"
   },
   "activityFeed": [
     {
-      "id": "22039883781",
-      "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T18:57:34Z",
+      "id": "29059460374",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T16:25:36Z",
       "payload": {
-        "action": "merged",
-        "number": 1031,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/pulls/1031",
-          "id": 5612787456,
-          "number": 1031,
-          "head": {
-            "ref": "feat/issue-1029-smart-discovery-global-repos",
-            "sha": "ac935ee17db07bb9ab43683a46ae409f0c31a988",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "052ce515b2685d0f16ef33aa889e00a722bce8e4",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
-            }
-          }
-        }
+        "repository_id": 1339909532,
+        "push_id": 52843129278,
+        "ref": "refs/heads/main",
+        "head": "cf9c8a6ff44f010ea095cb3bb05c66e848558f88",
+        "before": "305fb8fd9a106c7d998c4c225228009ed86a405b"
       }
     },
     {
-      "id": "22038522080",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T19:48:51Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1028",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1028/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1028/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1028/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1028",
-          "id": 6752147786,
-          "node_id": "I_kwDOT91lnM8AAAABknWZSg",
-          "number": 1028,
-          "title": "fix(ui): lock verified GitHub handle in Profile & Settings and hide internal Cloud Supabase URL",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T18:49:24Z",
-          "updated_at": "2026-12-02T18:51:43Z",
-          "closed_at": "2026-12-02T18:51:43Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "### Why\n- In `Identity.tsx` (Profile & Settings), `GitHub Handle` is currently editable, allowing handle spoofing. It must be locked to the verified GitHub OAuth username.\n- The page heading says `Integrations` instead of `Profile & Settings`, and `supabaseUrl` leaks the internal Cloud Supabase project URL for non-BYOB users.\n\n### Scope\n- Make GitHub Handle read-only in `Identity.tsx`, synced from `user_metadata.user_name` / `preferred_username`.\n- Rename page heading to `Profile & Settings`.\n- Only display custom Supabase URL in BYOB mode; show `Managed Cloud (RLS Protected)` otherwise.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1028/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1028/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "22037192481",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T19:40:13Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1029",
-          "id": 6752149125,
-          "node_id": "I_kwDOT91lnM8AAAABknWehQ",
-          "number": 1029,
-          "title": "feat(discovery): add Discovery Preference + Two-Stage Repo-First Search & repo diversity cap",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T18:49:28Z",
-          "updated_at": "2026-12-02T18:57:36Z",
-          "closed_at": "2026-12-02T18:57:36Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "### Why\n- Currently GitHub `/search/issues` only filters by `language:` + single level label (`good first issue` / `help wanted`) and ignores Frameworks/Domains, stars, and global orgs (since `stars:` and `topic:` do not work on `/search/issues`).\n- One repo can also fill 3–4 top cards in Discovery.\n\n### Scope\n- Add lightweight **Discovery Focus** preference (`balanced` = Active Repos / Highest Merge Rate vs `global` = High-Star 500+ ★ & Global Orgs) selectable in Onboarding and customizable (with optional custom orgs) in Profile & Settings.\n- Expand `getLabelQualifiersForLevel` to match UI copy (`Beginner`: `good first issue` / `documentation`, `Intermediate`: `help wanted` / `enhancement` / `bug`).\n- Add Two-Stage Repo-First search in `supabase/functions/search` (`/search/repositories` with `stars:`/frameworks/orgs -> `/search/issues`) enriching `repo_stars` and `repository_topics`.\n- Enforce max 2 issues per repo diversity cap in `useIssueDiscovery.ts`.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "28949347500",
+      "id": "29057979565",
       "type": "DeleteEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T16:15:29Z",
-      "payload": {
-        "ref": "feat/issue-1019-signin-byob-ux",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feat/issue-1019-signin-byob-ux",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "22035499218",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T19:29:16Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1019",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1019/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1019/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1019/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1019",
-          "id": 6749288134,
-          "node_id": "I_kwDOT91lnM8AAAABkkn2xg",
-          "number": 1019,
-          "title": "feat(ui): add /signin and /signin/onboard routes with Student-First Cloud & BYOB UX",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T16:10:23Z",
-          "updated_at": "2026-12-02T16:15:25Z",
-          "closed_at": "2026-12-02T16:15:25Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Part of Phase 1 (UI First).\n\n### Why\nContributors and students see the sign-in and onboarding flow first. We need clean, intuitive routes:\n- `/signin` (resolves to `/dev/signin` in Dev, `/signin` in Prod)\n- `/signin/onboard` (resolves to `/dev/signin/onboard` in Dev, `/signin/onboard` in Prod)\n\n### Scope\n- Add `/signin` and `/signin/onboard` routes in `apps/web/src/App.tsx` (with `/connect` -> `/signin` and `/onboarding` -> `/signin/onboard` redirects).\n- Improve `Connect.tsx` (`/signin`) with a Student-First **Cloud (1-Click GitHub Sign-In)** vs **BYOB (Bring Your Own Backend)** experience.\n- Ensure GitHub Pages SPA routing (`404.html`) works for `/dev/signin` and `/dev/signin/onboard`.\n- Verify `npm --prefix apps/web run lint && npm --prefix apps/web test && npm --prefix apps/web run build` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1019/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1019/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "22035485501",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T19:29:09Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1018",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1018/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1018/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1018/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1018",
-          "id": 6749286586,
-          "node_id": "I_kwDOT91lnM8AAAABkknwug",
-          "number": 1018,
-          "title": "feat(ui): remove Workspaces feature from web app",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T16:10:18Z",
-          "updated_at": "2026-12-02T16:13:20Z",
-          "closed_at": "2026-12-02T16:13:20Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Part of Phase 1 (UI First).\n\n### Why\nWorkspaces adds unnecessary complexity for contributors and users. Removing it keeps the UI focused on Open Source Scout's core discovery, pipeline, and MCP workflows.\n\n### Scope\n- Remove `/app/workspaces` route and `WorkspacesPage` from `apps/web/src/App.tsx` and navigation (`Layout.tsx`).\n- Remove `WorkspacesPage.tsx`, `workspacesActions.test.ts`, and any Workspaces-only components/hooks/services.\n- Ensure `npm --prefix apps/web run lint && npm --prefix apps/web test && npm --prefix apps/web run build` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1018/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1018/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "28948837133",
-      "type": "CreateEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T16:12:00Z",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T16:13:24Z",
       "payload": {
         "ref": "feat/issue-1018-remove-workspaces",
         "ref_type": "branch",
         "full_ref": "refs/heads/feat/issue-1018-remove-workspaces",
-        "master_branch": "main",
-        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
         "pusher_type": "user"
       }
     },
     {
-      "id": "22032959614",
+      "id": "29057970333",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T16:13:20Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52841463789,
+        "ref": "refs/heads/main",
+        "head": "edc877c3781312c6f425a6d8d64364289b9de2b4",
+        "before": "3d232448d9c2e6d6aa6c986ab3e05f132de77ed5"
+      }
+    },
+    {
+      "id": "29057414929",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T15:58:42Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52839394353,
+        "ref": "refs/heads/main",
+        "head": "8af44c6f332d84035e0c975c5299d36c47f83feb",
+        "before": "0ef4d0afc9c24cb255b75c3f27e0b7aa4760adac"
+      }
+    },
+    {
+      "id": "29055373410",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T15:54:34Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52838810836,
+        "ref": "refs/heads/main",
+        "head": "52682e45f1a34e3c21af09bdb491801adb1ad785",
+        "before": "cdc58714c4a026550bec701b193842091e722a9a"
+      }
+    },
+    {
+      "id": "29052482941",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T16:37:31Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52844731990,
+        "ref": "refs/heads/main",
+        "head": "deef1c69246ce0322a120acc0ff617a44e34f574",
+        "before": "cf9c8a6ff44f010ea095cb3bb05c66e848558f88"
+      }
+    },
+    {
+      "id": "29050412512",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T12:38:00Z",
+      "payload": {
+        "ref": "security/issue-1012-validation-sandbox",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/security/issue-1012-validation-sandbox",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "29047232271",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T12:16:40Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52808699733,
+        "ref": "refs/heads/main",
+        "head": "cf8b197703cae062b613f781e2aae731de89b11c",
+        "before": "cb906730247d278ab73a9aca3e138035bc879725"
+      }
+    },
+    {
+      "id": "29045767221",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T17:24:34Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52850806322,
+        "ref": "refs/heads/main",
+        "head": "0dbe1904428fe540d072a6cc1c2c8924983a8369",
+        "before": "b02ed0b28fb387e7927ed9f3117348f5ce21fdef"
+      }
+    },
+    {
+      "id": "29043946423",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T18:51:43Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52861357224,
+        "ref": "refs/heads/main",
+        "head": "052ce515b2685d0f16ef33aa889e00a722bce8e4",
+        "before": "8ac215ef1ccc97a72757c846d4f3cd8392d0aa53"
+      }
+    },
+    {
+      "id": "22174704881",
       "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T16:20:45Z",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-03T19:10:51Z",
       "payload": {
         "action": "merged",
-        "number": 1023,
+        "number": 1046,
         "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/pulls/1023",
-          "id": 5610464991,
-          "number": 1023,
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1046",
+          "id": 5633175775,
+          "number": 1046,
           "head": {
-            "ref": "feat/issue-1022-landing-ui",
-            "sha": "e44d8d8e29a819926b2d90e082f313ba705a11ca",
+            "ref": "docs/update-gitpick-preview",
+            "sha": "5ede6a57f0ecb664fdeee88cbb2c78b69a65c552",
             "repo": {
               "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
             }
           },
           "base": {
             "ref": "main",
-            "sha": "97b75f4823a7aaf5551c69f9b97fd1e501ec676e",
+            "sha": "ce0b122455e3dcaebb70b4b44d32f23afe76693e",
             "repo": {
               "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
             }
           }
         }
       }
     },
     {
-      "id": "22032388045",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T19:09:33Z",
+      "id": "22174527374",
+      "type": "PullRequestEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-03T19:09:10Z",
       "payload": {
         "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1026",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1026/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1026/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1026/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1026",
-          "id": 6750004579,
-          "node_id": "I_kwDOT91lnM8AAAABklTlYw",
-          "number": 1026,
-          "title": "feat(ui): clean Sign-In page copy and route BYOB button to step-by-step /setup guide",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
+        "number": 1046,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1046",
+          "id": 5633175775,
+          "number": 1046,
+          "head": {
+            "ref": "docs/update-gitpick-preview",
+            "sha": "5ede6a57f0ecb664fdeee88cbb2c78b69a65c552",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
           },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T16:46:11Z",
-          "updated_at": "2026-12-02T16:48:10Z",
-          "closed_at": "2026-12-02T16:48:10Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Part of Phase 1 (UI First).\n\n### Why\n- `/signin` currently shows 'Connect Backend — Link your decentralized infrastructure' even for standard GitHub OAuth sign-in.\n- Clicking **BYOB Setup** should take users to the full step-by-step BYOB setup guide (`/setup`) rather than just two bare input fields.\n\n### Scope\n- Update `Connect.tsx` (`/signin`) to show a clean **Sign in to Open Source Scout** header/card for GitHub OAuth, with a link to `/setup` for BYOB.\n- Point the **BYOB Setup** button in `Landing.tsx` to `/setup`.\n- Ensure `Setup.tsx` links cleanly back to `/signin` once configured.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1026/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1026/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
+          "base": {
+            "ref": "main",
+            "sha": "ce0b122455e3dcaebb70b4b44d32f23afe76693e",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          }
         }
       }
     },
     {
-      "id": "22031504155",
+      "id": "22172475513",
       "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T16:15:23Z",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-03T18:50:15Z",
       "payload": {
         "action": "merged",
-        "number": 1021,
+        "number": 1045,
         "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/pulls/1021",
-          "id": 5610368194,
-          "number": 1021,
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1045",
+          "id": 5632851782,
+          "number": 1045,
           "head": {
-            "ref": "feat/issue-1019-signin-byob-ux",
-            "sha": "a080e50e4e07705203e9d29e982d47373c98964f",
+            "ref": "chore/rebrand-gitpick",
+            "sha": "76cedc33ff380e8ac231f712205eb1dba93b0228",
             "repo": {
               "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
             }
           },
           "base": {
             "ref": "main",
-            "sha": "edc877c3781312c6f425a6d8d64364289b9de2b4",
+            "sha": "96c79d866bfb3aaa78bff8d51ea8ae1243829bcc",
             "repo": {
               "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
             }
           }
         }
       }
     },
     {
-      "id": "22031030443",
+      "id": "22172307689",
       "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T16:37:30Z",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-03T18:48:38Z",
+      "payload": {
+        "action": "opened",
+        "number": 1045,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1045",
+          "id": 5632851782,
+          "number": 1045,
+          "head": {
+            "ref": "chore/rebrand-gitpick",
+            "sha": "76cedc33ff380e8ac231f712205eb1dba93b0228",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "96c79d866bfb3aaa78bff8d51ea8ae1243829bcc",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "22169516466",
+      "type": "PullRequestEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-03T18:22:43Z",
       "payload": {
         "action": "merged",
-        "number": 1025,
+        "number": 1044,
         "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/pulls/1025",
-          "id": 5610749240,
-          "number": 1025,
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1044",
+          "id": 5632434178,
+          "number": 1044,
           "head": {
-            "ref": "feat/issue-1024-landing-redesign",
-            "sha": "6ac5fa0d7d18d0d85eab9bb1dc7038c153ae5c88",
+            "ref": "docs/readme-mcp-feature-section",
+            "sha": "da41d01942e33538b94af563c793a70e78b3bff8",
             "repo": {
               "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
             }
           },
           "base": {
             "ref": "main",
-            "sha": "cf9c8a6ff44f010ea095cb3bb05c66e848558f88",
+            "sha": "d47dc9db7065cbacd5164953dee4e8fdefc19be4",
             "repo": {
               "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
             }
           }
-        }
-      }
-    },
-    {
-      "id": "22030986946",
-      "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T18:56:23Z",
-      "payload": {
-        "action": "opened",
-        "number": 1031,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/pulls/1031",
-          "id": 5612787456,
-          "number": 1031,
-          "head": {
-            "ref": "feat/issue-1029-smart-discovery-global-repos",
-            "sha": "ac935ee17db07bb9ab43683a46ae409f0c31a988",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "052ce515b2685d0f16ef33aa889e00a722bce8e4",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "22030752706",
-      "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T18:51:16Z",
-      "payload": {
-        "action": "opened",
-        "number": 1030,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/pulls/1030",
-          "id": 5612717328,
-          "number": 1030,
-          "head": {
-            "ref": "fix/issue-1028-lock-github-handle",
-            "sha": "69d83e556dfd2071a6ccb7bbff85d965c70587ea",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "8ac215ef1ccc97a72757c846d4f3cd8392d0aa53",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-              "name": "Open_Source_Scout"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "22030444787",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T18:57:36Z",
-      "payload": {
-        "action": "closed",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1029",
-          "id": 6752149125,
-          "node_id": "I_kwDOT91lnM8AAAABknWehQ",
-          "number": 1029,
-          "title": "feat(discovery): add Discovery Preference + Two-Stage Repo-First Search & repo diversity cap",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T18:49:28Z",
-          "updated_at": "2026-12-02T18:57:36Z",
-          "closed_at": "2026-12-02T18:57:36Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "### Why\n- Currently GitHub `/search/issues` only filters by `language:` + single level label (`good first issue` / `help wanted`) and ignores Frameworks/Domains, stars, and global orgs (since `stars:` and `topic:` do not work on `/search/issues`).\n- One repo can also fill 3–4 top cards in Discovery.\n\n### Scope\n- Add lightweight **Discovery Focus** preference (`balanced` = Active Repos / Highest Merge Rate vs `global` = High-Star 500+ ★ & Global Orgs) selectable in Onboarding and customizable (with optional custom orgs) in Profile & Settings.\n- Expand `getLabelQualifiersForLevel` to match UI copy (`Beginner`: `good first issue` / `documentation`, `Intermediate`: `help wanted` / `enhancement` / `bug`).\n- Add Two-Stage Repo-First search in `supabase/functions/search` (`/search/repositories` with `stars:`/frameworks/orgs -> `/search/issues`) enriching `repo_stars` and `repository_topics`.\n- Enforce max 2 issues per repo diversity cap in `useIssueDiscovery.ts`.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1029/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "22030359186",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Open_Source_Scout",
-      "created_at": "2026-12-02T18:57:05Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1024",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1024/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1024/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1024/events",
-          "html_url": "https://github.com/Rahul-pamula/Open_Source_Scout/issues/1024",
-          "id": 6749797006,
-          "node_id": "I_kwDOT91lnM8AAAABklG6jg",
-          "number": 1024,
-          "title": "feat(ui): redesign Landing page for mobile, clear copy, and BYOB CTA",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-02T16:35:14Z",
-          "updated_at": "2026-12-02T16:37:31Z",
-          "closed_at": "2026-12-02T16:37:31Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Part of Phase 1 (UI First).\n\n### Scope\n- Redesign `apps/web/src/pages/Landing.tsx` with authentic, concise copy (remove AI-slop buzzwords), mobile-first responsive header/hero/buttons, and visible proof card on mobile.\n- Add an explicit **BYOB (Bring Your Own Backend)** button on the Landing page linking to `/signin?mode=byob`.\n- Support `?mode=byob` in `apps/web/src/pages/Connect.tsx` so clicking BYOB opens the custom Supabase configuration immediately.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1024/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Open_Source_Scout/issues/1024/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
         }
       }
     }
   ],
   "recentStats": {
-    "commits": 2336,
-    "prs": 605,
-    "issues": 731
+    "commits": 2352,
+    "prs": 619,
+    "issues": 732
   }
 }
