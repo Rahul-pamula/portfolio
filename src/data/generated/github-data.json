@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T23:41:14.783Z",
+  "updatedAt": "2026-12-04T12:54:19.239Z",
   "contributions": {
-    "totalLastYear": 3479,
+    "totalLastYear": 3484,
     "days": [
       {
         "date": "2025-11-30",
@@ -1845,7 +1845,12 @@
       },
       {
         "date": "2026-12-03",
-        "count": 40,
+        "count": 41,
+        "level": 1
+      },
+      {
+        "date": "2026-12-04",
+        "count": 4,
         "level": 1
       }
     ]
@@ -1887,301 +1892,201 @@
   },
   "activityFeed": [
     {
-      "id": "29059460374",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T16:25:36Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 52843129278,
-        "ref": "refs/heads/main",
-        "head": "cf9c8a6ff44f010ea095cb3bb05c66e848558f88",
-        "before": "305fb8fd9a106c7d998c4c225228009ed86a405b"
-      }
-    },
-    {
-      "id": "29057979565",
+      "id": "29114982308",
       "type": "DeleteEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T16:13:24Z",
+      "created_at": "2026-12-03T16:25:27Z",
       "payload": {
-        "ref": "feat/issue-1018-remove-workspaces",
+        "ref": "feat/redesign-profile-settings-ui",
         "ref_type": "branch",
-        "full_ref": "refs/heads/feat/issue-1018-remove-workspaces",
+        "full_ref": "refs/heads/feat/redesign-profile-settings-ui",
         "pusher_type": "user"
       }
     },
     {
-      "id": "29057970333",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T16:13:20Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 52841463789,
-        "ref": "refs/heads/main",
-        "head": "edc877c3781312c6f425a6d8d64364289b9de2b4",
-        "before": "3d232448d9c2e6d6aa6c986ab3e05f132de77ed5"
-      }
-    },
-    {
-      "id": "29057414929",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T15:58:42Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 52839394353,
-        "ref": "refs/heads/main",
-        "head": "8af44c6f332d84035e0c975c5299d36c47f83feb",
-        "before": "0ef4d0afc9c24cb255b75c3f27e0b7aa4760adac"
-      }
-    },
-    {
-      "id": "29055373410",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T15:54:34Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 52838810836,
-        "ref": "refs/heads/main",
-        "head": "52682e45f1a34e3c21af09bdb491801adb1ad785",
-        "before": "cdc58714c4a026550bec701b193842091e722a9a"
-      }
-    },
-    {
-      "id": "29052482941",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T16:37:31Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 52844731990,
-        "ref": "refs/heads/main",
-        "head": "deef1c69246ce0322a120acc0ff617a44e34f574",
-        "before": "cf9c8a6ff44f010ea095cb3bb05c66e848558f88"
-      }
-    },
-    {
-      "id": "29050412512",
+      "id": "29114255351",
       "type": "DeleteEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T12:38:00Z",
+      "created_at": "2026-12-03T16:12:56Z",
       "payload": {
-        "ref": "security/issue-1012-validation-sandbox",
+        "ref": "fix/issue-1034-enforce-min-stars",
         "ref_type": "branch",
-        "full_ref": "refs/heads/security/issue-1012-validation-sandbox",
+        "full_ref": "refs/heads/fix/issue-1034-enforce-min-stars",
         "pusher_type": "user"
       }
     },
     {
-      "id": "29047232271",
+      "id": "29114163670",
+      "type": "CreateEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-03T16:12:21Z",
+      "payload": {
+        "ref": "fix/issue-1034-enforce-min-stars",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/fix/issue-1034-enforce-min-stars",
+        "master_branch": "main",
+        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "29109918822",
       "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T12:16:40Z",
+      "created_at": "2026-12-03T15:46:25Z",
       "payload": {
         "repository_id": 1339909532,
-        "push_id": 52808699733,
+        "push_id": 53003557946,
         "ref": "refs/heads/main",
-        "head": "cf8b197703cae062b613f781e2aae731de89b11c",
-        "before": "cb906730247d278ab73a9aca3e138035bc879725"
+        "head": "5baa13462ea36cb6b8b0bf79564c9f0790d30875",
+        "before": "8b8a80c9d5eaf80c5b926e1bf102420579810145"
       }
     },
     {
-      "id": "29045767221",
+      "id": "29107360675",
+      "type": "CreateEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T18:51:13Z",
+      "payload": {
+        "ref": "fix/issue-1028-lock-github-handle",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/fix/issue-1028-lock-github-handle",
+        "master_branch": "main",
+        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "29093631587",
       "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T17:24:34Z",
+      "created_at": "2026-12-02T16:48:10Z",
       "payload": {
         "repository_id": 1339909532,
-        "push_id": 52850806322,
+        "push_id": 52846118903,
         "ref": "refs/heads/main",
-        "head": "0dbe1904428fe540d072a6cc1c2c8924983a8369",
-        "before": "b02ed0b28fb387e7927ed9f3117348f5ce21fdef"
+        "head": "37dcd530cedd7c37753dcb595bc8f555ab6b24bf",
+        "before": "3a02f777ed05fc8f40b5856ba9eaa016a457d0f0"
       }
     },
     {
-      "id": "29043946423",
+      "id": "29086545004",
       "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-02T18:51:43Z",
+      "created_at": "2026-12-02T15:55:50Z",
       "payload": {
         "repository_id": 1339909532,
-        "push_id": 52861357224,
+        "push_id": 52838990575,
         "ref": "refs/heads/main",
-        "head": "052ce515b2685d0f16ef33aa889e00a722bce8e4",
-        "before": "8ac215ef1ccc97a72757c846d4f3cd8392d0aa53"
+        "head": "97aaf84b0438060dc020cc2b6ee35a94230c135d",
+        "before": "52682e45f1a34e3c21af09bdb491801adb1ad785"
       }
     },
     {
-      "id": "22174704881",
-      "type": "PullRequestEvent",
+      "id": "29084873413",
+      "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-03T19:10:51Z",
+      "created_at": "2026-12-02T16:20:46Z",
       "payload": {
-        "action": "merged",
-        "number": 1046,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1046",
-          "id": 5633175775,
-          "number": 1046,
-          "head": {
-            "ref": "docs/update-gitpick-preview",
-            "sha": "5ede6a57f0ecb664fdeee88cbb2c78b69a65c552",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "ce0b122455e3dcaebb70b4b44d32f23afe76693e",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
+        "repository_id": 1339909532,
+        "push_id": 52842476532,
+        "ref": "refs/heads/main",
+        "head": "305fb8fd9a106c7d998c4c225228009ed86a405b",
+        "before": "97b75f4823a7aaf5551c69f9b97fd1e501ec676e"
       }
     },
     {
-      "id": "22174527374",
-      "type": "PullRequestEvent",
+      "id": "29081111131",
+      "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-03T19:09:10Z",
+      "created_at": "2026-12-02T15:56:53Z",
       "payload": {
-        "action": "opened",
-        "number": 1046,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1046",
-          "id": 5633175775,
-          "number": 1046,
-          "head": {
-            "ref": "docs/update-gitpick-preview",
-            "sha": "5ede6a57f0ecb664fdeee88cbb2c78b69a65c552",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "ce0b122455e3dcaebb70b4b44d32f23afe76693e",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
+        "repository_id": 1339909532,
+        "push_id": 52839141268,
+        "ref": "refs/heads/main",
+        "head": "0ef4d0afc9c24cb255b75c3f27e0b7aa4760adac",
+        "before": "97aaf84b0438060dc020cc2b6ee35a94230c135d"
       }
     },
     {
-      "id": "22172475513",
-      "type": "PullRequestEvent",
+      "id": "29079655850",
+      "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-03T18:50:15Z",
+      "created_at": "2026-12-02T17:51:08Z",
       "payload": {
-        "action": "merged",
-        "number": 1045,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1045",
-          "id": 5632851782,
-          "number": 1045,
-          "head": {
-            "ref": "chore/rebrand-gitpick",
-            "sha": "76cedc33ff380e8ac231f712205eb1dba93b0228",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "96c79d866bfb3aaa78bff8d51ea8ae1243829bcc",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
+        "repository_id": 1339909532,
+        "push_id": 52853958067,
+        "ref": "refs/heads/gh-pages",
+        "head": "8b98f95bb8e99e02026571b9630e4852e40e7f85",
+        "before": "2f84a045cdf894387baade6ea728764e44c10f5b"
       }
     },
     {
-      "id": "22172307689",
-      "type": "PullRequestEvent",
+      "id": "29079381504",
+      "type": "DeleteEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-03T18:48:38Z",
+      "created_at": "2026-12-02T12:21:44Z",
       "payload": {
-        "action": "opened",
-        "number": 1045,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1045",
-          "id": 5632851782,
-          "number": 1045,
-          "head": {
-            "ref": "chore/rebrand-gitpick",
-            "sha": "76cedc33ff380e8ac231f712205eb1dba93b0228",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "96c79d866bfb3aaa78bff8d51ea8ae1243829bcc",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
+        "ref": "fix/issue-1011-submit-build-gate",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/fix/issue-1011-submit-build-gate",
+        "pusher_type": "user"
       }
     },
     {
-      "id": "22169516466",
-      "type": "PullRequestEvent",
+      "id": "29079369611",
+      "type": "PushEvent",
       "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-03T18:22:43Z",
+      "created_at": "2026-12-02T12:21:39Z",
       "payload": {
-        "action": "merged",
-        "number": 1044,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1044",
-          "id": 5632434178,
-          "number": 1044,
-          "head": {
-            "ref": "docs/readme-mcp-feature-section",
-            "sha": "da41d01942e33538b94af563c793a70e78b3bff8",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "d47dc9db7065cbacd5164953dee4e8fdefc19be4",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
+        "repository_id": 1339909532,
+        "push_id": 52809336824,
+        "ref": "refs/heads/main",
+        "head": "6e9603fd780362b4c26b08428e61bc7f99837a6d",
+        "before": "cf8b197703cae062b613f781e2aae731de89b11c"
+      }
+    },
+    {
+      "id": "29078351493",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T18:57:40Z",
+      "payload": {
+        "ref": "feat/issue-1029-smart-discovery-global-repos",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feat/issue-1029-smart-discovery-global-repos",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "29076233548",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T18:12:23Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52856438619,
+        "ref": "refs/heads/main",
+        "head": "8ac215ef1ccc97a72757c846d4f3cd8392d0aa53",
+        "before": "fd6a6754d12c54390526bb9c16edcda71c65b816"
+      }
+    },
+    {
+      "id": "29075142797",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-02T17:15:06Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 52849623325,
+        "ref": "refs/heads/main",
+        "head": "b02ed0b28fb387e7927ed9f3117348f5ce21fdef",
+        "before": "e1e4fa9b23fb7d9a839420a3230c00176162091c"
       }
     }
   ],
   "recentStats": {
-    "commits": 2352,
+    "commits": 2353,
     "prs": 619,
     "issues": 732
   }
