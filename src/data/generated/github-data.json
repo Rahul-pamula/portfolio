@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T09:45:31.255Z",
+  "updatedAt": "2026-12-09T09:32:57.617Z",
   "contributions": {
-    "totalLastYear": 3534,
+    "totalLastYear": 3535,
     "days": [
       {
         "date": "2025-12-07",
@@ -1835,6 +1835,11 @@
       },
       {
         "date": "2026-12-08",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-09",
         "count": 0,
         "level": 0
       }
@@ -1876,6 +1881,537 @@
     "updated_at": "2026-12-05T09:54:47Z"
   },
   "activityFeed": [
+    {
+      "id": "22713026938",
+      "type": "IssueCommentEvent",
+      "repo": "Arize-ai/phoenix",
+      "created_at": "2026-12-08T17:25:36Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466",
+          "repository_url": "https://api.github.com/repos/Arize-ai/phoenix",
+          "labels_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466/comments",
+          "events_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466/events",
+          "html_url": "https://github.com/Arize-ai/phoenix/issues/18466",
+          "id": 6786712970,
+          "node_id": "I_kwDOIZ8Ras8AAAABlIUFig",
+          "number": 18466,
+          "title": "[BUG] Categorical code evaluators accept NaN, infinite and non-numeric scores, and a list score raises an uncaught TypeError",
+          "user": {
+            "login": "bhargavpshah98",
+            "id": 19584278,
+            "node_id": "MDQ6VXNlcjE5NTg0Mjc4",
+            "avatar_url": "https://avatars.githubusercontent.com/u/19584278?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/bhargavpshah98",
+            "html_url": "https://github.com/bhargavpshah98",
+            "followers_url": "https://api.github.com/users/bhargavpshah98/followers",
+            "following_url": "https://api.github.com/users/bhargavpshah98/following{/other_user}",
+            "gists_url": "https://api.github.com/users/bhargavpshah98/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/bhargavpshah98/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/bhargavpshah98/subscriptions",
+            "organizations_url": "https://api.github.com/users/bhargavpshah98/orgs",
+            "repos_url": "https://api.github.com/users/bhargavpshah98/repos",
+            "events_url": "https://api.github.com/users/bhargavpshah98/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/bhargavpshah98/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 4781731747,
+              "node_id": "LA_kwDOIZ8Ras8AAAABHQNvow",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/bug",
+              "name": "bug",
+              "color": "d73a4a",
+              "default": true,
+              "description": "Something isn't working",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 5977564982,
+              "node_id": "LA_kwDOIZ8Ras8AAAABZEpnNg",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/c/evals",
+              "name": "c/evals",
+              "color": "A257A1",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 6444183200,
+              "node_id": "LA_kwDOIZ8Ras8AAAABgBpuoA",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/size:S",
+              "name": "size:S",
+              "color": "77b800",
+              "default": false,
+              "description": "This PR changes 10-29 lines, ignoring generated files.",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 1,
+          "created_at": "2026-12-04T06:59:04Z",
+          "updated_at": "2026-12-08T17:25:36Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "### Bug description\n\nFor a code evaluator with a categorical output config, the `score` a user returns alongside the label isn't type-checked like it is for continuous configs:\n\n| Return value (categorical config) | Today | Continuous config does |\n| --- | --- | --- |\n| `{\"label\": \"maybe\", \"score\": float(\"nan\")}` (label has no configured score) | Score stored as `nan` | Rejects: \"Score must be a finite number\" |\n| `{\"label\": \"maybe\", \"score\": float(\"inf\")}` | Score stored as `inf` | Rejects |\n| `{\"label\": \"maybe\", \"score\": \"0.7\"}` | Score stored as the string `\"0.7\"` | Rejects: \"Expected a numeric value\" |\n| `{\"label\": \"pass\", \"score\": [1]}` (any label) | `TypeError` from `float()` | Rejects with `ValueError` |\n\nScores are typed `Optional[float]` downstream, and a GraphQL `Float` can't represent `NaN`. The `TypeError` case is worse: the caller only catches `ValueError` ([evaluators.py#L3086-L3089](https://github.com/Arize-ai/phoenix/blob/68a6c6bc249bf5ac4ea5ec0938088f53d31f434c/src/phoenix/server/api/evaluators.py#L3086-L3089)), so it escapes `evaluate()` instead of becoming an error result for that output.\n\n### Cause\n\n[`_validate_triple_categorical`](https://github.com/Arize-ai/phoenix/blob/68a6c6bc249bf5ac4ea5ec0938088f53d31f434c/src/phoenix/server/api/coerce_output.py#L112-L127) rejects a bool score and calls `float()` on anything else. When the label has no configured score, it returns the **raw** `triple.score` rather than the converted value, with no finiteness check. `float()` on a list or dict raises `TypeError`, not `ValueError`.\n\n### Proposed fix\n\nApply the continuous path's checks to a user-supplied categorical score: it must be an `int` or `float` (not bool), and finite. Return the converted float when the label has no configured score. Every bad score then raises a `ValueError` naming the problem. I have the fix with tests and a one-line docs note ready.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466/reactions",
+            "total_count": 1,
+            "+1": 1,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/comments/7525149807",
+          "html_url": "https://github.com/Arize-ai/phoenix/issues/18466#issuecomment-7525149807",
+          "issue_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18466",
+          "id": 7525149807,
+          "node_id": "IC_kwDOIZ8Ras8AAAABwIisbw",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-08T17:25:36Z",
+          "updated_at": "2026-12-08T17:25:36Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:cb03265a64da0449fef19fdcfd62f86bfd2f81182c310e90a3bd5c4307922a7a -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/comments/7525149807/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
+    {
+      "id": "22699317950",
+      "type": "IssueCommentEvent",
+      "repo": "oceanbase/powercontext",
+      "created_at": "2026-12-08T15:31:08Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143",
+          "repository_url": "https://api.github.com/repos/oceanbase/powercontext",
+          "labels_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143/labels{/name}",
+          "comments_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143/comments",
+          "events_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143/events",
+          "html_url": "https://github.com/oceanbase/powercontext/issues/3143",
+          "id": 6868084888,
+          "node_id": "I_kwDOQSidPs8AAAABmV6omA",
+          "number": 3143,
+          "title": "feat: support OceanSeek as a PowerContext Server database backend",
+          "user": {
+            "login": "Zxf-xufeng",
+            "id": 110882560,
+            "node_id": "U_kgDOBpvvAA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/110882560?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Zxf-xufeng",
+            "html_url": "https://github.com/Zxf-xufeng",
+            "followers_url": "https://api.github.com/users/Zxf-xufeng/followers",
+            "following_url": "https://api.github.com/users/Zxf-xufeng/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Zxf-xufeng/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Zxf-xufeng/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Zxf-xufeng/subscriptions",
+            "organizations_url": "https://api.github.com/users/Zxf-xufeng/orgs",
+            "repos_url": "https://api.github.com/users/Zxf-xufeng/repos",
+            "events_url": "https://api.github.com/users/Zxf-xufeng/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Zxf-xufeng/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 9616213907,
+              "node_id": "LA_kwDOQSidPs8AAAACPSvHkw",
+              "url": "https://api.github.com/repos/oceanbase/powercontext/labels/enhancement",
+              "name": "enhancement",
+              "color": "a2eeef",
+              "default": true,
+              "description": "New feature or request",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13309269039,
+              "node_id": "LA_kwDOQSidPs8AAAADGUtULw",
+              "url": "https://api.github.com/repos/oceanbase/powercontext/labels/module:core",
+              "name": "module:core",
+              "color": "5319E7",
+              "default": false,
+              "description": "Core: PR changes under src/",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "Rahul-pamula",
+              "id": 153642358,
+              "node_id": "U_kgDOCShldg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Rahul-pamula",
+              "html_url": "https://github.com/Rahul-pamula",
+              "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+              "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+              "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+              "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+              "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 2,
+          "created_at": "2026-12-08T10:05:03Z",
+          "updated_at": "2026-12-09T08:58:54Z",
+          "closed_at": null,
+          "assignee": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "### Feature description\n\nSupport OceanSeek as a PowerContext Server database backend, starting with OceanSeek 4.6.3.0 in MySQL mode. Operators should be able to initialize a database, run the Server, and determine whether their deployment can use a fork-based backup before a managed migration.\n\n### Problem and proposed solution\n\nOn PowerContext 1.6.2 and OceanSeek 4.6.3.0, Server initialization, memory writes and revision reads, full-text and vector search, and MCP access worked against a real tenant. Two gaps remain:\n\n1. **Backup capability detection.** The tenant reports `5.7.25-OceanSeek-v4.6.3.0` from `SELECT VERSION()`. An independent SQL check copied a table using `FORK TABLE`: after the original value changed from 42 to 43, the copy still contained 42. Against the same tenant, `ForkBackupProvider.capabilities()` returned `product=\"unknown\"` and `available=false`. Recognize supported OceanSeek builds and verify the complete backup and restore path before enabling it.\n2. **Release test coverage.** Two atomic-memory snapshot tests and three metrics tests stopped during setup because their engine checks did not recognize OceanSeek. All five passed against the same tenant when only the test setup was adjusted to recognize that exact build.\n\n### Acceptance criteria\n\n- [ ] Identify the tested OceanSeek product and version correctly. Keep the existing privilege, object-type, version, and recovery checks. Report why fork backup is unavailable when a prerequisite is missing.\n- [ ] Exercise a managed migration on a populated OceanSeek database. Create a fork backup, restore it, and verify the pre-migration data through PowerContext, including an exact artifact revision read.\n- [ ] Run the two snapshot tests and three metrics tests against a real OceanSeek tenant in CI with their existing business assertions. Include a fresh-install smoke test covering write, read, search, and MCP access.\n- [ ] Document the verified version range, MySQL tenant mode, required grants, and backup/restore limitations so operators can tell whether their deployment is supported.\n\n### Additional context\n\nThe observed behavior is from the [PowerContext 1.6.2 release](https://github.com/oceanbase/powercontext/releases/tag/powercontext-v1.6.2). Relevant code includes the [fork backup provider](https://github.com/oceanbase/powercontext/blob/powercontext-v1.6.2/src/powercontext/builtin/persistence/migrations/backup.py), the [database test fixtures](https://github.com/oceanbase/powercontext/blob/powercontext-v1.6.2/tests/e2e/conftest.py), and the [metrics acceptance tests](https://github.com/oceanbase/powercontext/blob/powercontext-v1.6.2/tests/e2e/test_server_metrics_oceanbase.py).\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/oceanbase/powercontext/issues/comments/7521877025",
+          "html_url": "https://github.com/oceanbase/powercontext/issues/3143#issuecomment-7521877025",
+          "issue_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3143",
+          "id": 7521877025,
+          "node_id": "IC_kwDOQSidPs8AAAABwFa8IQ",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-08T15:31:08Z",
+          "updated_at": "2026-12-08T15:31:08Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:b7357c1dc2515060a0727903893d2045de542710af0b8eac8532e3109d1288ad -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/oceanbase/powercontext/issues/comments/7521877025/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
+    {
+      "id": "22699306920",
+      "type": "IssueCommentEvent",
+      "repo": "Arize-ai/phoenix",
+      "created_at": "2026-12-08T15:31:03Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550",
+          "repository_url": "https://api.github.com/repos/Arize-ai/phoenix",
+          "labels_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550/comments",
+          "events_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550/events",
+          "html_url": "https://github.com/Arize-ai/phoenix/issues/18550",
+          "id": 6868459288,
+          "node_id": "I_kwDOIZ8Ras8AAAABmWRfGA",
+          "number": 18550,
+          "title": "[BUG]: OpenAI and LiteLLM adapters in phoenix-evals drop refusals, raise JSONDecodeError on finish_reason='length'/'content_filter', and raise IndexError on empty choices",
+          "user": {
+            "login": "jSeekerB",
+            "id": 292959756,
+            "node_id": "U_kgDOEXY2DA",
+            "avatar_url": "https://avatars.githubusercontent.com/u/292959756?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/jSeekerB",
+            "html_url": "https://github.com/jSeekerB",
+            "followers_url": "https://api.github.com/users/jSeekerB/followers",
+            "following_url": "https://api.github.com/users/jSeekerB/following{/other_user}",
+            "gists_url": "https://api.github.com/users/jSeekerB/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/jSeekerB/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/jSeekerB/subscriptions",
+            "organizations_url": "https://api.github.com/users/jSeekerB/orgs",
+            "repos_url": "https://api.github.com/users/jSeekerB/repos",
+            "events_url": "https://api.github.com/users/jSeekerB/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/jSeekerB/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 4781731747,
+              "node_id": "LA_kwDOIZ8Ras8AAAABHQNvow",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/bug",
+              "name": "bug",
+              "color": "d73a4a",
+              "default": true,
+              "description": "Something isn't working",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 5977564982,
+              "node_id": "LA_kwDOIZ8Ras8AAAABZEpnNg",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/c/evals",
+              "name": "c/evals",
+              "color": "A257A1",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 6444183210,
+              "node_id": "LA_kwDOIZ8Ras8AAAABgBpuqg",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/size:M",
+              "name": "size:M",
+              "color": "ebb800",
+              "default": false,
+              "description": "This PR changes 30-99 lines, ignoring generated files.",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13382620619,
+              "node_id": "LA_kwDOIZ8Ras8AAAADHaqVyw",
+              "url": "https://api.github.com/repos/Arize-ai/phoenix/labels/factory-triage-issue",
+              "name": "factory-triage-issue",
+              "color": "ededed",
+              "default": false,
+              "description": null,
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 1,
+          "created_at": "2026-12-08T10:25:41Z",
+          "updated_at": "2026-12-08T15:31:04Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "### Where do you use Phoenix\n\nSelf-hosted\n\n### What version of Phoenix are you using?\n\n`main` @ `58f85168` (`arize-phoenix-evals` `3.10.0`, `openai` `3.52.0`, `litellm` `1.109.1`)\n\n### What happened?\n\nWhile `AnthropicAdapter` (`packages/phoenix-evals/src/phoenix/evals/llm/adapters/anthropic/adapter.py:88-117`) explicitly diagnoses `stop_reason == \"refusal\"`, `stop_reason == \"max_tokens\"`, and empty responses with clear `ValueError` messages, both `OpenAIAdapter` (`packages/phoenix-evals/src/phoenix/evals/llm/adapters/openai/adapter.py`) and `LiteLLMAdapter` (`packages/phoenix-evals/src/phoenix/evals/llm/adapters/litellm/adapter.py`) index `response.choices[0].message` directly across all six sync/async extraction paths (`generate_text`, `async_generate_text`, `_generate_with_structured_output`, `_async_generate_with_structured_output`, `_generate_with_tool_calling`, `_async_generate_with_tool_calling`):\n\n1. **Safety refusals are dropped**: When a judge model refuses (e.g., evaluating toxic/sensitive inputs with Structured Outputs), `message.content` is `None` and `message.refusal` holds the reason, but both adapters discard `message.refusal` and raise a generic `ValueError(\"OpenAI returned no content\")` / `ValueError(\"LiteLLM returned no content\")`.\n2. **`finish_reason == \"length\"` / `\"content_filter\"`**: Both adapters pass partial JSON or truncated tool-call arguments straight into `json.loads(...)`, raising a raw `json.JSONDecodeError` (or accepting a partial filtered object) instead of a clear diagnostic `ValueError`. On text generation with `content=None` or `content=\"\"`, `length` / `content_filter` are also not diagnosed.\n3. **Empty `choices` / missing `message`**: Gateways (e.g., Azure OpenAI content filters) returning `choices=[]` trigger an unhandled `IndexError: list index out of range`, and a missing `choice.message` raises an unhandled `AttributeError`.\n\n#### Minimal reproduction (no network required, verified on `58f85168`)\n\n```python\nfrom types import SimpleNamespace\nfrom unittest.mock import MagicMock\nfrom phoenix.evals.llm.adapters.openai.adapter import OpenAIAdapter\nfrom phoenix.evals.llm.types import ObjectGenerationMethod\n\nschema = {\"type\": \"object\", \"properties\": {\"label\": {\"type\": \"string\"}}, \"required\": [\"label\"]}\nclient = MagicMock()\nadapter = OpenAIAdapter(client, model=\"gpt-4o-mini\")\n\n# 1. Refusal dropped -> ValueError: OpenAI returned no content\nclient.chat.completions.create.return_value = SimpleNamespace(\n    choices=[SimpleNamespace(finish_reason=\"stop\", message=SimpleNamespace(content=None, refusal=\"I cannot evaluate this harmful content.\", tool_calls=None))]\n)\nadapter.generate_object(\"test\", schema, method=ObjectGenerationMethod.STRUCTURED_OUTPUT)\n\n# 2. Truncated structured output -> json.JSONDecodeError\nclient.chat.completions.create.return_value = SimpleNamespace(\n    choices=[SimpleNamespace(finish_reason=\"length\", message=SimpleNamespace(content='{\"label\": \"hallu', refusal=None, tool_calls=None))]\n)\nadapter.generate_object(\"test\", schema, method=ObjectGenerationMethod.STRUCTURED_OUTPUT)\n\n# 3. Empty choices -> IndexError: list index out of range\nclient.chat.completions.create.return_value = SimpleNamespace(choices=[])\nadapter.generate_object(\"test\", schema, method=ObjectGenerationMethod.STRUCTURED_OUTPUT)\n```\n\n#### Expected behavior\n\nSurface actionable `ValueError` diagnostics for `message.refusal`, `finish_reason == \"length\"` / `\"content_filter\"`, empty `choices`, and missing `message` in both `OpenAIAdapter` and `LiteLLMAdapter` (aligned with `AnthropicAdapter`), while preserving existing fallback messages (`\"returned None content\"`, `\"returned no content\"`, `\"No tool calls in response\"`), ordinary `\"\"` text completions, already-decoded `dict` tool arguments, and `AUTO` fallback behavior (no retry on diagnostic `ValueError`).\n\n### Additional information\n\n- Environment: Python 3.11.18, `arize-phoenix-evals==3.10.0`, `openai==3.52.0`, `litellm==1.109.1`.\n- Checked existing issues/PRs and found no duplicate (note: `#12722` covers a separate fallback refactor).\n- If maintainers confirm this direction, I have a small, focused fix (shared private helper + unit tests) ready to submit as a PR targeting `main`.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550/reactions",
+            "total_count": 1,
+            "+1": 1,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/comments/7521874771",
+          "html_url": "https://github.com/Arize-ai/phoenix/issues/18550#issuecomment-7521874771",
+          "issue_url": "https://api.github.com/repos/Arize-ai/phoenix/issues/18550",
+          "id": 7521874771,
+          "node_id": "IC_kwDOIZ8Ras8AAAABwFazUw",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-08T15:31:03Z",
+          "updated_at": "2026-12-08T15:31:03Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:d6f573729477091e5b8f3aa57cebbf23f169863adc64a3d4e7c8cc0c75b976dd -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/Arize-ai/phoenix/issues/comments/7521874771/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
     {
       "id": "22565473336",
       "type": "WatchEvent",
@@ -2026,50 +2562,10 @@
         "head": "4833e4a1e57ad690b0868bb50209c9d9b457f479",
         "before": "d0092736af827c008b3e184d1015a1752258ad88"
       }
-    },
-    {
-      "id": "29235692711",
-      "type": "CreateEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-03T18:21:12Z",
-      "payload": {
-        "ref": "docs/readme-mcp-feature-section",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/readme-mcp-feature-section",
-        "master_branch": "main",
-        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "29234646945",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-05T13:50:21Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 53287077306,
-        "ref": "refs/heads/gh-pages",
-        "head": "e33f00bc5beda17b01ffccbe278693adadcfc761",
-        "before": "4c700c7e03d4ec075066b941ca39d4cec464f47c"
-      }
-    },
-    {
-      "id": "29230663335",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-05T08:56:19Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 53263124930,
-        "ref": "refs/heads/feat/contribution-workspace",
-        "head": "cf6abc4c0cf8b1d8bb2bb427d6f0c82c65393f18",
-        "before": "edb938f5c7c7a1b119f12c817f1231fcacc17d9a"
-      }
     }
   ],
   "recentStats": {
-    "commits": 2369,
+    "commits": 2370,
     "prs": 629,
     "issues": 732
   }
