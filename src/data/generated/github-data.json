@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T13:36:57.501Z",
+  "updatedAt": "2026-12-12T13:37:49.785Z",
   "contributions": {
-    "totalLastYear": 3539,
+    "totalLastYear": 3540,
     "days": [
       {
         "date": "2025-12-07",
@@ -1850,6 +1850,11 @@
       },
       {
         "date": "2026-12-11",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-12",
         "count": 0,
         "level": 0
       }
@@ -1888,9 +1893,145 @@
     "followers": 69,
     "following": 23,
     "created_at": "2023-12-12T15:29:11Z",
-    "updated_at": "2026-12-11T05:35:57Z"
+    "updated_at": "2026-12-12T09:23:37Z"
   },
   "activityFeed": [
+    {
+      "id": "23120599126",
+      "type": "IssueCommentEvent",
+      "repo": "oceanbase/powercontext",
+      "created_at": "2026-12-11T15:51:52Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180",
+          "repository_url": "https://api.github.com/repos/oceanbase/powercontext",
+          "labels_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180/labels{/name}",
+          "comments_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180/comments",
+          "events_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180/events",
+          "html_url": "https://github.com/oceanbase/powercontext/pull/3180",
+          "id": 6912467833,
+          "node_id": "PR_kwDOQSidPs8AAAABVpicFA",
+          "number": 3180,
+          "title": "feat(persistence): support OceanSeek backup detection and test coverage",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13309269039,
+              "node_id": "LA_kwDOQSidPs8AAAADGUtULw",
+              "url": "https://api.github.com/repos/oceanbase/powercontext/labels/module:core",
+              "name": "module:core",
+              "color": "5319E7",
+              "default": false,
+              "description": "Core: PR changes under src/",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 5,
+          "created_at": "2026-12-10T04:52:15Z",
+          "updated_at": "2026-12-11T15:51:53Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "draft": false,
+          "pull_request": {
+            "url": "https://api.github.com/repos/oceanbase/powercontext/pulls/3180",
+            "html_url": "https://github.com/oceanbase/powercontext/pull/3180",
+            "diff_url": "https://github.com/oceanbase/powercontext/pull/3180.diff",
+            "patch_url": "https://github.com/oceanbase/powercontext/pull/3180.patch",
+            "merged_at": null
+          },
+          "body": "# Which issue or RFC does this PR close?\n\nCloses #3143.\n\n# Rationale for this change\n\nOceanSeek 4.6.3.0 (`5.7.25-OceanSeek-v4.6.3.0`) works with PowerContext Server in MySQL mode, but `ForkBackupProvider.capabilities()` previously returned `product=\"unknown\"` and `available=false`, and E2E setup assertions in `tests/e2e/conftest.py` and `tests/e2e/test_server_metrics_oceanbase.py` rejected non-`\"OceanBase\"` version banners. This PR adds OceanSeek identification and eligibility checks, unblocks the existing snapshot and metrics tests, adds opt-in OceanSeek E2E tests, and documents support boundaries.\n\n# What changes are included in this PR?\n\n- **Backup capability detection** (`src/powercontext/builtin/persistence/migrations/backup.py`, `mysql.py`, `maintenance.py`, `topic_memory_recovery.py`):\n  - Add `\"oceanseek\"` to `ForkProduct` and parse `OceanSeek-v...` in `identify_fork_server()` (checked before `\"oceanbase\"` so an OceanBase version comment cannot shadow an OceanSeek banner).\n  - Add `expected_fork_products()` so `oceanbase`-kind maintenance runners accept both `\"oceanbase_ai\"` and `\"oceanseek\"` while continuing to reject mismatched backends.\n  - Set `_fork_minimums(\"oceanseek\")` to `((4, 6, 3), (4, 6, 3))` and enforce `ob_compatibility_mode = MYSQL`, `SHOW GRANTS`, `BASE TABLE`, and `ForkWorkflowAcceptance` checks (`--backup auto` remains disabled with `backup_unsupported` until release-owned acceptance is recorded against live OceanSeek).\n- **Compatibility review** (`release/upgrade-support.json`):\n  - Update `schema_review.persistence_sha256` and `schema_review.rationale` for `make upgrade-policy-check`.\n- **Tests & CI scope** (`.github/ci-paths.toml`, `tests/builtin/persistence/test_database_backup_providers.py`, `tests/e2e/conftest.py`, `tests/e2e/test_server_metrics_oceanbase.py`, `tests/e2e/test_oceanseek_backend.py`):\n  - Add unit tests covering OceanSeek identity parsing, version minimums, MySQL tenant mode, `SHOW GRANTS`, and `BASE TABLE`-only checks.\n  - Update `tests/e2e/conftest.py` (`migration_backend`) and `tests/e2e/test_server_metrics_oceanbase.py` to recognize `\"oceanseek\"` alongside `\"oceanbase_ai\"`.\n  - Add opt-in live OceanSeek E2E tests in `tests/e2e/test_oceanseek_backend.py` covering fresh install (`db-migrate`, write/read/search, MCP) and managed migration (`v1_5_0_006` -> `v1_6_0`) + Fork backup/restore + exact artifact revision read.\n  - Register `tests/e2e/test_oceanseek_backend.py` under `oceanbase_acceptance` in `.github/ci-paths.toml`.\n- **Documentation** (`docs/en/docs/get-started/install-and-run.md`, `docs/zh/docs/get-started/install-and-run.md`, `docs/en/docs/operate/database-migrations.md`, `docs/zh/docs/operate/database-migrations.md`):\n  - Document OceanSeek 4.6.3.0 configuration, MySQL tenant mode, required grants, and Fork backup/restore limitations in both English and Chinese.\n\n# Are there any user-facing changes?\n\nYes. `ForkBackupProvider.capabilities()` now identifies OceanSeek (`product=\"oceanseek\"`, minimum `4.6.3`), and documentation describes OceanSeek 4.6.3.0 setup, grants, and backup/restore limitations.\n\n# How was this change tested?\n\n- **Executed locally on the rebased commit (`bc9074bc`)**:\n  - `make upgrade-policy-check ci-runners-check`: passed (`Workflow and example runner routes match the internal Linux policy.`).\n  - `uv run --locked ruff check ...` and `uv run --locked ty check`: passed.\n  - `uv run --locked pytest -q tests/builtin/persistence/test_database_backup_providers.py tests/test_ci_changes.py tests/test_upgrade_release_gate.py tests/e2e/test_oceanseek_backend.py tests/e2e/test_server_metrics_oceanbase.py tests/e2e/test_atomic_memory_read_snapshot.py`: `362 passed, 22 skipped` (live SeekDB/OceanBase/OceanSeek database cases skipped locally).\n  - Pre-rebase local checks on identical file contents also passed: `prek run --files ...`, `make schema-check version-check integration-manifest-check integration-guidance-check integration-lifecycle-check`, `ruff format --check`, and `tests/test_ci_pipeline.py` / `tests/test_e2e_workflow_contract.py` / `tests/test_oceanbase_ci.py` / `tests/test_installation_contract.py`.\n- **Not executed locally (requires an OceanSeek 4.6.3.0 tenant / internal CI)**:\n  - Live execution of the 2 atomic-memory snapshot tests (`tests/e2e/test_atomic_memory_read_snapshot.py`), 3 metrics tests (`tests/e2e/test_server_metrics_oceanbase.py`), and `tests/e2e/test_oceanseek_backend.py` against a real OceanSeek 4.6.3.0 tenant.\n  - `make docs-test` (website Node dependencies not installed locally).\n  - CI workflow wiring for an OceanSeek container image (needs maintainer/infra input from `@frf12` / `@hidb4ai`).\n\n# AI usage statement\n\nUsed Antigravity (Gemini 4 Hydrogen) to analyze the codebase, implement OceanSeek Fork backup capability detection, tests, and bilingual documentation, and run local validation checks.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180/reactions",
+            "total_count": 1,
+            "+1": 1,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/oceanbase/powercontext/issues/comments/7626193148",
+          "html_url": "https://github.com/oceanbase/powercontext/pull/3180#issuecomment-7626193148",
+          "issue_url": "https://api.github.com/repos/oceanbase/powercontext/issues/3180",
+          "id": 7626193148,
+          "node_id": "IC_kwDOQSidPs8AAAABxo54_A",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-11T15:51:52Z",
+          "updated_at": "2026-12-11T15:51:52Z",
+          "body": "Rebased onto `master` (`5364e994` -> `c8b2924e`) and resolved the merge conflicts in `docs/zh/docs/operate/database-migrations.md` and `release/upgrade-support.json` (recomputed `persistence_sha256` with `make upgrade-policy-check`).\n\nRegarding the earlier CI run (`48620335573`): the single failure was in `tests/e2e/test_local_model_persistence_e2e.py::test_real_server_model_persistence_generation_embedding_and_migration_gate`, which also fails locally on unmodified `upstream/master` (`AssertionError: assert 'rejected' == 'succeeded'`) and is unrelated to this PR.\n\nThanks @hidb4ai for reviewing `009ff0a8` — ready for live OceanSeek 4.6.3 re-verification when available.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/oceanbase/powercontext/issues/comments/7626193148/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
     {
       "id": "23015859751",
       "type": "IssueCommentEvent",
@@ -1947,9 +2088,9 @@
           "locked": false,
           "assignees": [],
           "milestone": null,
-          "comments": 4,
+          "comments": 5,
           "created_at": "2026-12-10T04:52:15Z",
-          "updated_at": "2026-12-11T11:24:08Z",
+          "updated_at": "2026-12-11T15:51:53Z",
           "closed_at": null,
           "assignee": null,
           "issue_field_values": [],
@@ -2235,7 +2376,7 @@
           "number": 3180,
           "head": {
             "ref": "feat/oceanseek-backend-3143",
-            "sha": "009ff0a8b19f9e89e3b7659a05bb6b04b20927ae",
+            "sha": "c8b2924eb56b2cdd10d7db06800e17f3c6f88d14",
             "repo": {
               "id": 1490204931,
               "url": "https://api.github.com/repos/Rahul-pamula/powercontext",
@@ -2244,7 +2385,7 @@
           },
           "base": {
             "ref": "master",
-            "sha": "517713f8abf52481d0b3b1059d67d417c6a6e08f",
+            "sha": "5364e994e03530ae2121a18087dc7203165e5cdc",
             "repo": {
               "id": 1093180734,
               "url": "https://api.github.com/repos/oceanbase/powercontext",
@@ -2330,13 +2471,13 @@
           "deployments_url": "https://api.github.com/repos/Rahul-pamula/powercontext/deployments",
           "created_at": "2026-12-09T17:06:28Z",
           "updated_at": "2026-12-09T17:06:29Z",
-          "pushed_at": "2026-12-10T18:47:09Z",
+          "pushed_at": "2026-12-11T15:51:33Z",
           "git_url": "git://github.com/Rahul-pamula/powercontext.git",
           "ssh_url": "git@github.com:Rahul-pamula/powercontext.git",
           "clone_url": "https://github.com/Rahul-pamula/powercontext.git",
           "svn_url": "https://github.com/Rahul-pamula/powercontext",
           "homepage": "https://powercontext.oceanbase.io",
-          "size": 215068,
+          "size": 216109,
           "stargazers_count": 0,
           "watchers_count": 0,
           "language": null,
@@ -2988,23 +3129,10 @@
         "head": "bdeb4ed3ad6c0913c96c925c3fc2a45626af1ec7",
         "before": "7935e9064b191d271aa92db6c2227667d0f7c1b3"
       }
-    },
-    {
-      "id": "29362160569",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-05T07:13:30Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 53255398600,
-        "ref": "refs/heads/fix/product-reliability",
-        "head": "faf0272a05a28d936a4bc8e43dcb7b03bb243e91",
-        "before": "38b8d693811a136febe9f32119e232aec1b805b2"
-      }
     }
   ],
   "recentStats": {
-    "commits": 2372,
+    "commits": 2373,
     "prs": 630,
     "issues": 732
   }
