@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T18:14:21.600Z",
+  "updatedAt": "2026-12-16T10:58:13.960Z",
   "contributions": {
-    "totalLastYear": 3506,
+    "totalLastYear": 3507,
     "days": [
       {
         "date": "2025-12-14",
@@ -1835,8 +1835,13 @@
       },
       {
         "date": "2026-12-15",
-        "count": 5,
+        "count": 6,
         "level": 1
+      },
+      {
+        "date": "2026-12-16",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -1877,6 +1882,187 @@
   },
   "activityFeed": [
     {
+      "id": "30319361601",
+      "type": "CreateEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:56:41Z",
+      "payload": {
+        "ref": "docs/boxed-links-and-mail",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/boxed-links-and-mail",
+        "master_branch": "main",
+        "description": null,
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30317443026",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:42:25Z",
+      "payload": {
+        "ref": "docs/refresh-readme",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/refresh-readme",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30297032393",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:56:48Z",
+      "payload": {
+        "repository_id": 1177502211,
+        "push_id": 54687252126,
+        "ref": "refs/heads/main",
+        "head": "0528f1b3efef0705174e4354f9d3f96a27447f44",
+        "before": "9ba39f2d317ac113eeec052a18d6c1a7063fabae"
+      }
+    },
+    {
+      "id": "30287395008",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:51:56Z",
+      "payload": {
+        "ref": "docs/full-width-and-styled-footer",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/full-width-and-styled-footer",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30283639859",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-14T18:48:42Z",
+      "payload": {
+        "ref": "feat/issue-1061-demo-mode-and-agent-guide",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feat/issue-1061-demo-mode-and-agent-guide",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30283243185",
+      "type": "CreateEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-14T18:46:07Z",
+      "payload": {
+        "ref": "feat/issue-1061-demo-mode-and-agent-guide",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/feat/issue-1061-demo-mode-and-agent-guide",
+        "master_branch": "main",
+        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30283172330",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-14T17:22:21Z",
+      "payload": {
+        "repository_id": 1339909532,
+        "push_id": 54682442380,
+        "ref": "refs/heads/main",
+        "head": "68ff0173933b0233ef24467abdf565b55e32dffe",
+        "before": "cecdf2db0a6858f1e91d84219033e36ef32e1954"
+      }
+    },
+    {
+      "id": "30280406232",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/powercontext",
+      "created_at": "2026-12-14T17:03:04Z",
+      "payload": {
+        "repository_id": 1490204931,
+        "push_id": 54679620280,
+        "ref": "refs/heads/feat/oceanseek-backend-3143",
+        "head": "ca4d1f14c4933ebb61cbaa0d9855c910e40d61ba",
+        "before": "c8b2924eb56b2cdd10d7db06800e17f3c6f88d14"
+      }
+    },
+    {
+      "id": "30279811141",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:42:53Z",
+      "payload": {
+        "ref": "docs/rename-gitpick",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/rename-gitpick",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30279733662",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:42:23Z",
+      "payload": {
+        "repository_id": 1177502211,
+        "push_id": 54685256006,
+        "ref": "refs/heads/main",
+        "head": "ae0478a3f242d6e765e5bb12566c56ae5dfc7358",
+        "before": "386c8ca0792b29d0e2f431a0fdbc500ff9d40da9"
+      }
+    },
+    {
+      "id": "30274470388",
+      "type": "DeleteEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:46:27Z",
+      "payload": {
+        "ref": "docs/svg-header-and-compact-card",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/svg-header-and-compact-card",
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30273919197",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:42:51Z",
+      "payload": {
+        "repository_id": 1177502211,
+        "push_id": 54685320149,
+        "ref": "refs/heads/main",
+        "head": "fd4c16f186781b1da18032304f4884cae694ba9a",
+        "before": "ae0478a3f242d6e765e5bb12566c56ae5dfc7358"
+      }
+    },
+    {
+      "id": "30273900722",
+      "type": "CreateEvent",
+      "repo": "Rahul-pamula/Rahul-pamula",
+      "created_at": "2026-12-14T17:42:44Z",
+      "payload": {
+        "ref": "docs/rename-gitpick",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/rename-gitpick",
+        "master_branch": "main",
+        "description": null,
+        "pusher_type": "user"
+      }
+    },
+    {
+      "id": "30271699067",
+      "type": "CreateEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-14T17:19:35Z",
+      "payload": {
+        "ref": "docs/issue-1058-restore-detailed-docs",
+        "ref_type": "branch",
+        "full_ref": "refs/heads/docs/issue-1058-restore-detailed-docs",
+        "master_branch": "main",
+        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
+        "pusher_type": "user"
+      }
+    },
+    {
       "id": "30222199869",
       "type": "CreateEvent",
       "repo": "Rahul-pamula/Rahul-pamula",
@@ -1889,1260 +2075,10 @@
         "description": null,
         "pusher_type": "user"
       }
-    },
-    {
-      "id": "30221695566",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:46:24Z",
-      "payload": {
-        "repository_id": 1177502211,
-        "push_id": 54685814591,
-        "ref": "refs/heads/main",
-        "head": "6ae478a6a8dcc106315ad19c4f5aa96cd62bc42e",
-        "before": "fd4c16f186781b1da18032304f4884cae694ba9a"
-      }
-    },
-    {
-      "id": "30218134790",
-      "type": "DeleteEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T17:22:26Z",
-      "payload": {
-        "ref": "docs/issue-1058-restore-detailed-docs",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/issue-1058-restore-detailed-docs",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30181942902",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:51:54Z",
-      "payload": {
-        "repository_id": 1177502211,
-        "push_id": 54686577415,
-        "ref": "refs/heads/main",
-        "head": "9ba39f2d317ac113eeec052a18d6c1a7063fabae",
-        "before": "6ae478a6a8dcc106315ad19c4f5aa96cd62bc42e"
-      }
-    },
-    {
-      "id": "30180599634",
-      "type": "CreateEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:42:06Z",
-      "payload": {
-        "ref": "docs/refresh-readme",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/refresh-readme",
-        "master_branch": "main",
-        "description": null,
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "23440687581",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T19:43:55Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula/issues/1",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula/issues/1/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula/issues/1/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula/issues/1/events",
-          "html_url": "https://github.com/Rahul-pamula/Rahul-pamula/issues/1",
-          "id": 7007343542,
-          "node_id": "I_kwDORi9CA88AAAABoauTtg",
-          "number": 1,
-          "title": "Refresh profile README copy and aesthetic",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T17:41:43Z",
-          "updated_at": "2026-12-14T17:42:23Z",
-          "closed_at": "2026-12-14T17:42:23Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Simplify the top and bottom sections of README.md to remove redundant bio/name text and template badges, matching the tone of the Contributor Voices card and personal quote.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula/issues/1/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/Rahul-pamula/issues/1/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "23435503882",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:59:54Z",
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1063",
-          "id": 7008919710,
-          "node_id": "I_kwDOT91lnM8AAAABocOgng",
-          "number": 1063,
-          "title": "feat(ui): use stage-specific colors for active Mission Control workflow tabs instead of uniform black",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11890136446,
-              "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-              "name": "good first issue",
-              "color": "7057ff",
-              "default": true,
-              "description": "Good for newcomers",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11922713336,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-              "name": "type:ui",
-              "color": "d4c5f9",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "open",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T18:59:51Z",
-          "updated_at": "2026-12-14T18:59:51Z",
-          "closed_at": null,
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Overview\n\nIn **Mission Control**, the workflow tab bar (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) currently highlights **every** active tab with the same solid black background (`bg-zinc-900 text-white`) and dark gray count pill (`bg-zinc-700 text-zinc-100`).\n\nWhen switching from `Saved` through `Claimed`, `Assigned`, `Review`, `Merged`, and `Dropped`, the active tab should reflect its respective stage color instead of turning black on every tab (keeping visual consistency with the stage badges and #1060).\n\n## Current Behavior (Screenshots)\n\n### 1. Active `Discovery` tab (solid black)\n![Active Discovery tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/01-active-discovery-black-tab.png)\n\n### 2. Active `Saved` tab (solid black)\n![Active Saved tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/02-active-saved-black-tab.png)\n\n---\n\n## Expected Behavior\n\nUpdate the active workflow tab pill (and its nested count badge) in Mission Control so each pipeline stage uses its respective color when selected:\n\n| Tab | Active Style |\n| --- | --- |\n| **Discovery** | Neutral dark (`zinc-900`) or subtle emerald accent |\n| **Saved** | Neutral slate/zinc (e.g. `zinc-700` / `slate-700`) |\n| **Claimed** | **Orange / Amber** |\n| **Assigned** | **Blue** |\n| **Review** | **Violet** |\n| **Merged** | **Green / Emerald** |\n| **Dropped** | **Red** |\n\n> Make sure both the active tab text/icon and the count badge remain crisp and meet WCAG contrast ratios, and keep inactive tabs clean and legible.\n\n---\n\n## Where to Look in the Codebase\n\n- **Workflow tabs rendering:** `apps/web/src/pages/MissionControl.tsx` (lines 542–589, where `active ? 'bg-zinc-900 text-white shadow-xs' : ...` and the count badge classes are applied)\n- **Existing stage palette reference:** `apps/web/src/utils/pipelineStage.ts` (`pipelineStages`)\n- **Related UI issue:** #1060 (stage-specific colors for expanded row action buttons)\n\n## How to Preview & Test Locally (No Supabase Needed)\n\nYou can run the full Mission Control tab bar locally with seeded data across all 7 tabs using **Demo Mode**:\n\n```bash\nnpm ci\nnpm --prefix apps/web run dev:demo\n```\n\nOpen `http://localhost:5173/gitpick/app/discovery` and click through **Discovery → Saved → Claimed → Assigned → Review → Merged → Dropped** to verify each active tab color and count pill.\n\n## Acceptance Criteria\n\n- [ ] Active pipeline tabs (`Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) display their respective stage colors instead of uniform black:\n  - `Claimed` → **Orange / Amber**\n  - `Assigned` → **Blue**\n  - `Review` → **Violet**\n  - `Merged` → **Green / Emerald**\n  - `Dropped` �� **Red**\n  - `Saved` / `Discovery` → distinct neutral/slate/emerald styling\n- [ ] Count badges and icons inside the active tab have high contrast and clean styling.\n- [ ] `npm --prefix apps/web run lint`, `npm --prefix apps/web test`, and `npm --prefix apps/web run build` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null,
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 11927109748,
-          "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-          "name": "type:frontend",
-          "color": "0075ca",
-          "default": false,
-          "description": "Frontend / UI work",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 11890136446,
-            "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-            "name": "good first issue",
-            "color": "7057ff",
-            "default": true,
-            "description": "Good for newcomers",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11922713336,
-            "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-            "name": "type:ui",
-            "color": "d4c5f9",
-            "default": false,
-            "description": "",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11927109748,
-            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-            "name": "type:frontend",
-            "color": "0075ca",
-            "default": false,
-            "description": "Frontend / UI work",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      }
-    },
-    {
-      "id": "23435501025",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:59:53Z",
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1063",
-          "id": 7008919710,
-          "node_id": "I_kwDOT91lnM8AAAABocOgng",
-          "number": 1063,
-          "title": "feat(ui): use stage-specific colors for active Mission Control workflow tabs instead of uniform black",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11890136446,
-              "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-              "name": "good first issue",
-              "color": "7057ff",
-              "default": true,
-              "description": "Good for newcomers",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11922713336,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-              "name": "type:ui",
-              "color": "d4c5f9",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "open",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T18:59:51Z",
-          "updated_at": "2026-12-14T18:59:51Z",
-          "closed_at": null,
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Overview\n\nIn **Mission Control**, the workflow tab bar (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) currently highlights **every** active tab with the same solid black background (`bg-zinc-900 text-white`) and dark gray count pill (`bg-zinc-700 text-zinc-100`).\n\nWhen switching from `Saved` through `Claimed`, `Assigned`, `Review`, `Merged`, and `Dropped`, the active tab should reflect its respective stage color instead of turning black on every tab (keeping visual consistency with the stage badges and #1060).\n\n## Current Behavior (Screenshots)\n\n### 1. Active `Discovery` tab (solid black)\n![Active Discovery tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/01-active-discovery-black-tab.png)\n\n### 2. Active `Saved` tab (solid black)\n![Active Saved tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/02-active-saved-black-tab.png)\n\n---\n\n## Expected Behavior\n\nUpdate the active workflow tab pill (and its nested count badge) in Mission Control so each pipeline stage uses its respective color when selected:\n\n| Tab | Active Style |\n| --- | --- |\n| **Discovery** | Neutral dark (`zinc-900`) or subtle emerald accent |\n| **Saved** | Neutral slate/zinc (e.g. `zinc-700` / `slate-700`) |\n| **Claimed** | **Orange / Amber** |\n| **Assigned** | **Blue** |\n| **Review** | **Violet** |\n| **Merged** | **Green / Emerald** |\n| **Dropped** | **Red** |\n\n> Make sure both the active tab text/icon and the count badge remain crisp and meet WCAG contrast ratios, and keep inactive tabs clean and legible.\n\n---\n\n## Where to Look in the Codebase\n\n- **Workflow tabs rendering:** `apps/web/src/pages/MissionControl.tsx` (lines 542–589, where `active ? 'bg-zinc-900 text-white shadow-xs' : ...` and the count badge classes are applied)\n- **Existing stage palette reference:** `apps/web/src/utils/pipelineStage.ts` (`pipelineStages`)\n- **Related UI issue:** #1060 (stage-specific colors for expanded row action buttons)\n\n## How to Preview & Test Locally (No Supabase Needed)\n\nYou can run the full Mission Control tab bar locally with seeded data across all 7 tabs using **Demo Mode**:\n\n```bash\nnpm ci\nnpm --prefix apps/web run dev:demo\n```\n\nOpen `http://localhost:5173/gitpick/app/discovery` and click through **Discovery → Saved → Claimed → Assigned → Review → Merged → Dropped** to verify each active tab color and count pill.\n\n## Acceptance Criteria\n\n- [ ] Active pipeline tabs (`Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) display their respective stage colors instead of uniform black:\n  - `Claimed` → **Orange / Amber**\n  - `Assigned` → **Blue**\n  - `Review` → **Violet**\n  - `Merged` → **Green / Emerald**\n  - `Dropped` → **Red**\n  - `Saved` / `Discovery` → distinct neutral/slate/emerald styling\n- [ ] Count badges and icons inside the active tab have high contrast and clean styling.\n- [ ] `npm --prefix apps/web run lint`, `npm --prefix apps/web test`, and `npm --prefix apps/web run build` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null,
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 11927109748,
-          "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-          "name": "type:frontend",
-          "color": "0075ca",
-          "default": false,
-          "description": "Frontend / UI work",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 11890136446,
-            "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-            "name": "good first issue",
-            "color": "7057ff",
-            "default": true,
-            "description": "Good for newcomers",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11922713336,
-            "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-            "name": "type:ui",
-            "color": "d4c5f9",
-            "default": false,
-            "description": "",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11927109748,
-            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-            "name": "type:frontend",
-            "color": "0075ca",
-            "default": false,
-            "description": "Frontend / UI work",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      }
-    },
-    {
-      "id": "23435500356",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:59:52Z",
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1063",
-          "id": 7008919710,
-          "node_id": "I_kwDOT91lnM8AAAABocOgng",
-          "number": 1063,
-          "title": "feat(ui): use stage-specific colors for active Mission Control workflow tabs instead of uniform black",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11890136446,
-              "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-              "name": "good first issue",
-              "color": "7057ff",
-              "default": true,
-              "description": "Good for newcomers",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11922713336,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-              "name": "type:ui",
-              "color": "d4c5f9",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "open",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T18:59:51Z",
-          "updated_at": "2026-12-14T18:59:51Z",
-          "closed_at": null,
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Overview\n\nIn **Mission Control**, the workflow tab bar (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) currently highlights **every** active tab with the same solid black background (`bg-zinc-900 text-white`) and dark gray count pill (`bg-zinc-700 text-zinc-100`).\n\nWhen switching from `Saved` through `Claimed`, `Assigned`, `Review`, `Merged`, and `Dropped`, the active tab should reflect its respective stage color instead of turning black on every tab (keeping visual consistency with the stage badges and #1060).\n\n## Current Behavior (Screenshots)\n\n### 1. Active `Discovery` tab (solid black)\n![Active Discovery tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/01-active-discovery-black-tab.png)\n\n### 2. Active `Saved` tab (solid black)\n![Active Saved tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/02-active-saved-black-tab.png)\n\n---\n\n## Expected Behavior\n\nUpdate the active workflow tab pill (and its nested count badge) in Mission Control so each pipeline stage uses its respective color when selected:\n\n| Tab | Active Style |\n| --- | --- |\n| **Discovery** | Neutral dark (`zinc-900`) or subtle emerald accent |\n| **Saved** | Neutral slate/zinc (e.g. `zinc-700` / `slate-700`) |\n| **Claimed** | **Orange / Amber** |\n| **Assigned** | **Blue** |\n| **Review** | **Violet** |\n| **Merged** | **Green / Emerald** |\n| **Dropped** | **Red** |\n\n> Make sure both the active tab text/icon and the count badge remain crisp and meet WCAG contrast ratios, and keep inactive tabs clean and legible.\n\n---\n\n## Where to Look in the Codebase\n\n- **Workflow tabs rendering:** `apps/web/src/pages/MissionControl.tsx` (lines 542–589, where `active ? 'bg-zinc-900 text-white shadow-xs' : ...` and the count badge classes are applied)\n- **Existing stage palette reference:** `apps/web/src/utils/pipelineStage.ts` (`pipelineStages`)\n- **Related UI issue:** #1060 (stage-specific colors for expanded row action buttons)\n\n## How to Preview & Test Locally (No Supabase Needed)\n\nYou can run the full Mission Control tab bar locally with seeded data across all 7 tabs using **Demo Mode**:\n\n```bash\nnpm ci\nnpm --prefix apps/web run dev:demo\n```\n\nOpen `http://localhost:5173/gitpick/app/discovery` and click through **Discovery → Saved → Claimed → Assigned → Review → Merged → Dropped** to verify each active tab color and count pill.\n\n## Acceptance Criteria\n\n- [ ] Active pipeline tabs (`Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) display their respective stage colors instead of uniform black:\n  - `Claimed` → **Orange / Amber**\n  - `Assigned` → **Blue**\n  - `Review` → **Violet**\n  - `Merged` → **Green / Emerald**\n  - `Dropped` → **Red**\n  - `Saved` / `Discovery` → distinct neutral/slate/emerald styling\n- [ ] Count badges and icons inside the active tab have high contrast and clean styling.\n- [ ] `npm --prefix apps/web run lint`, `npm --prefix apps/web test`, and `npm --prefix apps/web run build` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null,
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 11927109748,
-          "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-          "name": "type:frontend",
-          "color": "0075ca",
-          "default": false,
-          "description": "Frontend / UI work",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 11890136446,
-            "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-            "name": "good first issue",
-            "color": "7057ff",
-            "default": true,
-            "description": "Good for newcomers",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11922713336,
-            "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-            "name": "type:ui",
-            "color": "d4c5f9",
-            "default": false,
-            "description": "",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11927109748,
-            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-            "name": "type:frontend",
-            "color": "0075ca",
-            "default": false,
-            "description": "Frontend / UI work",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      }
-    },
-    {
-      "id": "23435499303",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:59:52Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1063",
-          "id": 7008919710,
-          "node_id": "I_kwDOT91lnM8AAAABocOgng",
-          "number": 1063,
-          "title": "feat(ui): use stage-specific colors for active Mission Control workflow tabs instead of uniform black",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11890136446,
-              "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-              "name": "good first issue",
-              "color": "7057ff",
-              "default": true,
-              "description": "Good for newcomers",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11922713336,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-              "name": "type:ui",
-              "color": "d4c5f9",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "open",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T18:59:51Z",
-          "updated_at": "2026-12-14T18:59:51Z",
-          "closed_at": null,
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Overview\n\nIn **Mission Control**, the workflow tab bar (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) currently highlights **every** active tab with the same solid black background (`bg-zinc-900 text-white`) and dark gray count pill (`bg-zinc-700 text-zinc-100`).\n\nWhen switching from `Saved` through `Claimed`, `Assigned`, `Review`, `Merged`, and `Dropped`, the active tab should reflect its respective stage color instead of turning black on every tab (keeping visual consistency with the stage badges and #1060).\n\n## Current Behavior (Screenshots)\n\n### 1. Active `Discovery` tab (solid black)\n![Active Discovery tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/01-active-discovery-black-tab.png)\n\n### 2. Active `Saved` tab (solid black)\n![Active Saved tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/02-active-saved-black-tab.png)\n\n---\n\n## Expected Behavior\n\nUpdate the active workflow tab pill (and its nested count badge) in Mission Control so each pipeline stage uses its respective color when selected:\n\n| Tab | Active Style |\n| --- | --- |\n| **Discovery** | Neutral dark (`zinc-900`) or subtle emerald accent |\n| **Saved** | Neutral slate/zinc (e.g. `zinc-700` / `slate-700`) |\n| **Claimed** | **Orange / Amber** |\n| **Assigned** | **Blue** |\n| **Review** | **Violet** |\n| **Merged** | **Green / Emerald** |\n| **Dropped** | **Red** |\n\n> Make sure both the active tab text/icon and the count badge remain crisp and meet WCAG contrast ratios, and keep inactive tabs clean and legible.\n\n---\n\n## Where to Look in the Codebase\n\n- **Workflow tabs rendering:** `apps/web/src/pages/MissionControl.tsx` (lines 542–589, where `active ? 'bg-zinc-900 text-white shadow-xs' : ...` and the count badge classes are applied)\n- **Existing stage palette reference:** `apps/web/src/utils/pipelineStage.ts` (`pipelineStages`)\n- **Related UI issue:** #1060 (stage-specific colors for expanded row action buttons)\n\n## How to Preview & Test Locally (No Supabase Needed)\n\nYou can run the full Mission Control tab bar locally with seeded data across all 7 tabs using **Demo Mode**:\n\n```bash\nnpm ci\nnpm --prefix apps/web run dev:demo\n```\n\nOpen `http://localhost:5173/gitpick/app/discovery` and click through **Discovery → Saved → Claimed → Assigned → Review → Merged → Dropped** to verify each active tab color and count pill.\n\n## Acceptance Criteria\n\n- [ ] Active pipeline tabs (`Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) display their respective stage colors instead of uniform black:\n  - `Claimed` → **Orange / Amber**\n  - `Assigned` → **Blue**\n  - `Review` → **Violet**\n  - `Merged` → **Green / Emerald**\n  - `Dropped` → **Red**\n  - `Saved` / `Discovery` → distinct neutral/slate/emerald styling\n- [ ] Count badges and icons inside the active tab have high contrast and clean styling.\n- [ ] `npm --prefix apps/web run lint`, `npm --prefix apps/web test`, and `npm --prefix apps/web run build` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null,
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "23434280591",
-      "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:48:36Z",
-      "payload": {
-        "action": "merged",
-        "number": 1062,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1062",
-          "id": 5828298613,
-          "number": 1062,
-          "head": {
-            "ref": "feat/issue-1061-demo-mode-and-agent-guide",
-            "sha": "de3297d10da17f3ae646989d6d2554ef9e438027",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "68ff0173933b0233ef24467abdf565b55e32dffe",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "23434001024",
-      "type": "IssueCommentEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:48:44Z",
-      "payload": {
-        "action": "created",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1060",
-          "id": 7008395119,
-          "node_id": "I_kwDOT91lnM8AAAABobufbw",
-          "number": 1060,
-          "title": "feat(ui): use stage-specific colors for Mission Control pipeline action buttons instead of plain white boxes",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11890136446,
-              "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
-              "name": "good first issue",
-              "color": "7057ff",
-              "default": true,
-              "description": "Good for newcomers",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11922713336,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
-              "name": "type:ui",
-              "color": "d4c5f9",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "open",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 1,
-          "created_at": "2026-12-14T18:33:24Z",
-          "updated_at": "2026-12-14T18:48:44Z",
-          "closed_at": null,
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Overview\n\nIn **Mission Control**, when expanding an issue row across pipeline tabs (`Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`), all action buttons currently use the same plain white box style (`bg-white border-zinc-200 text-zinc-700`).\n\nWhile the status badge already reflects stage colors (e.g., amber/orange for **Claimed**, blue for **Assigned**, violet for **Review**, emerald/green for **Merged**), the action buttons below it all look identical and white—even destructive or milestone actions like **Drop issue**, **Mark assigned**, **Move to review**, and **Mark merged**.\n\n## Current Behavior (Screenshots)\n\n### 1. Mission Control — Claimed overview\n![Mission Control Claimed overview](https://gist.githubusercontent.com/Rahul-pamula/dcffcbe1b846eaa971d3e5f32e46ebcf/raw/01-mission-control-claimed-overview.jpg)\n\n### 2. Claimed stage action buttons\n![Claimed action buttons](https://gist.githubusercontent.com/Rahul-pamula/dcffcbe1b846eaa971d3e5f32e46ebcf/raw/02-claimed-actions.png)\n\n### 3. Assigned stage action buttons\n![Assigned action buttons](https://gist.githubusercontent.com/Rahul-pamula/dcffcbe1b846eaa971d3e5f32e46ebcf/raw/03-assigned-actions.png)\n\n### 4. Review stage action buttons\n![Review action buttons](https://gist.githubusercontent.com/Rahul-pamula/dcffcbe1b846eaa971d3e5f32e46ebcf/raw/04-review-actions.png)\n\n### 5. Merged stage action buttons\n![Merged action buttons](https://gist.githubusercontent.com/Rahul-pamula/dcffcbe1b846eaa971d3e5f32e46ebcf/raw/05-merged-actions.png)\n\n---\n\n## Expected Behavior\n\nReplace the uniform plain white styling on stage/action buttons with clear, accessible stage-based colors matching GitPick's stage palette:\n\n| Stage / Action | Color | Examples |\n| --- | --- | --- |\n| **Claimed** | **Orange / Amber** | Claimed-stage button styling (e.g. orange/amber tinted background, border, and readable text) |\n| **Assigned** | **Blue** | Assigned-stage actions (e.g. `Mark assigned`, `Back to assigned`) |\n| **Review** | **Violet** | Review-stage actions (e.g. `Move to review`, `Back to review`) |\n| **Merged** | **Green / Emerald** | Merged-stage action (`Mark merged`) |\n| **Dropped** | **Red** | Drop action (`Drop issue` — styled clearly in red rather than plain white with red text only on hover) |\n\n> **Design note:** External/neutral utility buttons such as `GitHub issue`, `Pull request`, and `Check GitHub` can remain neutral (or follow subtle visual hierarchy) so the stage transition & drop buttons stand out cleanly. Ensure all color combinations meet WCAG contrast ratios and preserve `focus-visible` outlines and `disabled:opacity-50` states.\n\n---\n\n## Where to Look in the Codebase\n\n- **Action buttons & expanded row layout:** `apps/web/src/pages/ContributionPage.tsx` (see the shared `button` class at the top and `ContributionRow` action buttons around lines 151–220)\n- **Existing stage color definitions:** `apps/web/src/utils/pipelineStage.ts` (`pipelineStages` config)\n- **Component tests:** `apps/web/src/pages/ContributionPage.test.tsx`\n\n## Acceptance Criteria\n\n- [ ] Stage transition / status action buttons use semantic colors instead of plain white boxes:\n  - Claimed → **Orange / Amber**\n  - Assigned → **Blue**\n  - Review → **Violet**\n  - Merged → **Green / Emerald**\n  - Dropped (`Drop issue`) → **Red**\n- [ ] Hover, disabled, and keyboard `focus-visible` states look crisp and meet accessible contrast requirements.\n- [ ] Existing frontend tests (`npm --prefix apps/web test`), lint (`npm --prefix apps/web run lint`), and build (`npm --prefix apps/web run build`) pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060/timeline",
-          "performed_via_github_app": null,
-          "state_reason": null,
-          "pinned_comment": null
-        },
-        "comment": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/comments/7710157146",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1060#issuecomment-7710157146",
-          "issue_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1060",
-          "id": 7710157146,
-          "node_id": "IC_kwDOT91lnM8AAAABy4-pWg",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "created_at": "2026-12-14T18:48:44Z",
-          "updated_at": "2026-12-14T18:48:44Z",
-          "body": "## How to preview and test this locally (no Supabase or OAuth needed)\n\nYou can preview all pipeline tabs (**Claimed**, **Assigned**, **Review**, **Merged**, **Dropped**) locally with seeded mock data using **Demo Mode**:\n\n```bash\nnpm ci\nnpm --prefix apps/web run dev:demo\n```\n\nThen open `http://localhost:5173/gitpick/app/automation` (Claimed) and inspect each tab and expanded row's action buttons. Stage transitions (`Mark assigned`, `Move to review`, `Mark merged`, `Drop issue`, `Restore to saved`) work interactively in memory.\n\nBefore opening a PR, run:\n```bash\nnpm --prefix apps/web run lint\nnpm --prefix apps/web test\nnpm --prefix apps/web run build\n```\n\nSee `AGENTS.md` and `docs/contributing/local-development.md` for full details.",
-          "pin": null,
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/comments/7710157146/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "performed_via_github_app": null,
-          "minimized": null
-        }
-      }
-    },
-    {
-      "id": "23433982057",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:48:38Z",
-      "payload": {
-        "action": "closed",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1061",
-          "id": 7008565785,
-          "node_id": "I_kwDOT91lnM8AAAABob46GQ",
-          "number": 1061,
-          "title": "feat(devex): add dev-only Demo Mode (VITE_DEMO_MODE=true) and AGENTS.md contributor testing guide",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11922713720,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYseA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:devex",
-              "name": "type:devex",
-              "color": "c2e0c6",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 12073427813,
-              "node_id": "LA_kwDOT91lnM8AAAACz6HjZQ",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/documentation",
-              "name": "documentation",
-              "color": "0075ca",
-              "default": true,
-              "description": "Improvements or additions to documentation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T18:42:09Z",
-          "updated_at": "2026-12-14T18:48:38Z",
-          "closed_at": "2026-12-14T18:48:38Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Problem\n\nExternal open-source contributors (and coding agents working on UI issues such as #1060) cannot run Mission Control locally with `npm --prefix apps/web run dev` unless they obtain maintainer Dev Supabase credentials or provision their own Supabase project + GitHub OAuth app.\n\nAdditionally, the repository lacks a root `AGENTS.md` explaining how human contributors and AI coding agents should run, test, and verify frontend and backend changes locally.\n\n## Proposal\n\n1. **Add a dev-only Demo Mode (`VITE_DEMO_MODE=true`, gated by `import.meta.env.DEV`):**\n   - When running Vite in development mode with `VITE_DEMO_MODE=true`, provide a realistic in-memory mock Supabase client (`apps/web/src/mocks/demoBackend.ts`) with sample issues across **Discovery** and all 6 contribution stages (**Saved**, **Claimed**, **Assigned**, **Review**, **Merged**, **Dropped**), so contributors can start the UI locally in seconds with zero accounts or secrets:\n     ```bash\n     VITE_DEMO_MODE=true npm --prefix apps/web run dev\n     ```\n   - Strictly gated behind `import.meta.env.DEV && import.meta.env.VITE_DEMO_MODE === 'true'` so Vite tree-shakes all mock code out of Dev/Production builds.\n   - Display a clear `Demo Mode (local mock data)` indicator in `Layout.tsx` when active.\n\n2. **Add `AGENTS.md` and update contributor documentation:**\n   - Add a concise root `AGENTS.md` covering local UI preview (`VITE_DEMO_MODE=true`), unit/component tests, Playwright mocked E2E tests, local Supabase + Edge Functions (`supabase start` / `supabase functions serve`), and security/release guardrails.\n   - Update `CONTRIBUTING.md`, `docs/contributing/local-development.md`, `docs/contributing/testing.md`, and `apps/web/.env.example`.\n   - Add a short local-testing note on #1060 once merged/ready so contributors immediately see how to test.\n\n## Acceptance Criteria\n\n- [ ] `VITE_DEMO_MODE=true npm --prefix apps/web run dev` loads Mission Control (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`, and `Profile & Settings`) with interactive state transitions and zero Supabase/OAuth credentials.\n- [ ] Production builds (`npm --prefix apps/web run build`) never enable Demo Mode even if `VITE_DEMO_MODE=true` is set in the environment.\n- [ ] Root `AGENTS.md`, `CONTRIBUTING.md`, and `docs/contributing/{local-development,testing}.md` clearly document local testing for both contributors and coding agents.\n- [ ] Unit/component tests, Playwright E2E tests, build, and `node scripts/security-audit.js` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "23433658598",
-      "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:46:17Z",
-      "payload": {
-        "action": "opened",
-        "number": 1062,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1062",
-          "id": 5828298613,
-          "number": 1062,
-          "head": {
-            "ref": "feat/issue-1061-demo-mode-and-agent-guide",
-            "sha": "de3297d10da17f3ae646989d6d2554ef9e438027",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "68ff0173933b0233ef24467abdf565b55e32dffe",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "23433118837",
-      "type": "IssuesEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:42:14Z",
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061",
-          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/labels{/name}",
-          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/comments",
-          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/events",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1061",
-          "id": 7008565785,
-          "node_id": "I_kwDOT91lnM8AAAABob46GQ",
-          "number": 1061,
-          "title": "feat(devex): add dev-only Demo Mode (VITE_DEMO_MODE=true) and AGENTS.md contributor testing guide",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 11922713720,
-              "node_id": "LA_kwDOT91lnM8AAAACxqYseA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:devex",
-              "name": "type:devex",
-              "color": "c2e0c6",
-              "default": false,
-              "description": "",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 11927109748,
-              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-              "name": "type:frontend",
-              "color": "0075ca",
-              "default": false,
-              "description": "Frontend / UI work",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 12073427813,
-              "node_id": "LA_kwDOT91lnM8AAAACz6HjZQ",
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/documentation",
-              "name": "documentation",
-              "color": "0075ca",
-              "default": true,
-              "description": "Improvements or additions to documentation",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 0,
-          "created_at": "2026-12-14T18:42:09Z",
-          "updated_at": "2026-12-14T18:48:38Z",
-          "closed_at": "2026-12-14T18:48:38Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "## Problem\n\nExternal open-source contributors (and coding agents working on UI issues such as #1060) cannot run Mission Control locally with `npm --prefix apps/web run dev` unless they obtain maintainer Dev Supabase credentials or provision their own Supabase project + GitHub OAuth app.\n\nAdditionally, the repository lacks a root `AGENTS.md` explaining how human contributors and AI coding agents should run, test, and verify frontend and backend changes locally.\n\n## Proposal\n\n1. **Add a dev-only Demo Mode (`VITE_DEMO_MODE=true`, gated by `import.meta.env.DEV`):**\n   - When running Vite in development mode with `VITE_DEMO_MODE=true`, provide a realistic in-memory mock Supabase client (`apps/web/src/mocks/demoBackend.ts`) with sample issues across **Discovery** and all 6 contribution stages (**Saved**, **Claimed**, **Assigned**, **Review**, **Merged**, **Dropped**), so contributors can start the UI locally in seconds with zero accounts or secrets:\n     ```bash\n     VITE_DEMO_MODE=true npm --prefix apps/web run dev\n     ```\n   - Strictly gated behind `import.meta.env.DEV && import.meta.env.VITE_DEMO_MODE === 'true'` so Vite tree-shakes all mock code out of Dev/Production builds.\n   - Display a clear `Demo Mode (local mock data)` indicator in `Layout.tsx` when active.\n\n2. **Add `AGENTS.md` and update contributor documentation:**\n   - Add a concise root `AGENTS.md` covering local UI preview (`VITE_DEMO_MODE=true`), unit/component tests, Playwright mocked E2E tests, local Supabase + Edge Functions (`supabase start` / `supabase functions serve`), and security/release guardrails.\n   - Update `CONTRIBUTING.md`, `docs/contributing/local-development.md`, `docs/contributing/testing.md`, and `apps/web/.env.example`.\n   - Add a short local-testing note on #1060 once merged/ready so contributors immediately see how to test.\n\n## Acceptance Criteria\n\n- [ ] `VITE_DEMO_MODE=true npm --prefix apps/web run dev` loads Mission Control (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`, and `Profile & Settings`) with interactive state transitions and zero Supabase/OAuth credentials.\n- [ ] Production builds (`npm --prefix apps/web run build`) never enable Demo Mode even if `VITE_DEMO_MODE=true` is set in the environment.\n- [ ] Root `AGENTS.md`, `CONTRIBUTING.md`, and `docs/contributing/{local-development,testing}.md` clearly document local testing for both contributors and coding agents.\n- [ ] Unit/component tests, Playwright E2E tests, build, and `node scripts/security-audit.js` pass.",
-          "reactions": {
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1061/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 12073427813,
-          "node_id": "LA_kwDOT91lnM8AAAACz6HjZQ",
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/documentation",
-          "name": "documentation",
-          "color": "0075ca",
-          "default": true,
-          "description": "Improvements or additions to documentation",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 11922713720,
-            "node_id": "LA_kwDOT91lnM8AAAACxqYseA",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:devex",
-            "name": "type:devex",
-            "color": "c2e0c6",
-            "default": false,
-            "description": "",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 11927109748,
-            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
-            "name": "type:frontend",
-            "color": "0075ca",
-            "default": false,
-            "description": "Frontend / UI work",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 12073427813,
-            "node_id": "LA_kwDOT91lnM8AAAACz6HjZQ",
-            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/documentation",
-            "name": "documentation",
-            "color": "0075ca",
-            "default": true,
-            "description": "Improvements or additions to documentation",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      }
     }
   ],
   "recentStats": {
-    "commits": 2388,
+    "commits": 2389,
     "prs": 637,
     "issues": 738
   }
