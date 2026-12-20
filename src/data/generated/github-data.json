@@ -1,43 +1,8 @@
 {
-  "updatedAt": "2026-12-19T03:49:18.648Z",
+  "updatedAt": "2026-12-20T03:36:28.823Z",
   "contributions": {
-    "totalLastYear": 3511,
+    "totalLastYear": 3515,
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-15",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-16",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-17",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-18",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-19",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2025-12-20",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-21",
         "count": 0,
@@ -1855,8 +1820,13 @@
       },
       {
         "date": "2026-12-19",
-        "count": 0,
-        "level": 0
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-20",
+        "count": 1,
+        "level": 1
       }
     ]
   },
@@ -1888,14 +1858,1404 @@
     "hireable": null,
     "bio": "AI/ML Engineer | Full Stack Developer | Android Developer | Azure Certified",
     "twitter_username": null,
-    "public_repos": 81,
+    "public_repos": 82,
     "public_gists": 0,
     "followers": 70,
     "following": 24,
     "created_at": "2023-12-12T15:29:11Z",
-    "updated_at": "2026-12-18T04:21:45Z"
+    "updated_at": "2026-12-19T06:19:28Z"
   },
   "activityFeed": [
+    {
+      "id": "24094938496",
+      "type": "PullRequestEvent",
+      "repo": "ClickHouse/loom",
+      "created_at": "2026-12-19T18:43:20Z",
+      "payload": {
+        "action": "opened",
+        "number": 5364,
+        "pull_request": {
+          "url": "https://api.github.com/repos/ClickHouse/loom/pulls/5364",
+          "id": 5927030771,
+          "number": 5364,
+          "head": {
+            "ref": "fix/models-keys-5280",
+            "sha": "0b11e417ae010732f0baf207439317be6e7bbbe5",
+            "repo": {
+              "id": 1503482997,
+              "url": "https://api.github.com/repos/Rahul-pamula/loom",
+              "name": "loom"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "c99d70bcfffccd92d09c41ef94065a2664b92fc8",
+            "repo": {
+              "id": 1410331061,
+              "url": "https://api.github.com/repos/ClickHouse/loom",
+              "name": "loom"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "24088530359",
+      "type": "ForkEvent",
+      "repo": "ClickHouse/loom",
+      "created_at": "2026-12-19T16:54:38Z",
+      "payload": {
+        "action": "forked",
+        "forkee": {
+          "id": 1503482997,
+          "node_id": "R_kgDOWZ1UdQ",
+          "name": "loom",
+          "full_name": "Rahul-pamula/loom",
+          "private": false,
+          "owner": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/Rahul-pamula/loom",
+          "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+          "fork": true,
+          "url": "https://api.github.com/repos/Rahul-pamula/loom",
+          "forks_url": "https://api.github.com/repos/Rahul-pamula/loom/forks",
+          "keys_url": "https://api.github.com/repos/Rahul-pamula/loom/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/Rahul-pamula/loom/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/Rahul-pamula/loom/teams",
+          "hooks_url": "https://api.github.com/repos/Rahul-pamula/loom/hooks",
+          "issue_events_url": "https://api.github.com/repos/Rahul-pamula/loom/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/loom/events",
+          "assignees_url": "https://api.github.com/repos/Rahul-pamula/loom/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/Rahul-pamula/loom/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/Rahul-pamula/loom/tags",
+          "blobs_url": "https://api.github.com/repos/Rahul-pamula/loom/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/Rahul-pamula/loom/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/Rahul-pamula/loom/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/Rahul-pamula/loom/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/Rahul-pamula/loom/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/Rahul-pamula/loom/languages",
+          "stargazers_url": "https://api.github.com/repos/Rahul-pamula/loom/stargazers",
+          "contributors_url": "https://api.github.com/repos/Rahul-pamula/loom/contributors",
+          "subscribers_url": "https://api.github.com/repos/Rahul-pamula/loom/subscribers",
+          "subscription_url": "https://api.github.com/repos/Rahul-pamula/loom/subscription",
+          "commits_url": "https://api.github.com/repos/Rahul-pamula/loom/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/Rahul-pamula/loom/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/loom/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/Rahul-pamula/loom/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/Rahul-pamula/loom/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/Rahul-pamula/loom/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/Rahul-pamula/loom/merges",
+          "archive_url": "https://api.github.com/repos/Rahul-pamula/loom/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/Rahul-pamula/loom/downloads",
+          "issues_url": "https://api.github.com/repos/Rahul-pamula/loom/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/Rahul-pamula/loom/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/Rahul-pamula/loom/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/Rahul-pamula/loom/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/loom/labels{/name}",
+          "releases_url": "https://api.github.com/repos/Rahul-pamula/loom/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/Rahul-pamula/loom/deployments",
+          "created_at": "2026-12-19T16:54:38Z",
+          "updated_at": "2026-12-19T16:54:39Z",
+          "pushed_at": "2026-12-19T19:01:08Z",
+          "git_url": "git://github.com/Rahul-pamula/loom.git",
+          "ssh_url": "git@github.com:Rahul-pamula/loom.git",
+          "clone_url": "https://github.com/Rahul-pamula/loom.git",
+          "svn_url": "https://github.com/Rahul-pamula/loom",
+          "homepage": "https://loom.clickhouse.com/docs",
+          "size": 272261,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": null,
+          "has_issues": false,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": true,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "apache-2.0",
+            "name": "Apache License 2.0",
+            "spdx_id": "Apache-2.0",
+            "url": "https://api.github.com/licenses/apache-2.0",
+            "node_id": "MDc6TGljZW5zZTI="
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "main"
+        }
+      }
+    },
+    {
+      "id": "24088081149",
+      "type": "IssuesEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-19T16:47:02Z",
+      "payload": {
+        "action": "closed",
+        "issue": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063",
+          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/comments",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/events",
+          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1063",
+          "id": 7008919710,
+          "node_id": "I_kwDOT91lnM8AAAABocOgng",
+          "number": 1063,
+          "title": "feat(ui): use stage-specific colors for active Mission Control workflow tabs instead of uniform black",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 11890136446,
+              "node_id": "LA_kwDOT91lnM8AAAACxLUVfg",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/good%20first%20issue",
+              "name": "good first issue",
+              "color": "7057ff",
+              "default": true,
+              "description": "Good for newcomers",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11922713336,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYq-A",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:ui",
+              "name": "type:ui",
+              "color": "d4c5f9",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11927109748,
+              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+              "name": "type:frontend",
+              "color": "0075ca",
+              "default": false,
+              "description": "Frontend / UI work",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "closed",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "srisaranyamylavarapu",
+              "id": 254868641,
+              "node_id": "U_kgDODzD8oQ",
+              "avatar_url": "https://avatars.githubusercontent.com/u/254868641?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/srisaranyamylavarapu",
+              "html_url": "https://github.com/srisaranyamylavarapu",
+              "followers_url": "https://api.github.com/users/srisaranyamylavarapu/followers",
+              "following_url": "https://api.github.com/users/srisaranyamylavarapu/following{/other_user}",
+              "gists_url": "https://api.github.com/users/srisaranyamylavarapu/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/srisaranyamylavarapu/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/srisaranyamylavarapu/subscriptions",
+              "organizations_url": "https://api.github.com/users/srisaranyamylavarapu/orgs",
+              "repos_url": "https://api.github.com/users/srisaranyamylavarapu/repos",
+              "events_url": "https://api.github.com/users/srisaranyamylavarapu/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/srisaranyamylavarapu/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-14T18:59:51Z",
+          "updated_at": "2026-12-19T16:47:01Z",
+          "closed_at": "2026-12-19T16:47:01Z",
+          "assignee": {
+            "login": "srisaranyamylavarapu",
+            "id": 254868641,
+            "node_id": "U_kgDODzD8oQ",
+            "avatar_url": "https://avatars.githubusercontent.com/u/254868641?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/srisaranyamylavarapu",
+            "html_url": "https://github.com/srisaranyamylavarapu",
+            "followers_url": "https://api.github.com/users/srisaranyamylavarapu/followers",
+            "following_url": "https://api.github.com/users/srisaranyamylavarapu/following{/other_user}",
+            "gists_url": "https://api.github.com/users/srisaranyamylavarapu/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/srisaranyamylavarapu/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/srisaranyamylavarapu/subscriptions",
+            "organizations_url": "https://api.github.com/users/srisaranyamylavarapu/orgs",
+            "repos_url": "https://api.github.com/users/srisaranyamylavarapu/repos",
+            "events_url": "https://api.github.com/users/srisaranyamylavarapu/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/srisaranyamylavarapu/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Overview\n\nIn **Mission Control**, the workflow tab bar (`Discovery`, `Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) currently highlights **every** active tab with the same solid black background (`bg-zinc-900 text-white`) and dark gray count pill (`bg-zinc-700 text-zinc-100`).\n\nWhen switching from `Saved` through `Claimed`, `Assigned`, `Review`, `Merged`, and `Dropped`, the active tab should reflect its respective stage color instead of turning black on every tab (keeping visual consistency with the stage badges and #1060).\n\n## Current Behavior (Screenshots)\n\n### 1. Active `Discovery` tab (solid black)\n![Active Discovery tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/01-active-discovery-black-tab.png)\n\n### 2. Active `Saved` tab (solid black)\n![Active Saved tab](https://gist.githubusercontent.com/Rahul-pamula/9bbb5cae34556fa484d2d302972fa248/raw/02-active-saved-black-tab.png)\n\n---\n\n## Expected Behavior\n\nUpdate the active workflow tab pill (and its nested count badge) in Mission Control so each pipeline stage uses its respective color when selected:\n\n| Tab | Active Style |\n| --- | --- |\n| **Discovery** | Neutral dark (`zinc-900`) or subtle emerald accent |\n| **Saved** | Neutral slate/zinc (e.g. `zinc-700` / `slate-700`) |\n| **Claimed** | **Orange / Amber** |\n| **Assigned** | **Blue** |\n| **Review** | **Violet** |\n| **Merged** | **Green / Emerald** |\n| **Dropped** | **Red** |\n\n> Make sure both the active tab text/icon and the count badge remain crisp and meet WCAG contrast ratios, and keep inactive tabs clean and legible.\n\n---\n\n## Where to Look in the Codebase\n\n- **Workflow tabs rendering:** `apps/web/src/pages/MissionControl.tsx` (lines 542–589, where `active ? 'bg-zinc-900 text-white shadow-xs' : ...` and the count badge classes are applied)\n- **Existing stage palette reference:** `apps/web/src/utils/pipelineStage.ts` (`pipelineStages`)\n- **Related UI issue:** #1060 (stage-specific colors for expanded row action buttons)\n\n## How to Preview & Test Locally (No Supabase Needed)\n\nYou can run the full Mission Control tab bar locally with seeded data across all 7 tabs using **Demo Mode**:\n\n```bash\nnpm ci\nnpm --prefix apps/web run dev:demo\n```\n\nOpen `http://localhost:5173/gitpick/app/discovery` and click through **Discovery → Saved → Claimed → Assigned → Review → Merged → Dropped** to verify each active tab color and count pill.\n\n## Acceptance Criteria\n\n- [ ] Active pipeline tabs (`Saved`, `Claimed`, `Assigned`, `Review`, `Merged`, `Dropped`) display their respective stage colors instead of uniform black:\n  - `Claimed` → **Orange / Amber**\n  - `Assigned` → **Blue**\n  - `Review` → **Violet**\n  - `Merged` → **Green / Emerald**\n  - `Dropped` → **Red**\n  - `Saved` / `Discovery` → distinct neutral/slate/emerald styling\n- [ ] Count badges and icons inside the active tab have high contrast and clean styling.\n- [ ] `npm --prefix apps/web run lint`, `npm --prefix apps/web test`, and `npm --prefix apps/web run build` pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1063/timeline",
+          "performed_via_github_app": null,
+          "state_reason": "completed",
+          "pinned_comment": null
+        }
+      }
+    },
+    {
+      "id": "24088042790",
+      "type": "IssueCommentEvent",
+      "repo": "ThinkFlowLab/openSkydive",
+      "created_at": "2026-12-19T16:46:21Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82",
+          "repository_url": "https://api.github.com/repos/ThinkFlowLab/openSkydive",
+          "labels_url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/labels{/name}",
+          "comments_url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/comments",
+          "events_url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/events",
+          "html_url": "https://github.com/ThinkFlowLab/openSkydive/issues/82",
+          "id": 7073862318,
+          "node_id": "I_kwDOWU-oJc8AAAABpaKSrg",
+          "number": 82,
+          "title": "Roadmap: what we want to build next",
+          "user": {
+            "login": "Yunaik",
+            "id": 12710977,
+            "node_id": "MDQ6VXNlcjEyNzEwOTc3",
+            "avatar_url": "https://avatars.githubusercontent.com/u/12710977?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Yunaik",
+            "html_url": "https://github.com/Yunaik",
+            "followers_url": "https://api.github.com/users/Yunaik/followers",
+            "following_url": "https://api.github.com/users/Yunaik/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Yunaik/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Yunaik/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Yunaik/subscriptions",
+            "organizations_url": "https://api.github.com/users/Yunaik/orgs",
+            "repos_url": "https://api.github.com/users/Yunaik/repos",
+            "events_url": "https://api.github.com/users/Yunaik/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Yunaik/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13493241349,
+              "node_id": "LA_kwDOWU-oJc8AAAADJEKGBQ",
+              "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/labels/enhancement",
+              "name": "enhancement",
+              "color": "a2eeef",
+              "default": true,
+              "description": "New feature or request",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13493241368,
+              "node_id": "LA_kwDOWU-oJc8AAAADJEKGGA",
+              "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/labels/help%20wanted",
+              "name": "help wanted",
+              "color": "008672",
+              "default": true,
+              "description": "Extra attention is needed",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 1,
+          "created_at": "2026-12-17T09:06:45Z",
+          "updated_at": "2026-12-19T16:46:21Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "This is the list of what we want openSkydive to do next. Each item is its own issue, with a place in the code to start and a definition of done.\n\n**Want to help?** Pick one, comment on it, and read CONTRIBUTING.md. Test results from your own system are as welcome as code.\n\n## Good first issues\n\n- [x] #60\n- [x] #61\n- [x] #62\n- [x] #63\n- [ ] #64\n- [x] #65\n- [ ] #66\n- [x] #67\n- [ ] #68\n\n## Help wanted\n\nLarger pieces. Most ask for a short design comment before code.\n\n- [ ] #69\n- [ ] #70\n- [ ] #71\n- [ ] #72\n- [ ] #73\n- [ ] #74\n- [ ] #75\n- [ ] #76\n- [ ] #77\n- [ ] #78\n- [ ] #79\n- [ ] #80\n- [ ] #81\n\n## With the maintainers\n\n- Listening while the agent works (duplex voice), and vLLM-Omni support.\n- Signed and notarized installers.\n- Installing updates inside the app.\n- Smaller installers: #46.\n\nSomething missing from this list? Open a proposal, or start in Discussions → Ideas.\n\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/reactions",
+            "total_count": 1,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 1
+          },
+          "timeline_url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/comments/7870837091",
+          "html_url": "https://github.com/ThinkFlowLab/openSkydive/issues/82#issuecomment-7870837091",
+          "issue_url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82",
+          "id": 7870837091,
+          "node_id": "IC_kwDOWU-oJc8AAAAB1SNxYw",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-19T16:46:21Z",
+          "updated_at": "2026-12-19T16:46:21Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:07daafe81f064147a13d05ef41cb5eed1138d8b4d1fe81012470f30d80fcf19b -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/comments/7870837091/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
+    {
+      "id": "24088029930",
+      "type": "IssueCommentEvent",
+      "repo": "brekkylab/backlot",
+      "created_at": "2026-12-19T16:46:09Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/brekkylab/backlot/issues/2026",
+          "repository_url": "https://api.github.com/repos/brekkylab/backlot",
+          "labels_url": "https://api.github.com/repos/brekkylab/backlot/issues/2026/labels{/name}",
+          "comments_url": "https://api.github.com/repos/brekkylab/backlot/issues/2026/comments",
+          "events_url": "https://api.github.com/repos/brekkylab/backlot/issues/2026/events",
+          "html_url": "https://github.com/brekkylab/backlot/issues/2026",
+          "id": 7118778320,
+          "node_id": "I_kwDOTLc8jc8AAAABqE_v0A",
+          "number": 2026,
+          "title": "github: code search applies `path:`, `filename:` and `extension:` to the first 10,000 files the text matches, and counts no more than 10,000",
+          "user": {
+            "login": "nuriyoo",
+            "id": 183389123,
+            "node_id": "U_kgDOCu5Lww",
+            "avatar_url": "https://avatars.githubusercontent.com/u/183389123?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/nuriyoo",
+            "html_url": "https://github.com/nuriyoo",
+            "followers_url": "https://api.github.com/users/nuriyoo/followers",
+            "following_url": "https://api.github.com/users/nuriyoo/following{/other_user}",
+            "gists_url": "https://api.github.com/users/nuriyoo/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/nuriyoo/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/nuriyoo/subscriptions",
+            "organizations_url": "https://api.github.com/users/nuriyoo/orgs",
+            "repos_url": "https://api.github.com/users/nuriyoo/repos",
+            "events_url": "https://api.github.com/users/nuriyoo/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/nuriyoo/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 11397467981,
+              "node_id": "LA_kwDOTLc8jc8AAAACp1ePTQ",
+              "url": "https://api.github.com/repos/brekkylab/backlot/labels/bug",
+              "name": "bug",
+              "color": "d73a4a",
+              "default": true,
+              "description": "Backlot is wrong by its own spec: a crash, a failed import, an answer the corpus does not license",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 1,
+          "created_at": "2026-12-19T08:21:44Z",
+          "updated_at": "2026-12-19T16:46:09Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "Found while reviewing #2019.\n\n**What you ran** — 10,001 `github` file records in one repo, each containing `needle`: 10,000 one-line files under `src/` and one long file at `zz/target.rs`. Then `GET /search/code` with `needle`, and with `path:zz`, `filename:target.rs` and `extension:rs` beside it:\n\n```python\nimport httpx\nimport backlot\n\n# 10,000 short files that say \"needle\", then one long one under zz/ that also says it.\nrecords = [\n    {\"source_type\": \"github\", \"doc_id\": f\"f{i}\", \"repo\": \"big\", \"subtype\": \"file\",\n     \"path\": f\"src/f{i}.py\", \"title\": f\"src/f{i}.py\", \"content\": \"needle\\n\",\n     \"created\": \"2026-01-01T00:00:00Z\", \"author_email\": \"a@example.com\"}\n    for i in range(10_000)\n]\nrecords.append({\"source_type\": \"github\", \"doc_id\": \"target\", \"repo\": \"big\", \"subtype\": \"file\",\n                \"path\": \"zz/target.rs\", \"title\": \"zz/target.rs\",\n                \"content\": \"needle\\n\" + \"hay\\n\" * 500,\n                \"created\": \"2026-01-01T00:00:00Z\", \"author_email\": \"a@example.com\"})\n\nwith backlot.serve(records) as s:\n    h = {\"Authorization\": f\"Bearer {s.token}\"}\n    for q in (\"needle\", \"needle path:zz\", \"needle filename:target.rs\", \"needle extension:rs\"):\n        r = httpx.get(f\"{s.base_url}/github/search/code\", headers=h, params={\"q\": q, \"per_page\": 1}, timeout=120)\n        print(f\"{q!r:30} {r.status_code} total_count={r.json().get('total_count')}\")\n```\n\n**What happened**\n\n```\n'needle'                       200 total_count=10000\n'needle path:zz'               200 total_count=0\n'needle filename:target.rs'    200 total_count=0\n'needle extension:rs'          200 total_count=0\n```\n\n**What you expected instead** — `total_count: 10001` for `needle` and `1`, with `zz/target.rs` in `items`, for each of the other three, since the corpus holds 10,001 files with `needle` and one of them is `zz/target.rs`. `search_code` in `backlot/routers/github.py` takes its candidates from `store.search_repo_files`, which returns at most `limit=10_000` rows in relevance order, and only then filters them by `path:`, `filename:` and `extension:` (and by `repo:` when it names more than one repo). `total_count` is the length of what is left, so it cannot pass 10,000 either.\n\nThe real API counts past 10,000 and finds a qualifier's files among them: measured against `api.github.com` on 2026-12-19 between 08:14:23 and 08:14:38 UTC, `include repo:torvalds/linux` gave `total_count: 63360`, `include repo:torvalds/linux path:tools/perf/tests` 113 and `include repo:torvalds/linux extension:rs` 130, each a 200 with `incomplete_results: false`.\n\n**Where you ran it** — `main` at `d20da86d`, Python 3.14.4, macOS 27.2.1 (arm64).\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/brekkylab/backlot/issues/2026/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/brekkylab/backlot/issues/2026/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/brekkylab/backlot/issues/comments/7870833902",
+          "html_url": "https://github.com/brekkylab/backlot/issues/2026#issuecomment-7870833902",
+          "issue_url": "https://api.github.com/repos/brekkylab/backlot/issues/2026",
+          "id": 7870833902,
+          "node_id": "IC_kwDOTLc8jc8AAAAB1SNk7g",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-19T16:46:09Z",
+          "updated_at": "2026-12-19T16:46:09Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:da8c069bd8e130650bf9406626768fc546b6cf4f2a44825d4d688534718940f9 -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/brekkylab/backlot/issues/comments/7870833902/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
+    {
+      "id": "24088016790",
+      "type": "IssueCommentEvent",
+      "repo": "ClickHouse/loom",
+      "created_at": "2026-12-19T16:45:55Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/ClickHouse/loom/issues/5280",
+          "repository_url": "https://api.github.com/repos/ClickHouse/loom",
+          "labels_url": "https://api.github.com/repos/ClickHouse/loom/issues/5280/labels{/name}",
+          "comments_url": "https://api.github.com/repos/ClickHouse/loom/issues/5280/comments",
+          "events_url": "https://api.github.com/repos/ClickHouse/loom/issues/5280/events",
+          "html_url": "https://github.com/ClickHouse/loom/issues/5280",
+          "id": 7119881668,
+          "node_id": "I_kwDOVA_xtc8AAAABqGDFxA",
+          "number": 5280,
+          "title": "Models & keys cannot keep a local or no-LLM provider when saving a setup",
+          "user": {
+            "login": "zlareb1",
+            "id": 14848428,
+            "node_id": "MDQ6VXNlcjE0ODQ4NDI4",
+            "avatar_url": "https://avatars.githubusercontent.com/u/14848428?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/zlareb1",
+            "html_url": "https://github.com/zlareb1",
+            "followers_url": "https://api.github.com/users/zlareb1/followers",
+            "following_url": "https://api.github.com/users/zlareb1/following{/other_user}",
+            "gists_url": "https://api.github.com/users/zlareb1/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/zlareb1/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/zlareb1/subscriptions",
+            "organizations_url": "https://api.github.com/users/zlareb1/orgs",
+            "repos_url": "https://api.github.com/users/zlareb1/repos",
+            "events_url": "https://api.github.com/users/zlareb1/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/zlareb1/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 12597504419,
+              "node_id": "LA_kwDOVA_xtc8AAAAC7t6pow",
+              "url": "https://api.github.com/repos/ClickHouse/loom/labels/enhancement",
+              "name": "enhancement",
+              "color": "a2eeef",
+              "default": true,
+              "description": "New feature or request",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "Rahul-pamula",
+              "id": 153642358,
+              "node_id": "U_kgDOCShldg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Rahul-pamula",
+              "html_url": "https://github.com/Rahul-pamula",
+              "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+              "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+              "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+              "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+              "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 1,
+          "created_at": "2026-12-19T10:15:31Z",
+          "updated_at": "2026-12-19T16:52:26Z",
+          "closed_at": null,
+          "assignee": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "### Company\n\nClickHouse\n\n### Component\n\nDashboard\n\n### Use case\n\nA server that runs its model jobs on a model server on the machine (`LOOM_LLM_PROVIDER=local`, for example Ollama, as the installer's local-LLM preset sets it and Loom Lite's will, https://github.com/ClickHouse/loom/pull/5243) or with no LLM at all (`LOOM_LLM_PROVIDER=none`, https://github.com/ClickHouse/loom/pull/5241) can only be set up from the environment. Settings → Models & keys cannot save either choice:\n\n- `ProviderSetupInput.llm` is required, and `LLMSetup.provider` accepts only `openai`, `anthropic` or `bedrock` (`server/insights/api/models_provider_setup.py`).\n- A connection check of `local` as the LLM answers `unsupported_provider` (`server/insights/app/provider_validation.py`).\n\nSo an operator of such a server who wants to change only the embedder from the dashboard, for example to one of the local embedders, must also pick a hosted LLM and its key. Saving then moves the model jobs off the local model server or out of `none`. The only other way is to edit the environment and restart. The people who hit this are the ones running Loom with no API key: Loom Lite users, solo developers and air-gapped installs.\n\n### Describe the solution you'd like\n\nModels & keys can keep or choose a local or no-LLM setup:\n\n- `LLMSetup.provider` also accepts `local`, with `model` and the model server's API root (the dashboard's form of `LOOM_LOCAL_LLM_BASE_URL`), validated as the compatible embedding endpoint is (HTTP(S), no credentials, query or fragment, and a non-loopback host only where `LOOM_MODEL_ENDPOINT_INSECURE_ALLOWED` allows it). The connection check sends its one-line request to that server instead of answering `unsupported_provider`.\n- `LLMSetup.provider` also accepts `none`, with no model, so a save can put a server in or out of the no-LLM mode. The page shows what `none` turns off, as the alert https://github.com/ClickHouse/loom/pull/5241 adds for an environment that sets it does.\n- Or, as a smaller first step: `ProviderSetupInput.llm` becomes optional, and a save without it keeps the environment's LLM, so a local or `none` server can save an embedding change alone.\n\nThe status (`ProviderSetupStatus`) already reports `llm_provider` and `llm_model`, so the page can show `local` or `none` as the current choice.\n\n### Describe alternatives you've considered\n\n- Setting `LOOM_LLM_PROVIDER`, `LOOM_LLM_MODEL` and `LOOM_LOCAL_LLM_BASE_URL` in the environment and restarting: works, but leaves the dashboard unable to save anything else without replacing the LLM.\n- Loom Lite's `--local-llm ollama` option and `LOOM_LOCAL_MODELS=ollama` (https://github.com/ClickHouse/loom/pull/5243) and the installer's preset: they write the environment, so the same limit applies afterwards.\n- \"Use environment configuration\" removes every dashboard override, the embedder's included.\n\n### Where the need comes from\n\nAn AI tool suggested this feature\n\n### Additional context\n\n- Parent issue: https://github.com/ClickHouse/loom/issues/5147\n- Related: https://github.com/ClickHouse/loom/pull/5241 (`LOOM_LLM_PROVIDER=none`), https://github.com/ClickHouse/loom/pull/5242 (the local default model), https://github.com/ClickHouse/loom/pull/5243 (Loom Lite's local-LLM preset), https://github.com/ClickHouse/loom/pull/3109 (a local embedder saved from the dashboard).\n- Under `none`, https://github.com/ClickHouse/loom/pull/5241 lets the conflict resolver's unset switch follow an LLM saved here, so a saved `none` or `local` must keep that rule consistent.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/ClickHouse/loom/issues/5280/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/ClickHouse/loom/issues/5280/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/ClickHouse/loom/issues/comments/7870830592",
+          "html_url": "https://github.com/ClickHouse/loom/issues/5280#issuecomment-7870830592",
+          "issue_url": "https://api.github.com/repos/ClickHouse/loom/issues/5280",
+          "id": 7870830592,
+          "node_id": "IC_kwDOVA_xtc8AAAAB1SNYAA",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-19T16:45:55Z",
+          "updated_at": "2026-12-19T16:45:55Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:3f3cb8ed54ac6c467ce0507669b52d4cdcb6e324312b810378545ad5a1a9e5a0 -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/ClickHouse/loom/issues/comments/7870830592/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
+    {
+      "id": "24087953978",
+      "type": "IssueCommentEvent",
+      "repo": "EschatiaLabs/localdive",
+      "created_at": "2026-12-19T16:44:51Z",
+      "payload": {
+        "action": "created",
+        "issue": {
+          "url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182",
+          "repository_url": "https://api.github.com/repos/EschatiaLabs/localdive",
+          "labels_url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182/labels{/name}",
+          "comments_url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182/comments",
+          "events_url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182/events",
+          "html_url": "https://github.com/EschatiaLabs/localdive/issues/182",
+          "id": 7123683037,
+          "node_id": "I_kwDOWTwu0s8AAAABqJrG3Q",
+          "number": 182,
+          "title": "Follow the GNOME animation setting for reduced motion on Linux",
+          "user": {
+            "login": "mertkayacs",
+            "id": 47145541,
+            "node_id": "MDQ6VXNlcjQ3MTQ1NTQx",
+            "avatar_url": "https://avatars.githubusercontent.com/u/47145541?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/mertkayacs",
+            "html_url": "https://github.com/mertkayacs",
+            "followers_url": "https://api.github.com/users/mertkayacs/followers",
+            "following_url": "https://api.github.com/users/mertkayacs/following{/other_user}",
+            "gists_url": "https://api.github.com/users/mertkayacs/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/mertkayacs/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/mertkayacs/subscriptions",
+            "organizations_url": "https://api.github.com/users/mertkayacs/orgs",
+            "repos_url": "https://api.github.com/users/mertkayacs/repos",
+            "events_url": "https://api.github.com/users/mertkayacs/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/mertkayacs/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13480231871,
+              "node_id": "LA_kwDOWTwu0s8AAAADI3wDvw",
+              "url": "https://api.github.com/repos/EschatiaLabs/localdive/labels/accessibility",
+              "name": "accessibility",
+              "color": "f143ab",
+              "default": true,
+              "description": "Barrier affecting people with disabilities",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13480231903,
+              "node_id": "LA_kwDOWTwu0s8AAAADI3wD3w",
+              "url": "https://api.github.com/repos/EschatiaLabs/localdive/labels/enhancement",
+              "name": "enhancement",
+              "color": "5f8a6b",
+              "default": true,
+              "description": "A new capability or an improvement to an existing one.",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13480231917,
+              "node_id": "LA_kwDOWTwu0s8AAAADI3wD7Q",
+              "url": "https://api.github.com/repos/EschatiaLabs/localdive/labels/help%20wanted",
+              "name": "help wanted",
+              "color": "7f6f99",
+              "default": true,
+              "description": "Needs a contributor with time and context.",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13480545992,
+              "node_id": "LA_kwDOWTwu0s8AAAADI4DOyA",
+              "url": "https://api.github.com/repos/EschatiaLabs/localdive/labels/platform:%20linux",
+              "name": "platform: linux",
+              "color": "6f8a6f",
+              "default": false,
+              "description": "Linux specific, including display server behavior.",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [
+            {
+              "login": "Rahul-pamula",
+              "id": 153642358,
+              "node_id": "U_kgDOCShldg",
+              "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+              "gravatar_id": "",
+              "url": "https://api.github.com/users/Rahul-pamula",
+              "html_url": "https://github.com/Rahul-pamula",
+              "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+              "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+              "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+              "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+              "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+              "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+              "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+              "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+              "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+              "type": "User",
+              "user_view_type": "public",
+              "site_admin": false
+            }
+          ],
+          "milestone": null,
+          "comments": 2,
+          "created_at": "2026-12-19T15:44:34Z",
+          "updated_at": "2026-12-19T17:40:54Z",
+          "closed_at": null,
+          "assignee": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "The overlay shortens its motion when the system asks for less animation. `_os_prefers_reduced_motion()` reads that setting on macOS and Windows and always returns `False` on Linux (`src/localdive/overlay/theme.py:171-192`), so GNOME users who turned animations off still get the full overlay motion. GNOME stores the switch in `org.gnome.desktop.interface enable-animations`, which `gsettings get org.gnome.desktop.interface enable-animations` prints as `true` or `false`. Newer GNOME releases add a separate reduced-motion setting; it can be a follow-up once its key is confirmed in gsettings-desktop-schemas.\n\nAcceptance checks:\n- On Linux, `gsettings get org.gnome.desktop.interface enable-animations` is run with a short timeout, and the output `false` means reduced motion.\n- A missing `gsettings`, a missing schema, a non-zero exit or a timeout returns `False`, as today.\n- Tests fake `shutil.which` and `subprocess.run` for each case, so no desktop is needed.\n- `uv run pytest -q tests/overlay/test_overlay_theme.py` passes.\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "comment": {
+          "url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/comments/7870814629",
+          "html_url": "https://github.com/EschatiaLabs/localdive/issues/182#issuecomment-7870814629",
+          "issue_url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182",
+          "id": 7870814629,
+          "node_id": "IC_kwDOWTwu0s8AAAAB1SMZpQ",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "created_at": "2026-12-19T16:44:51Z",
+          "updated_at": "2026-12-19T16:44:51Z",
+          "body": "Hi, I'm interested in working on this issue. Could you assign it to me?\n\n<!-- gitpick:5861d6052e61541dfa4229669463597178eb8b6bcff05c23bb493783f414c278 -->",
+          "pin": null,
+          "reactions": {
+            "url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/comments/7870814629/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "performed_via_github_app": null,
+          "minimized": null
+        }
+      }
+    },
+    {
+      "id": "24056209298",
+      "type": "IssuesEvent",
+      "repo": "JakkulaVeerababu/ShaadiOS",
+      "created_at": "2026-12-19T06:41:04Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1",
+          "repository_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS",
+          "labels_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/labels{/name}",
+          "comments_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/comments",
+          "events_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/events",
+          "html_url": "https://github.com/JakkulaVeerababu/ShaadiOS/issues/1",
+          "id": 7117809327,
+          "node_id": "I_kwDOWWoF7c8AAAABqEEmrw",
+          "number": 1,
+          "title": "Pre-submission audit: UI/solver edge-case bugs, feature gaps & checklist",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13510880474,
+              "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
+              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
+              "name": "bug",
+              "color": "d73a4a",
+              "default": true,
+              "description": "Something isn't working",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13510880519,
+              "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+              "name": "enhancement",
+              "color": "a2eeef",
+              "default": true,
+              "description": "New feature or request",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-19T06:41:02Z",
+          "updated_at": "2026-12-19T06:41:02Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "Here is a review of edge-case bugs, high-impact improvements, and remaining submission blockers before the Winter Hacks 2026 deadline.\n\n---\n\n### 1. Bugs & Edge Cases Found in Code\n\n- [ ] **Free wheelchair seats can disappear visually on `VenueMap` (`web/src/VenueMap.tsx`)**\n  - `seatsFor()` (lines 33–48) places wheelchair markers at `idx = Math.floor(t.capacity / 2) + w` and only applies `\"wheel-empty\"` if `out[idx] === \"empty\"`.\n  - When a table is more than half full (`stay > Math.floor(t.capacity / 2)`), index `idx` is already marked `\"taken\"`, hiding remaining free wheelchair spaces on the SVG floor plan.\n  - **Suggested fix:** Track occupied vs. total wheelchair places and render remaining `\"wheel-empty\"` markers on actual `\"empty\"` seat slots.\n\n- [ ] **Walk-in guest added to an already-locked group (`backend/shaadios/service.py`, `web/src/GuestPanel.tsx`)**\n  - `GuestPanel.tsx` (line 154) shows `+ Add someone` for confirmed groups even when the party is locked to a table.\n  - `AddGuest` in `service.py` (lines 263–285) adds the new guest with `locked=False` and `table=None`, while `build_groups()` in `backend/shaadios/solver.py` (lines 59–69) still fixes the entire group to the locked members' table. If that table is already full or lacks required warmth/wheelchair spaces, the solver fails with `INFEASIBLE` (\"Locked guests already exceed a table's places\") without explaining that a walk-in caused it.\n  - **Suggested fix:** Warn or require unlocking the party when adding a walk-in to a locked group (or surface a clear explanation/remedy).\n\n- [ ] **`VenueEditor` allows `wheelchairSpaces > capacity` (`web/src/App.tsx`)**\n  - In `VenueEditor` (lines 57–62), lowering `Usable places` (`capacity`) below `wheel` does not clamp `wheel`, so submitting triggers a backend `422 invalidTable` error.\n  - **Suggested fix:** Clamp `wheel` to `Math.min(wheel, nextCapacity)` when `capacity` changes, and guard against `NaN`.\n\n- [ ] **`MemberEditor` state does not sync on external updates (`web/src/GuestEditor.tsx`)**\n  - `MemberEditor` (lines 15–17) initializes `warm`, `wheel`, `pref` via `useState` without a `useEffect` syncing to `[guest]` (unlike `VenueEditor`), so loading a newer revision while the editor is open leaves checkboxes stale.\n  - Also, `AddGuestForm` (lines 77–108) omits the optional `prefersWarmth` checkbox even though `AddGuest` in `backend/shaadios/model.py` supports it.\n\n- [ ] **`SplitDialog` hardcodes \"in pairs\" wording for odd group sizes (`web/src/GuestPanel.tsx`)**\n  - Lines 193–198 label every chunk as `\"Pair 1\"`, `\"Pair 2\"`, etc., even for odd-sized parties (e.g., 3 or 5 guests) where the final group has 1 guest.\n\n- [ ] **Live-awareness polling misses revision resets (`web/src/App.tsx`)**\n  - Line 179 checks `latest.revision > revRef.current`; using `!==` also catches resets (e.g. `scripts/seed.py --reset` returning revision to `1`).\n\n- [ ] **No macOS/Linux script for local AWS SAM + DynamoDB (`scripts/`)**\n  - `scripts/local-aws.ps1` is Windows PowerShell-only; adding a `scripts/local-aws.sh` equivalent helps macOS/Linux contributors run the SAM + DynamoDB Local flow.\n\n- [ ] **Unreviewed Hindi & Telugu translations (`web/src/usherText.ts`)**\n  - As noted in `README.md`, the `hi` and `te` strings in `web/src/usherText.ts` need a quick pass by native speakers before submission.\n\n---\n\n### 2. High-Impact Feature Improvements (Prioritized)\n\n- [ ] **Allow saving/creating an event from CSV in the UI (`web/src/ImportCheck.tsx`, `backend/shaadios/service.py`)**\n  - Currently `POST /events/{eventId}/imports/check` only validates (`saved: false`), requiring `scripts/import_csv.py --seed` to load a new wedding. Adding an \"Import & open event\" action after validation passes makes the app usable beyond the demo dataset.\n- [ ] **Add \"Export approved chart (CSV)\" and/or \"Reset demo\" in the UI**\n  - `csv_import.export()` already exists on the backend; exposing an approved CSV download (and a safe demo reset for live judging) improves usability.\n- [ ] **Deploy optional cloud stack (`infra/cloud-template.yaml`, `docs/cloud-deploy.md`)**\n  - Template passes `sam validate --lint` but hasn't been deployed to a real AWS account yet. Having a live API Gateway + Lambda + DynamoDB + Amplify URL strengthens the AWS submission.\n\n---\n\n### 3. Pre-Submission Checklist (from `docs/submission.md`)\n\n- [ ] Run at least one usability session and record findings/changes in `docs/usability-session.md`\n- [ ] Record and verify the < 3 min demo video (`docs/demo-script.md`) while signed out\n- [ ] Complete AWS Builder Center student verification & team registration checks\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "label": {
+          "id": 13510880519,
+          "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+          "name": "enhancement",
+          "color": "a2eeef",
+          "default": true,
+          "description": "New feature or request",
+          "archived_at": null,
+          "archived_by": null
+        },
+        "labels": [
+          {
+            "id": 13510880474,
+            "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
+            "name": "bug",
+            "color": "d73a4a",
+            "default": true,
+            "description": "Something isn't working",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 13510880519,
+            "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "24056209116",
+      "type": "IssuesEvent",
+      "repo": "JakkulaVeerababu/ShaadiOS",
+      "created_at": "2026-12-19T06:41:03Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1",
+          "repository_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS",
+          "labels_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/labels{/name}",
+          "comments_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/comments",
+          "events_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/events",
+          "html_url": "https://github.com/JakkulaVeerababu/ShaadiOS/issues/1",
+          "id": 7117809327,
+          "node_id": "I_kwDOWWoF7c8AAAABqEEmrw",
+          "number": 1,
+          "title": "Pre-submission audit: UI/solver edge-case bugs, feature gaps & checklist",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13510880474,
+              "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
+              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
+              "name": "bug",
+              "color": "d73a4a",
+              "default": true,
+              "description": "Something isn't working",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13510880519,
+              "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+              "name": "enhancement",
+              "color": "a2eeef",
+              "default": true,
+              "description": "New feature or request",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-19T06:41:02Z",
+          "updated_at": "2026-12-19T06:41:02Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "Here is a review of edge-case bugs, high-impact improvements, and remaining submission blockers before the Winter Hacks 2026 deadline.\n\n---\n\n### 1. Bugs & Edge Cases Found in Code\n\n- [ ] **Free wheelchair seats can disappear visually on `VenueMap` (`web/src/VenueMap.tsx`)**\n  - `seatsFor()` (lines 33–48) places wheelchair markers at `idx = Math.floor(t.capacity / 2) + w` and only applies `\"wheel-empty\"` if `out[idx] === \"empty\"`.\n  - When a table is more than half full (`stay > Math.floor(t.capacity / 2)`), index `idx` is already marked `\"taken\"`, hiding remaining free wheelchair spaces on the SVG floor plan.\n  - **Suggested fix:** Track occupied vs. total wheelchair places and render remaining `\"wheel-empty\"` markers on actual `\"empty\"` seat slots.\n\n- [ ] **Walk-in guest added to an already-locked group (`backend/shaadios/service.py`, `web/src/GuestPanel.tsx`)**\n  - `GuestPanel.tsx` (line 154) shows `+ Add someone` for confirmed groups even when the party is locked to a table.\n  - `AddGuest` in `service.py` (lines 263–285) adds the new guest with `locked=False` and `table=None`, while `build_groups()` in `backend/shaadios/solver.py` (lines 59–69) still fixes the entire group to the locked members' table. If that table is already full or lacks required warmth/wheelchair spaces, the solver fails with `INFEASIBLE` (\"Locked guests already exceed a table's places\") without explaining that a walk-in caused it.\n  - **Suggested fix:** Warn or require unlocking the party when adding a walk-in to a locked group (or surface a clear explanation/remedy).\n\n- [ ] **`VenueEditor` allows `wheelchairSpaces > capacity` (`web/src/App.tsx`)**\n  - In `VenueEditor` (lines 57–62), lowering `Usable places` (`capacity`) below `wheel` does not clamp `wheel`, so submitting triggers a backend `422 invalidTable` error.\n  - **Suggested fix:** Clamp `wheel` to `Math.min(wheel, nextCapacity)` when `capacity` changes, and guard against `NaN`.\n\n- [ ] **`MemberEditor` state does not sync on external updates (`web/src/GuestEditor.tsx`)**\n  - `MemberEditor` (lines 15–17) initializes `warm`, `wheel`, `pref` via `useState` without a `useEffect` syncing to `[guest]` (unlike `VenueEditor`), so loading a newer revision while the editor is open leaves checkboxes stale.\n  - Also, `AddGuestForm` (lines 77–108) omits the optional `prefersWarmth` checkbox even though `AddGuest` in `backend/shaadios/model.py` supports it.\n\n- [ ] **`SplitDialog` hardcodes \"in pairs\" wording for odd group sizes (`web/src/GuestPanel.tsx`)**\n  - Lines 193–198 label every chunk as `\"Pair 1\"`, `\"Pair 2\"`, etc., even for odd-sized parties (e.g., 3 or 5 guests) where the final group has 1 guest.\n\n- [ ] **Live-awareness polling misses revision resets (`web/src/App.tsx`)**\n  - Line 179 checks `latest.revision > revRef.current`; using `!==` also catches resets (e.g. `scripts/seed.py --reset` returning revision to `1`).\n\n- [ ] **No macOS/Linux script for local AWS SAM + DynamoDB (`scripts/`)**\n  - `scripts/local-aws.ps1` is Windows PowerShell-only; adding a `scripts/local-aws.sh` equivalent helps macOS/Linux contributors run the SAM + DynamoDB Local flow.\n\n- [ ] **Unreviewed Hindi & Telugu translations (`web/src/usherText.ts`)**\n  - As noted in `README.md`, the `hi` and `te` strings in `web/src/usherText.ts` need a quick pass by native speakers before submission.\n\n---\n\n### 2. High-Impact Feature Improvements (Prioritized)\n\n- [ ] **Allow saving/creating an event from CSV in the UI (`web/src/ImportCheck.tsx`, `backend/shaadios/service.py`)**\n  - Currently `POST /events/{eventId}/imports/check` only validates (`saved: false`), requiring `scripts/import_csv.py --seed` to load a new wedding. Adding an \"Import & open event\" action after validation passes makes the app usable beyond the demo dataset.\n- [ ] **Add \"Export approved chart (CSV)\" and/or \"Reset demo\" in the UI**\n  - `csv_import.export()` already exists on the backend; exposing an approved CSV download (and a safe demo reset for live judging) improves usability.\n- [ ] **Deploy optional cloud stack (`infra/cloud-template.yaml`, `docs/cloud-deploy.md`)**\n  - Template passes `sam validate --lint` but hasn't been deployed to a real AWS account yet. Having a live API Gateway + Lambda + DynamoDB + Amplify URL strengthens the AWS submission.\n\n---\n\n### 3. Pre-Submission Checklist (from `docs/submission.md`)\n\n- [ ] Run at least one usability session and record findings/changes in `docs/usability-session.md`\n- [ ] Record and verify the < 3 min demo video (`docs/demo-script.md`) while signed out\n- [ ] Complete AWS Builder Center student verification & team registration checks\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "label": {
+          "id": 13510880519,
+          "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+          "name": "enhancement",
+          "color": "a2eeef",
+          "default": true,
+          "description": "New feature or request",
+          "archived_at": null,
+          "archived_by": null
+        },
+        "labels": [
+          {
+            "id": 13510880474,
+            "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
+            "name": "bug",
+            "color": "d73a4a",
+            "default": true,
+            "description": "Something isn't working",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 13510880519,
+            "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+            "name": "enhancement",
+            "color": "a2eeef",
+            "default": true,
+            "description": "New feature or request",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "24056208957",
+      "type": "IssuesEvent",
+      "repo": "JakkulaVeerababu/ShaadiOS",
+      "created_at": "2026-12-19T06:41:03Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1",
+          "repository_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS",
+          "labels_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/labels{/name}",
+          "comments_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/comments",
+          "events_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/events",
+          "html_url": "https://github.com/JakkulaVeerababu/ShaadiOS/issues/1",
+          "id": 7117809327,
+          "node_id": "I_kwDOWWoF7c8AAAABqEEmrw",
+          "number": 1,
+          "title": "Pre-submission audit: UI/solver edge-case bugs, feature gaps & checklist",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 13510880474,
+              "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
+              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
+              "name": "bug",
+              "color": "d73a4a",
+              "default": true,
+              "description": "Something isn't working",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 13510880519,
+              "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
+              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
+              "name": "enhancement",
+              "color": "a2eeef",
+              "default": true,
+              "description": "New feature or request",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2026-12-19T06:41:02Z",
+          "updated_at": "2026-12-19T06:41:02Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "Here is a review of edge-case bugs, high-impact improvements, and remaining submission blockers before the Winter Hacks 2026 deadline.\n\n---\n\n### 1. Bugs & Edge Cases Found in Code\n\n- [ ] **Free wheelchair seats can disappear visually on `VenueMap` (`web/src/VenueMap.tsx`)**\n  - `seatsFor()` (lines 33–48) places wheelchair markers at `idx = Math.floor(t.capacity / 2) + w` and only applies `\"wheel-empty\"` if `out[idx] === \"empty\"`.\n  - When a table is more than half full (`stay > Math.floor(t.capacity / 2)`), index `idx` is already marked `\"taken\"`, hiding remaining free wheelchair spaces on the SVG floor plan.\n  - **Suggested fix:** Track occupied vs. total wheelchair places and render remaining `\"wheel-empty\"` markers on actual `\"empty\"` seat slots.\n\n- [ ] **Walk-in guest added to an already-locked group (`backend/shaadios/service.py`, `web/src/GuestPanel.tsx`)**\n  - `GuestPanel.tsx` (line 154) shows `+ Add someone` for confirmed groups even when the party is locked to a table.\n  - `AddGuest` in `service.py` (lines 263–285) adds the new guest with `locked=False` and `table=None`, while `build_groups()` in `backend/shaadios/solver.py` (lines 59–69) still fixes the entire group to the locked members' table. If that table is already full or lacks required warmth/wheelchair spaces, the solver fails with `INFEASIBLE` (\"Locked guests already exceed a table's places\") without explaining that a walk-in caused it.\n  - **Suggested fix:** Warn or require unlocking the party when adding a walk-in to a locked group (or surface a clear explanation/remedy).\n\n- [ ] **`VenueEditor` allows `wheelchairSpaces > capacity` (`web/src/App.tsx`)**\n  - In `VenueEditor` (lines 57–62), lowering `Usable places` (`capacity`) below `wheel` does not clamp `wheel`, so submitting triggers a backend `422 invalidTable` error.\n  - **Suggested fix:** Clamp `wheel` to `Math.min(wheel, nextCapacity)` when `capacity` changes, and guard against `NaN`.\n\n- [ ] **`MemberEditor` state does not sync on external updates (`web/src/GuestEditor.tsx`)**\n  - `MemberEditor` (lines 15–17) initializes `warm`, `wheel`, `pref` via `useState` without a `useEffect` syncing to `[guest]` (unlike `VenueEditor`), so loading a newer revision while the editor is open leaves checkboxes stale.\n  - Also, `AddGuestForm` (lines 77–108) omits the optional `prefersWarmth` checkbox even though `AddGuest` in `backend/shaadios/model.py` supports it.\n\n- [ ] **`SplitDialog` hardcodes \"in pairs\" wording for odd group sizes (`web/src/GuestPanel.tsx`)**\n  - Lines 193–198 label every chunk as `\"Pair 1\"`, `\"Pair 2\"`, etc., even for odd-sized parties (e.g., 3 or 5 guests) where the final group has 1 guest.\n\n- [ ] **Live-awareness polling misses revision resets (`web/src/App.tsx`)**\n  - Line 179 checks `latest.revision > revRef.current`; using `!==` also catches resets (e.g. `scripts/seed.py --reset` returning revision to `1`).\n\n- [ ] **No macOS/Linux script for local AWS SAM + DynamoDB (`scripts/`)**\n  - `scripts/local-aws.ps1` is Windows PowerShell-only; adding a `scripts/local-aws.sh` equivalent helps macOS/Linux contributors run the SAM + DynamoDB Local flow.\n\n- [ ] **Unreviewed Hindi & Telugu translations (`web/src/usherText.ts`)**\n  - As noted in `README.md`, the `hi` and `te` strings in `web/src/usherText.ts` need a quick pass by native speakers before submission.\n\n---\n\n### 2. High-Impact Feature Improvements (Prioritized)\n\n- [ ] **Allow saving/creating an event from CSV in the UI (`web/src/ImportCheck.tsx`, `backend/shaadios/service.py`)**\n  - Currently `POST /events/{eventId}/imports/check` only validates (`saved: false`), requiring `scripts/import_csv.py --seed` to load a new wedding. Adding an \"Import & open event\" action after validation passes makes the app usable beyond the demo dataset.\n- [ ] **Add \"Export approved chart (CSV)\" and/or \"Reset demo\" in the UI**\n  - `csv_import.export()` already exists on the backend; exposing an approved CSV download (and a safe demo reset for live judging) improves usability.\n- [ ] **Deploy optional cloud stack (`infra/cloud-template.yaml`, `docs/cloud-deploy.md`)**\n  - Template passes `sam validate --lint` but hasn't been deployed to a real AWS account yet. Having a live API Gateway + Lambda + DynamoDB + Amplify URL strengthens the AWS submission.\n\n---\n\n### 3. Pre-Submission Checklist (from `docs/submission.md`)\n\n- [ ] Run at least one usability session and record findings/changes in `docs/usability-session.md`\n- [ ] Record and verify the < 3 min demo video (`docs/demo-script.md`) while signed out\n- [ ] Complete AWS Builder Center student verification & team registration checks\n",
+          "reactions": {
+            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        }
+      }
+    },
     {
       "id": "23955303048",
       "type": "MemberEvent",
@@ -2095,138 +3455,11 @@
         "full_ref": "refs/heads/docs/refresh-readme",
         "pusher_type": "user"
       }
-    },
-    {
-      "id": "30297032393",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:56:48Z",
-      "payload": {
-        "repository_id": 1177502211,
-        "push_id": 54687252126,
-        "ref": "refs/heads/main",
-        "head": "0528f1b3efef0705174e4354f9d3f96a27447f44",
-        "before": "9ba39f2d317ac113eeec052a18d6c1a7063fabae"
-      }
-    },
-    {
-      "id": "30287395008",
-      "type": "DeleteEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:51:56Z",
-      "payload": {
-        "ref": "docs/full-width-and-styled-footer",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/full-width-and-styled-footer",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30283639859",
-      "type": "DeleteEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:48:42Z",
-      "payload": {
-        "ref": "feat/issue-1061-demo-mode-and-agent-guide",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feat/issue-1061-demo-mode-and-agent-guide",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30283243185",
-      "type": "CreateEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T18:46:07Z",
-      "payload": {
-        "ref": "feat/issue-1061-demo-mode-and-agent-guide",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/feat/issue-1061-demo-mode-and-agent-guide",
-        "master_branch": "main",
-        "description": "Find matching open-source issues, claim them safely, track your PR pipeline, and code with an isolated local MCP assistant.",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30283172330",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-14T17:22:21Z",
-      "payload": {
-        "repository_id": 1339909532,
-        "push_id": 54682442380,
-        "ref": "refs/heads/main",
-        "head": "68ff0173933b0233ef24467abdf565b55e32dffe",
-        "before": "cecdf2db0a6858f1e91d84219033e36ef32e1954"
-      }
-    },
-    {
-      "id": "30280406232",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/powercontext",
-      "created_at": "2026-12-14T17:03:04Z",
-      "payload": {
-        "repository_id": 1490204931,
-        "push_id": 54679620280,
-        "ref": "refs/heads/feat/oceanseek-backend-3143",
-        "head": "ca4d1f14c4933ebb61cbaa0d9855c910e40d61ba",
-        "before": "c8b2924eb56b2cdd10d7db06800e17f3c6f88d14"
-      }
-    },
-    {
-      "id": "30279811141",
-      "type": "DeleteEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:42:53Z",
-      "payload": {
-        "ref": "docs/rename-gitpick",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/rename-gitpick",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30279733662",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:42:23Z",
-      "payload": {
-        "repository_id": 1177502211,
-        "push_id": 54685256006,
-        "ref": "refs/heads/main",
-        "head": "ae0478a3f242d6e765e5bb12566c56ae5dfc7358",
-        "before": "386c8ca0792b29d0e2f431a0fdbc500ff9d40da9"
-      }
-    },
-    {
-      "id": "30274470388",
-      "type": "DeleteEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:46:27Z",
-      "payload": {
-        "ref": "docs/svg-header-and-compact-card",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/svg-header-and-compact-card",
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30273919197",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:42:51Z",
-      "payload": {
-        "repository_id": 1177502211,
-        "push_id": 54685320149,
-        "ref": "refs/heads/main",
-        "head": "fd4c16f186781b1da18032304f4884cae694ba9a",
-        "before": "ae0478a3f242d6e765e5bb12566c56ae5dfc7358"
-      }
     }
   ],
   "recentStats": {
-    "commits": 2393,
-    "prs": 637,
-    "issues": 738
+    "commits": 2394,
+    "prs": 638,
+    "issues": 739
   }
 }
