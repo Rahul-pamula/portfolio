@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T03:36:28.823Z",
+  "updatedAt": "2026-12-21T03:54:21.638Z",
   "contributions": {
-    "totalLastYear": 3515,
+    "totalLastYear": 3516,
     "days": [
       {
         "date": "2025-12-21",
@@ -1825,6 +1825,11 @@
       },
       {
         "date": "2026-12-20",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-21",
         "count": 1,
         "level": 1
       }
@@ -1858,14 +1863,191 @@
     "hireable": null,
     "bio": "AI/ML Engineer | Full Stack Developer | Android Developer | Azure Certified",
     "twitter_username": null,
-    "public_repos": 82,
+    "public_repos": 83,
     "public_gists": 0,
     "followers": 70,
-    "following": 24,
+    "following": 25,
     "created_at": "2023-12-12T15:29:11Z",
     "updated_at": "2026-12-19T06:19:28Z"
   },
   "activityFeed": [
+    {
+      "id": "30803016685",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/loom",
+      "created_at": "2026-12-19T19:01:09Z",
+      "payload": {
+        "repository_id": 1503482997,
+        "push_id": 55530497007,
+        "ref": "refs/heads/fix/models-keys-5280",
+        "head": "0b11e417ae010732f0baf207439317be6e7bbbe5",
+        "before": "9a8da7417d819051b99e2b1f867d487b26cea6fb"
+      }
+    },
+    {
+      "id": "30797739178",
+      "type": "PushEvent",
+      "repo": "Rahul-pamula/loom",
+      "created_at": "2026-12-19T18:57:35Z",
+      "payload": {
+        "repository_id": 1503482997,
+        "push_id": 55530153860,
+        "ref": "refs/heads/fix/models-keys-5280",
+        "head": "9a8da7417d819051b99e2b1f867d487b26cea6fb",
+        "before": "f06532f22935f8387b6d6fb9e632f6b298b05654"
+      }
+    },
+    {
+      "id": "24170701813",
+      "type": "PullRequestEvent",
+      "repo": "ClickHouse/loom",
+      "created_at": "2026-12-20T18:48:07Z",
+      "payload": {
+        "action": "merged",
+        "number": 5364,
+        "pull_request": {
+          "url": "https://api.github.com/repos/ClickHouse/loom/pulls/5364",
+          "id": 5927030771,
+          "number": 5364,
+          "head": {
+            "ref": "fix/models-keys-5280",
+            "sha": "0b11e417ae010732f0baf207439317be6e7bbbe5",
+            "repo": {
+              "id": 1503482997,
+              "url": "https://api.github.com/repos/Rahul-pamula/loom",
+              "name": "loom"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "c99d70bcfffccd92d09c41ef94065a2664b92fc8",
+            "repo": {
+              "id": 1410331061,
+              "url": "https://api.github.com/repos/ClickHouse/loom",
+              "name": "loom"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "24162703117",
+      "type": "ForkEvent",
+      "repo": "EschatiaLabs/localdive",
+      "created_at": "2026-12-20T16:35:58Z",
+      "payload": {
+        "action": "forked",
+        "forkee": {
+          "id": 1504590647,
+          "node_id": "R_kgDOWa47Nw",
+          "name": "localdive",
+          "full_name": "Rahul-pamula/localdive",
+          "private": false,
+          "owner": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "html_url": "https://github.com/Rahul-pamula/localdive",
+          "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.",
+          "fork": true,
+          "url": "https://api.github.com/repos/Rahul-pamula/localdive",
+          "forks_url": "https://api.github.com/repos/Rahul-pamula/localdive/forks",
+          "keys_url": "https://api.github.com/repos/Rahul-pamula/localdive/keys{/key_id}",
+          "collaborators_url": "https://api.github.com/repos/Rahul-pamula/localdive/collaborators{/collaborator}",
+          "teams_url": "https://api.github.com/repos/Rahul-pamula/localdive/teams",
+          "hooks_url": "https://api.github.com/repos/Rahul-pamula/localdive/hooks",
+          "issue_events_url": "https://api.github.com/repos/Rahul-pamula/localdive/issues/events{/number}",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/localdive/events",
+          "assignees_url": "https://api.github.com/repos/Rahul-pamula/localdive/assignees{/user}",
+          "branches_url": "https://api.github.com/repos/Rahul-pamula/localdive/branches{/branch}",
+          "tags_url": "https://api.github.com/repos/Rahul-pamula/localdive/tags",
+          "blobs_url": "https://api.github.com/repos/Rahul-pamula/localdive/git/blobs{/sha}",
+          "git_tags_url": "https://api.github.com/repos/Rahul-pamula/localdive/git/tags{/sha}",
+          "git_refs_url": "https://api.github.com/repos/Rahul-pamula/localdive/git/refs{/sha}",
+          "trees_url": "https://api.github.com/repos/Rahul-pamula/localdive/git/trees{/sha}",
+          "statuses_url": "https://api.github.com/repos/Rahul-pamula/localdive/statuses/{sha}",
+          "languages_url": "https://api.github.com/repos/Rahul-pamula/localdive/languages",
+          "stargazers_url": "https://api.github.com/repos/Rahul-pamula/localdive/stargazers",
+          "contributors_url": "https://api.github.com/repos/Rahul-pamula/localdive/contributors",
+          "subscribers_url": "https://api.github.com/repos/Rahul-pamula/localdive/subscribers",
+          "subscription_url": "https://api.github.com/repos/Rahul-pamula/localdive/subscription",
+          "commits_url": "https://api.github.com/repos/Rahul-pamula/localdive/commits{/sha}",
+          "git_commits_url": "https://api.github.com/repos/Rahul-pamula/localdive/git/commits{/sha}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/localdive/comments{/number}",
+          "issue_comment_url": "https://api.github.com/repos/Rahul-pamula/localdive/issues/comments{/number}",
+          "contents_url": "https://api.github.com/repos/Rahul-pamula/localdive/contents/{+path}",
+          "compare_url": "https://api.github.com/repos/Rahul-pamula/localdive/compare/{base}...{head}",
+          "merges_url": "https://api.github.com/repos/Rahul-pamula/localdive/merges",
+          "archive_url": "https://api.github.com/repos/Rahul-pamula/localdive/{archive_format}{/ref}",
+          "downloads_url": "https://api.github.com/repos/Rahul-pamula/localdive/downloads",
+          "issues_url": "https://api.github.com/repos/Rahul-pamula/localdive/issues{/number}",
+          "pulls_url": "https://api.github.com/repos/Rahul-pamula/localdive/pulls{/number}",
+          "milestones_url": "https://api.github.com/repos/Rahul-pamula/localdive/milestones{/number}",
+          "notifications_url": "https://api.github.com/repos/Rahul-pamula/localdive/notifications{?since,all,participating}",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/localdive/labels{/name}",
+          "releases_url": "https://api.github.com/repos/Rahul-pamula/localdive/releases{/id}",
+          "deployments_url": "https://api.github.com/repos/Rahul-pamula/localdive/deployments",
+          "created_at": "2026-12-20T16:35:58Z",
+          "updated_at": "2026-12-20T16:35:59Z",
+          "pushed_at": "2026-12-20T14:57:22Z",
+          "git_url": "git://github.com/Rahul-pamula/localdive.git",
+          "ssh_url": "git@github.com:Rahul-pamula/localdive.git",
+          "clone_url": "https://github.com/Rahul-pamula/localdive.git",
+          "svn_url": "https://github.com/Rahul-pamula/localdive",
+          "homepage": "https://localdive.info",
+          "size": 5174,
+          "stargazers_count": 0,
+          "watchers_count": 0,
+          "language": null,
+          "has_issues": false,
+          "has_projects": true,
+          "has_downloads": false,
+          "has_wiki": true,
+          "has_pages": false,
+          "has_discussions": false,
+          "forks_count": 0,
+          "mirror_url": null,
+          "archived": false,
+          "disabled": false,
+          "open_issues_count": 0,
+          "license": {
+            "key": "apache-2.0",
+            "name": "Apache License 2.0",
+            "spdx_id": "Apache-2.0",
+            "url": "https://api.github.com/licenses/apache-2.0",
+            "node_id": "MDc6TGljZW5zZTI="
+          },
+          "allow_forking": true,
+          "is_template": false,
+          "web_commit_signoff_required": false,
+          "has_pull_requests": true,
+          "pull_request_creation_policy": "all",
+          "topics": [],
+          "visibility": "public",
+          "forks": 0,
+          "open_issues": 0,
+          "watchers": 0,
+          "default_branch": "main"
+        }
+      }
+    },
     {
       "id": "24094938496",
       "type": "PullRequestEvent",
@@ -2245,7 +2427,7 @@
           "milestone": null,
           "comments": 1,
           "created_at": "2026-12-17T09:06:45Z",
-          "updated_at": "2026-12-19T16:46:21Z",
+          "updated_at": "2026-12-20T17:23:52Z",
           "closed_at": null,
           "assignee": null,
           "issue_field_values": [],
@@ -2262,11 +2444,11 @@
             "blocking": 0,
             "total_blocking": 0
           },
-          "body": "This is the list of what we want openSkydive to do next. Each item is its own issue, with a place in the code to start and a definition of done.\n\n**Want to help?** Pick one, comment on it, and read CONTRIBUTING.md. Test results from your own system are as welcome as code.\n\n## Good first issues\n\n- [x] #60\n- [x] #61\n- [x] #62\n- [x] #63\n- [ ] #64\n- [x] #65\n- [ ] #66\n- [x] #67\n- [ ] #68\n\n## Help wanted\n\nLarger pieces. Most ask for a short design comment before code.\n\n- [ ] #69\n- [ ] #70\n- [ ] #71\n- [ ] #72\n- [ ] #73\n- [ ] #74\n- [ ] #75\n- [ ] #76\n- [ ] #77\n- [ ] #78\n- [ ] #79\n- [ ] #80\n- [ ] #81\n\n## With the maintainers\n\n- Listening while the agent works (duplex voice), and vLLM-Omni support.\n- Signed and notarized installers.\n- Installing updates inside the app.\n- Smaller installers: #46.\n\nSomething missing from this list? Open a proposal, or start in Discussions → Ideas.\n\n",
+          "body": "This is the list of what we want openSkydive to do next. Each item is its own issue, with a place in the code to start and a definition of done.\n\n**Want to help?** Pick one, comment on it, and read CONTRIBUTING.md. Test results from your own system are as welcome as code.\n\n## Good first issues\n\n- [x] #60\n- [x] #61\n- [x] #62\n- [x] #63\n- [ ] #64\n- [x] #65\n- [ ] #66\n- [x] #67\n- [x] #68\n\n## Help wanted\n\nLarger pieces. Most ask for a short design comment before code.\n\n- [ ] #69\n- [ ] #70\n- [ ] #71\n- [ ] #72\n- [ ] #73\n- [ ] #74\n- [ ] #75\n- [ ] #76\n- [ ] #77\n- [ ] #78\n- [ ] #79\n- [ ] #80\n- [ ] #81\n\n## With the maintainers\n\n- Listening while the agent works (duplex voice), and vLLM-Omni support.\n- Signed and notarized installers.\n- Installing updates inside the app.\n- Smaller installers: #46.\n\nSomething missing from this list? Open a proposal, or start in Discussions → Ideas.\n\n",
           "reactions": {
             "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/reactions",
-            "total_count": 1,
-            "+1": 0,
+            "total_count": 2,
+            "+1": 1,
             "-1": 0,
             "laugh": 0,
             "hooray": 0,
@@ -2521,7 +2703,7 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [
             {
@@ -2549,8 +2731,8 @@
           "milestone": null,
           "comments": 1,
           "created_at": "2026-12-19T10:15:31Z",
-          "updated_at": "2026-12-19T16:52:26Z",
-          "closed_at": null,
+          "updated_at": "2026-12-20T18:48:08Z",
+          "closed_at": "2026-12-20T18:48:08Z",
           "assignee": {
             "login": "Rahul-pamula",
             "id": 153642358,
@@ -2601,7 +2783,7 @@
           },
           "timeline_url": "https://api.github.com/repos/ClickHouse/loom/issues/5280/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "comment": {
@@ -2931,14 +3113,14 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
-          "comments": 0,
+          "comments": 1,
           "created_at": "2026-12-19T06:41:02Z",
-          "updated_at": "2026-12-19T06:41:02Z",
-          "closed_at": null,
+          "updated_at": "2026-12-20T09:55:55Z",
+          "closed_at": "2026-12-20T09:55:55Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2969,7 +3151,7 @@
           },
           "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "label": {
@@ -3072,14 +3254,14 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
-          "comments": 0,
+          "comments": 1,
           "created_at": "2026-12-19T06:41:02Z",
-          "updated_at": "2026-12-19T06:41:02Z",
-          "closed_at": null,
+          "updated_at": "2026-12-20T09:55:55Z",
+          "closed_at": "2026-12-20T09:55:55Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -3110,7 +3292,7 @@
           },
           "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "label": {
@@ -3213,14 +3395,14 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
-          "comments": 0,
+          "comments": 1,
           "created_at": "2026-12-19T06:41:02Z",
-          "updated_at": "2026-12-19T06:41:02Z",
-          "closed_at": null,
+          "updated_at": "2026-12-20T09:55:55Z",
+          "closed_at": "2026-12-20T09:55:55Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -3251,7 +3433,7 @@
           },
           "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         }
       }
@@ -3285,180 +3467,10 @@
         },
         "action": "added"
       }
-    },
-    {
-      "id": "23866696154",
-      "type": "PullRequestReviewEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-17T17:43:42Z",
-      "payload": {
-        "review": {
-          "id": 6396847163,
-          "node_id": "PRR_kwDOT91lnM8AAAABfUgkOw",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "body": null,
-          "commit_id": "0208aa7c3e7ddb6e0f4eeebd92b4766476168f24",
-          "state": "approved",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/pull/1064#pullrequestreview-6396847163",
-          "pull_request_url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1064",
-          "_links": {
-            "html": {
-              "href": "https://github.com/Rahul-pamula/gitpick/pull/1064#pullrequestreview-6396847163"
-            },
-            "pull_request": {
-              "href": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1064"
-            }
-          },
-          "submitted_at": "2026-12-17T17:43:40Z",
-          "updated_at": "2026-12-17T17:43:41Z"
-        },
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1064",
-          "id": 5891594028,
-          "number": 1064,
-          "head": {
-            "ref": "fix/1060-stage-action-colors",
-            "sha": "0208aa7c3e7ddb6e0f4eeebd92b4766476168f24",
-            "repo": {
-              "id": 1500959310,
-              "url": "https://api.github.com/repos/srisaranyamylavarapu/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "2783de18a5be0cc4c3bcf1a075478d755f392270",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        },
-        "action": "created"
-      }
-    },
-    {
-      "id": "23863298205",
-      "type": "PullRequestReviewEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-17T17:14:39Z",
-      "payload": {
-        "review": {
-          "id": 6396325463,
-          "node_id": "PRR_kwDOT91lnM8AAAABfUAuVw",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "body": null,
-          "commit_id": "4fb17ecf29106fd62c9a4eb20b65ed78c17742f6",
-          "state": "approved",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/pull/1064#pullrequestreview-6396325463",
-          "pull_request_url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1064",
-          "_links": {
-            "html": {
-              "href": "https://github.com/Rahul-pamula/gitpick/pull/1064#pullrequestreview-6396325463"
-            },
-            "pull_request": {
-              "href": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1064"
-            }
-          },
-          "submitted_at": "2026-12-17T17:14:38Z",
-          "updated_at": "2026-12-17T17:14:38Z"
-        },
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1064",
-          "id": 5891594028,
-          "number": 1064,
-          "head": {
-            "ref": "fix/1060-stage-action-colors",
-            "sha": "0208aa7c3e7ddb6e0f4eeebd92b4766476168f24",
-            "repo": {
-              "id": 1500959310,
-              "url": "https://api.github.com/repos/srisaranyamylavarapu/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "2783de18a5be0cc4c3bcf1a075478d755f392270",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        },
-        "action": "created"
-      }
-    },
-    {
-      "id": "30319361601",
-      "type": "CreateEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:56:41Z",
-      "payload": {
-        "ref": "docs/boxed-links-and-mail",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/boxed-links-and-mail",
-        "master_branch": "main",
-        "description": null,
-        "pusher_type": "user"
-      }
-    },
-    {
-      "id": "30317443026",
-      "type": "DeleteEvent",
-      "repo": "Rahul-pamula/Rahul-pamula",
-      "created_at": "2026-12-14T17:42:25Z",
-      "payload": {
-        "ref": "docs/refresh-readme",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/docs/refresh-readme",
-        "pusher_type": "user"
-      }
     }
   ],
   "recentStats": {
-    "commits": 2394,
+    "commits": 2398,
     "prs": 638,
     "issues": 739
   }
