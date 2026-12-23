@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T05:30:11.195Z",
+  "updatedAt": "2026-12-23T04:44:28.848Z",
   "contributions": {
-    "totalLastYear": 3517,
+    "totalLastYear": 3518,
     "days": [
       {
         "date": "2025-12-21",
@@ -1835,6 +1835,11 @@
       },
       {
         "date": "2026-12-22",
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-23",
         "count": 0,
         "level": 0
       }
@@ -2432,7 +2437,7 @@
           "milestone": null,
           "comments": 1,
           "created_at": "2026-12-17T09:06:45Z",
-          "updated_at": "2026-12-20T17:23:52Z",
+          "updated_at": "2026-12-22T14:39:31Z",
           "closed_at": null,
           "assignee": null,
           "issue_field_values": [],
@@ -2449,7 +2454,7 @@
             "blocking": 0,
             "total_blocking": 0
           },
-          "body": "This is the list of what we want openSkydive to do next. Each item is its own issue, with a place in the code to start and a definition of done.\n\n**Want to help?** Pick one, comment on it, and read CONTRIBUTING.md. Test results from your own system are as welcome as code.\n\n## Good first issues\n\n- [x] #60\n- [x] #61\n- [x] #62\n- [x] #63\n- [ ] #64\n- [x] #65\n- [ ] #66\n- [x] #67\n- [x] #68\n\n## Help wanted\n\nLarger pieces. Most ask for a short design comment before code.\n\n- [ ] #69\n- [ ] #70\n- [ ] #71\n- [ ] #72\n- [ ] #73\n- [ ] #74\n- [ ] #75\n- [ ] #76\n- [ ] #77\n- [ ] #78\n- [ ] #79\n- [ ] #80\n- [ ] #81\n\n## With the maintainers\n\n- Listening while the agent works (duplex voice), and vLLM-Omni support.\n- Signed and notarized installers.\n- Installing updates inside the app.\n- Smaller installers: #46.\n\nSomething missing from this list? Open a proposal, or start in Discussions → Ideas.\n\n",
+          "body": "This is the list of what we want openSkydive to do next. Each item is its own issue, with a place in the code to start and a definition of done.\n\n**Want to help?** Pick one, comment on it, and read CONTRIBUTING.md. Test results from your own system are as welcome as code.\n\n## Good first issues\n\n- [x] #60\n- [x] #61\n- [x] #62\n- [x] #63\n- [x] #64\n- [x] #65\n- [ ] #66\n- [x] #67\n- [x] #68\n\n## Help wanted\n\nLarger pieces. Most ask for a short design comment before code.\n\n- [ ] #69\n- [ ] #70\n- [ ] #71\n- [ ] #72\n- [ ] #73\n- [ ] #74\n- [ ] #75\n- [ ] #76\n- [ ] #77\n- [ ] #78\n- [ ] #79\n- [ ] #80\n- [ ] #81\n\n## With the maintainers\n\n- Listening while the agent works (duplex voice), and vLLM-Omni support.\n- Signed and notarized installers.\n- Installing updates inside the app.\n- Smaller installers: #46.\n\nSomething missing from this list? Open a proposal, or start in Discussions → Ideas.\n\n",
           "reactions": {
             "url": "https://api.github.com/repos/ThinkFlowLab/openSkydive/issues/82/reactions",
             "total_count": 2,
@@ -2571,9 +2576,9 @@
           "locked": false,
           "assignees": [],
           "milestone": null,
-          "comments": 1,
+          "comments": 2,
           "created_at": "2026-12-19T08:21:44Z",
-          "updated_at": "2026-12-19T16:46:09Z",
+          "updated_at": "2026-12-22T08:03:56Z",
           "closed_at": null,
           "assignee": null,
           "issue_field_values": [],
@@ -3433,7 +3438,7 @@
     }
   ],
   "recentStats": {
-    "commits": 2400,
+    "commits": 2401,
     "prs": 638,
     "issues": 739
   }
