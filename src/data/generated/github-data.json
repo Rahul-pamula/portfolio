@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T04:44:28.848Z",
+  "updatedAt": "2026-12-24T04:50:08.767Z",
   "contributions": {
-    "totalLastYear": 3518,
+    "totalLastYear": 3521,
     "days": [
       {
         "date": "2025-12-21",
@@ -1840,6 +1840,11 @@
       },
       {
         "date": "2026-12-23",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-24",
         "count": 0,
         "level": 0
       }
@@ -1881,6 +1886,170 @@
     "updated_at": "2026-12-19T06:19:28Z"
   },
   "activityFeed": [
+    {
+      "id": "24614080350",
+      "type": "PullRequestEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-23T17:37:09Z",
+      "payload": {
+        "action": "merged",
+        "number": 1066,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1066",
+          "id": 6008252474,
+          "number": 1066,
+          "head": {
+            "ref": "docs/update-readme-preview",
+            "sha": "46910f2ea5b73d9b8c3694f0313709d1a7785e46",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "17bcd2dca199a29b5355757680493f36143c5265",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "24613526092",
+      "type": "PullRequestEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-23T17:32:55Z",
+      "payload": {
+        "action": "opened",
+        "number": 1066,
+        "pull_request": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1066",
+          "id": 6008252474,
+          "number": 1066,
+          "head": {
+            "ref": "docs/update-readme-preview",
+            "sha": "46910f2ea5b73d9b8c3694f0313709d1a7785e46",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          },
+          "base": {
+            "ref": "main",
+            "sha": "17bcd2dca199a29b5355757680493f36143c5265",
+            "repo": {
+              "id": 1339909532,
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+              "name": "gitpick"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "24612403897",
+      "type": "ReleaseEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2026-12-23T17:24:24Z",
+      "payload": {
+        "action": "published",
+        "release": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/releases/494959444",
+          "assets_url": "https://api.github.com/repos/Rahul-pamula/gitpick/releases/494959444/assets",
+          "upload_url": "https://uploads.github.com/repos/Rahul-pamula/gitpick/releases/494959444/assets{?name,label}",
+          "html_url": "https://github.com/Rahul-pamula/gitpick/releases/tag/prod-fe-v0.1.12",
+          "id": 494959444,
+          "author": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "node_id": "RE_kwDOT91lnM4dgHtU",
+          "tag_name": "prod-fe-v0.1.12",
+          "target_commitish": "main",
+          "name": "prod-fe-v0.1.12",
+          "draft": false,
+          "immutable": false,
+          "prerelease": false,
+          "created_at": "2026-12-19T16:33:20Z",
+          "updated_at": "2026-12-23T17:27:10Z",
+          "published_at": "2026-12-23T17:24:24Z",
+          "assets": [],
+          "tarball_url": "https://api.github.com/repos/Rahul-pamula/gitpick/tarball/prod-fe-v0.1.12",
+          "zipball_url": "https://api.github.com/repos/Rahul-pamula/gitpick/zipball/prod-fe-v0.1.12",
+          "body": "This release introduces stage-specific colors for Mission Control workflow tabs and pipeline action buttons, making it easier to distinguish Claimed, Assigned, Review, Merged, and Dropped issues at a glance. It also includes a dev-only Demo Mode (`dev:demo`) for local UI testing without backend credentials, along with restored step-by-step documentation across the GitPick Docs hub.\n\n## New Contributors\n* @adityawaghamare04 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/71\n* @saiteja00743 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/123\n* @Rudra-1509 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/124\n* @shubhambaghel34 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/498\n* @junioralcineu made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/1013\n* @srisaranyamylavarapu made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/1064",
+          "mentions_count": 6,
+          "mentions": [
+            {
+              "avatar_url": "https://avatars.githubusercontent.com/u/21123907?v=4",
+              "login": "shubhambaghel34",
+              "profile_name": "Shubham_Baghel",
+              "profile_url": "https://github.com/shubhambaghel34",
+              "avatar_user_actor": true
+            },
+            {
+              "avatar_url": "https://avatars.githubusercontent.com/u/136784743?v=4",
+              "login": "saiteja00743",
+              "profile_name": "GAJAVELLI SAI TEJA",
+              "profile_url": "https://github.com/saiteja00743",
+              "avatar_user_actor": true
+            },
+            {
+              "avatar_url": "https://avatars.githubusercontent.com/u/168374658?v=4",
+              "login": "adityawaghamare04",
+              "profile_name": "Aditya Waghamare",
+              "profile_url": "https://github.com/adityawaghamare04",
+              "avatar_user_actor": true
+            },
+            {
+              "avatar_url": "https://avatars.githubusercontent.com/u/191955248?v=4",
+              "login": "Rudra-1509",
+              "profile_name": "Rudranil Mondal",
+              "profile_url": "https://github.com/Rudra-1509",
+              "avatar_user_actor": true
+            },
+            {
+              "avatar_url": "https://avatars.githubusercontent.com/u/254868641?v=4",
+              "login": "srisaranyamylavarapu",
+              "profile_name": "Mylavarapu Sri Saranya",
+              "profile_url": "https://github.com/srisaranyamylavarapu",
+              "avatar_user_actor": true
+            },
+            {
+              "avatar_url": "https://avatars.githubusercontent.com/u/271543029?v=4",
+              "login": "junioralcineu",
+              "profile_name": "Alcineu Junior Silva dos Santos ",
+              "profile_url": "https://github.com/junioralcineu",
+              "avatar_user_actor": true
+            }
+          ],
+          "short_description_html": "<p>This release introduces stage-specific colors for Mission Control workflow tabs and pipeline action buttons, making it easier to distinguish Claimed, Assigned, Review, Merged, and Dropped issues at…</p>",
+          "is_short_description_html_truncated": true
+        }
+      }
+    },
     {
       "id": "30803016685",
       "type": "PushEvent",
@@ -2572,14 +2741,14 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
           "comments": 2,
           "created_at": "2026-12-19T08:21:44Z",
-          "updated_at": "2026-12-22T08:03:56Z",
-          "closed_at": null,
+          "updated_at": "2026-12-23T07:17:51Z",
+          "closed_at": "2026-12-23T07:17:51Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2610,7 +2779,7 @@
           },
           "timeline_url": "https://api.github.com/repos/brekkylab/backlot/issues/2026/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "comment": {
@@ -2929,14 +3098,14 @@
               "archived_by": null
             }
           ],
-          "state": "open",
+          "state": "closed",
           "locked": false,
           "assignees": [],
           "milestone": null,
           "comments": 4,
           "created_at": "2026-12-19T15:44:34Z",
-          "updated_at": "2026-12-22T01:36:32Z",
-          "closed_at": null,
+          "updated_at": "2026-12-23T21:30:06Z",
+          "closed_at": "2026-12-23T21:30:06Z",
           "assignee": null,
           "issue_field_values": [],
           "type": null,
@@ -2967,7 +3136,7 @@
           },
           "timeline_url": "https://api.github.com/repos/EschatiaLabs/localdive/issues/182/timeline",
           "performed_via_github_app": null,
-          "state_reason": null,
+          "state_reason": "completed",
           "pinned_comment": null
         },
         "comment": {
@@ -3158,288 +3327,11 @@
           }
         ]
       }
-    },
-    {
-      "id": "24056209116",
-      "type": "IssuesEvent",
-      "repo": "JakkulaVeerababu/ShaadiOS",
-      "created_at": "2026-12-19T06:41:03Z",
-      "payload": {
-        "action": "labeled",
-        "issue": {
-          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1",
-          "repository_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS",
-          "labels_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/labels{/name}",
-          "comments_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/comments",
-          "events_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/events",
-          "html_url": "https://github.com/JakkulaVeerababu/ShaadiOS/issues/1",
-          "id": 7117809327,
-          "node_id": "I_kwDOWWoF7c8AAAABqEEmrw",
-          "number": 1,
-          "title": "Pre-submission audit: UI/solver edge-case bugs, feature gaps & checklist",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13510880474,
-              "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
-              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13510880519,
-              "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
-              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
-              "name": "enhancement",
-              "color": "a2eeef",
-              "default": true,
-              "description": "New feature or request",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 1,
-          "created_at": "2026-12-19T06:41:02Z",
-          "updated_at": "2026-12-20T09:55:55Z",
-          "closed_at": "2026-12-20T09:55:55Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Here is a review of edge-case bugs, high-impact improvements, and remaining submission blockers before the Winter Hacks 2026 deadline.\n\n---\n\n### 1. Bugs & Edge Cases Found in Code\n\n- [ ] **Free wheelchair seats can disappear visually on `VenueMap` (`web/src/VenueMap.tsx`)**\n  - `seatsFor()` (lines 33–48) places wheelchair markers at `idx = Math.floor(t.capacity / 2) + w` and only applies `\"wheel-empty\"` if `out[idx] === \"empty\"`.\n  - When a table is more than half full (`stay > Math.floor(t.capacity / 2)`), index `idx` is already marked `\"taken\"`, hiding remaining free wheelchair spaces on the SVG floor plan.\n  - **Suggested fix:** Track occupied vs. total wheelchair places and render remaining `\"wheel-empty\"` markers on actual `\"empty\"` seat slots.\n\n- [ ] **Walk-in guest added to an already-locked group (`backend/shaadios/service.py`, `web/src/GuestPanel.tsx`)**\n  - `GuestPanel.tsx` (line 154) shows `+ Add someone` for confirmed groups even when the party is locked to a table.\n  - `AddGuest` in `service.py` (lines 263–285) adds the new guest with `locked=False` and `table=None`, while `build_groups()` in `backend/shaadios/solver.py` (lines 59–69) still fixes the entire group to the locked members' table. If that table is already full or lacks required warmth/wheelchair spaces, the solver fails with `INFEASIBLE` (\"Locked guests already exceed a table's places\") without explaining that a walk-in caused it.\n  - **Suggested fix:** Warn or require unlocking the party when adding a walk-in to a locked group (or surface a clear explanation/remedy).\n\n- [ ] **`VenueEditor` allows `wheelchairSpaces > capacity` (`web/src/App.tsx`)**\n  - In `VenueEditor` (lines 57–62), lowering `Usable places` (`capacity`) below `wheel` does not clamp `wheel`, so submitting triggers a backend `422 invalidTable` error.\n  - **Suggested fix:** Clamp `wheel` to `Math.min(wheel, nextCapacity)` when `capacity` changes, and guard against `NaN`.\n\n- [ ] **`MemberEditor` state does not sync on external updates (`web/src/GuestEditor.tsx`)**\n  - `MemberEditor` (lines 15–17) initializes `warm`, `wheel`, `pref` via `useState` without a `useEffect` syncing to `[guest]` (unlike `VenueEditor`), so loading a newer revision while the editor is open leaves checkboxes stale.\n  - Also, `AddGuestForm` (lines 77–108) omits the optional `prefersWarmth` checkbox even though `AddGuest` in `backend/shaadios/model.py` supports it.\n\n- [ ] **`SplitDialog` hardcodes \"in pairs\" wording for odd group sizes (`web/src/GuestPanel.tsx`)**\n  - Lines 193–198 label every chunk as `\"Pair 1\"`, `\"Pair 2\"`, etc., even for odd-sized parties (e.g., 3 or 5 guests) where the final group has 1 guest.\n\n- [ ] **Live-awareness polling misses revision resets (`web/src/App.tsx`)**\n  - Line 179 checks `latest.revision > revRef.current`; using `!==` also catches resets (e.g. `scripts/seed.py --reset` returning revision to `1`).\n\n- [ ] **No macOS/Linux script for local AWS SAM + DynamoDB (`scripts/`)**\n  - `scripts/local-aws.ps1` is Windows PowerShell-only; adding a `scripts/local-aws.sh` equivalent helps macOS/Linux contributors run the SAM + DynamoDB Local flow.\n\n- [ ] **Unreviewed Hindi & Telugu translations (`web/src/usherText.ts`)**\n  - As noted in `README.md`, the `hi` and `te` strings in `web/src/usherText.ts` need a quick pass by native speakers before submission.\n\n---\n\n### 2. High-Impact Feature Improvements (Prioritized)\n\n- [ ] **Allow saving/creating an event from CSV in the UI (`web/src/ImportCheck.tsx`, `backend/shaadios/service.py`)**\n  - Currently `POST /events/{eventId}/imports/check` only validates (`saved: false`), requiring `scripts/import_csv.py --seed` to load a new wedding. Adding an \"Import & open event\" action after validation passes makes the app usable beyond the demo dataset.\n- [ ] **Add \"Export approved chart (CSV)\" and/or \"Reset demo\" in the UI**\n  - `csv_import.export()` already exists on the backend; exposing an approved CSV download (and a safe demo reset for live judging) improves usability.\n- [ ] **Deploy optional cloud stack (`infra/cloud-template.yaml`, `docs/cloud-deploy.md`)**\n  - Template passes `sam validate --lint` but hasn't been deployed to a real AWS account yet. Having a live API Gateway + Lambda + DynamoDB + Amplify URL strengthens the AWS submission.\n\n---\n\n### 3. Pre-Submission Checklist (from `docs/submission.md`)\n\n- [ ] Run at least one usability session and record findings/changes in `docs/usability-session.md`\n- [ ] Record and verify the < 3 min demo video (`docs/demo-script.md`) while signed out\n- [ ] Complete AWS Builder Center student verification & team registration checks\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        },
-        "label": {
-          "id": 13510880519,
-          "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
-          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
-          "name": "enhancement",
-          "color": "a2eeef",
-          "default": true,
-          "description": "New feature or request",
-          "archived_at": null,
-          "archived_by": null
-        },
-        "labels": [
-          {
-            "id": 13510880474,
-            "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
-            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
-            "name": "bug",
-            "color": "d73a4a",
-            "default": true,
-            "description": "Something isn't working",
-            "archived_at": null,
-            "archived_by": null
-          },
-          {
-            "id": 13510880519,
-            "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
-            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
-            "name": "enhancement",
-            "color": "a2eeef",
-            "default": true,
-            "description": "New feature or request",
-            "archived_at": null,
-            "archived_by": null
-          }
-        ]
-      }
-    },
-    {
-      "id": "24056208957",
-      "type": "IssuesEvent",
-      "repo": "JakkulaVeerababu/ShaadiOS",
-      "created_at": "2026-12-19T06:41:03Z",
-      "payload": {
-        "action": "opened",
-        "issue": {
-          "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1",
-          "repository_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS",
-          "labels_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/labels{/name}",
-          "comments_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/comments",
-          "events_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/events",
-          "html_url": "https://github.com/JakkulaVeerababu/ShaadiOS/issues/1",
-          "id": 7117809327,
-          "node_id": "I_kwDOWWoF7c8AAAABqEEmrw",
-          "number": 1,
-          "title": "Pre-submission audit: UI/solver edge-case bugs, feature gaps & checklist",
-          "user": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "labels": [
-            {
-              "id": 13510880474,
-              "node_id": "LA_kwDOWWoF7c8AAAADJU-s2g",
-              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/bug",
-              "name": "bug",
-              "color": "d73a4a",
-              "default": true,
-              "description": "Something isn't working",
-              "archived_at": null,
-              "archived_by": null
-            },
-            {
-              "id": 13510880519,
-              "node_id": "LA_kwDOWWoF7c8AAAADJU-tBw",
-              "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/labels/enhancement",
-              "name": "enhancement",
-              "color": "a2eeef",
-              "default": true,
-              "description": "New feature or request",
-              "archived_at": null,
-              "archived_by": null
-            }
-          ],
-          "state": "closed",
-          "locked": false,
-          "assignees": [],
-          "milestone": null,
-          "comments": 1,
-          "created_at": "2026-12-19T06:41:02Z",
-          "updated_at": "2026-12-20T09:55:55Z",
-          "closed_at": "2026-12-20T09:55:55Z",
-          "assignee": null,
-          "issue_field_values": [],
-          "type": null,
-          "active_lock_reason": null,
-          "sub_issues_summary": {
-            "total": 0,
-            "completed": 0,
-            "percent_completed": 0
-          },
-          "issue_dependencies_summary": {
-            "blocked_by": 0,
-            "total_blocked_by": 0,
-            "blocking": 0,
-            "total_blocking": 0
-          },
-          "body": "Here is a review of edge-case bugs, high-impact improvements, and remaining submission blockers before the Winter Hacks 2026 deadline.\n\n---\n\n### 1. Bugs & Edge Cases Found in Code\n\n- [ ] **Free wheelchair seats can disappear visually on `VenueMap` (`web/src/VenueMap.tsx`)**\n  - `seatsFor()` (lines 33–48) places wheelchair markers at `idx = Math.floor(t.capacity / 2) + w` and only applies `\"wheel-empty\"` if `out[idx] === \"empty\"`.\n  - When a table is more than half full (`stay > Math.floor(t.capacity / 2)`), index `idx` is already marked `\"taken\"`, hiding remaining free wheelchair spaces on the SVG floor plan.\n  - **Suggested fix:** Track occupied vs. total wheelchair places and render remaining `\"wheel-empty\"` markers on actual `\"empty\"` seat slots.\n\n- [ ] **Walk-in guest added to an already-locked group (`backend/shaadios/service.py`, `web/src/GuestPanel.tsx`)**\n  - `GuestPanel.tsx` (line 154) shows `+ Add someone` for confirmed groups even when the party is locked to a table.\n  - `AddGuest` in `service.py` (lines 263–285) adds the new guest with `locked=False` and `table=None`, while `build_groups()` in `backend/shaadios/solver.py` (lines 59–69) still fixes the entire group to the locked members' table. If that table is already full or lacks required warmth/wheelchair spaces, the solver fails with `INFEASIBLE` (\"Locked guests already exceed a table's places\") without explaining that a walk-in caused it.\n  - **Suggested fix:** Warn or require unlocking the party when adding a walk-in to a locked group (or surface a clear explanation/remedy).\n\n- [ ] **`VenueEditor` allows `wheelchairSpaces > capacity` (`web/src/App.tsx`)**\n  - In `VenueEditor` (lines 57–62), lowering `Usable places` (`capacity`) below `wheel` does not clamp `wheel`, so submitting triggers a backend `422 invalidTable` error.\n  - **Suggested fix:** Clamp `wheel` to `Math.min(wheel, nextCapacity)` when `capacity` changes, and guard against `NaN`.\n\n- [ ] **`MemberEditor` state does not sync on external updates (`web/src/GuestEditor.tsx`)**\n  - `MemberEditor` (lines 15–17) initializes `warm`, `wheel`, `pref` via `useState` without a `useEffect` syncing to `[guest]` (unlike `VenueEditor`), so loading a newer revision while the editor is open leaves checkboxes stale.\n  - Also, `AddGuestForm` (lines 77–108) omits the optional `prefersWarmth` checkbox even though `AddGuest` in `backend/shaadios/model.py` supports it.\n\n- [ ] **`SplitDialog` hardcodes \"in pairs\" wording for odd group sizes (`web/src/GuestPanel.tsx`)**\n  - Lines 193–198 label every chunk as `\"Pair 1\"`, `\"Pair 2\"`, etc., even for odd-sized parties (e.g., 3 or 5 guests) where the final group has 1 guest.\n\n- [ ] **Live-awareness polling misses revision resets (`web/src/App.tsx`)**\n  - Line 179 checks `latest.revision > revRef.current`; using `!==` also catches resets (e.g. `scripts/seed.py --reset` returning revision to `1`).\n\n- [ ] **No macOS/Linux script for local AWS SAM + DynamoDB (`scripts/`)**\n  - `scripts/local-aws.ps1` is Windows PowerShell-only; adding a `scripts/local-aws.sh` equivalent helps macOS/Linux contributors run the SAM + DynamoDB Local flow.\n\n- [ ] **Unreviewed Hindi & Telugu translations (`web/src/usherText.ts`)**\n  - As noted in `README.md`, the `hi` and `te` strings in `web/src/usherText.ts` need a quick pass by native speakers before submission.\n\n---\n\n### 2. High-Impact Feature Improvements (Prioritized)\n\n- [ ] **Allow saving/creating an event from CSV in the UI (`web/src/ImportCheck.tsx`, `backend/shaadios/service.py`)**\n  - Currently `POST /events/{eventId}/imports/check` only validates (`saved: false`), requiring `scripts/import_csv.py --seed` to load a new wedding. Adding an \"Import & open event\" action after validation passes makes the app usable beyond the demo dataset.\n- [ ] **Add \"Export approved chart (CSV)\" and/or \"Reset demo\" in the UI**\n  - `csv_import.export()` already exists on the backend; exposing an approved CSV download (and a safe demo reset for live judging) improves usability.\n- [ ] **Deploy optional cloud stack (`infra/cloud-template.yaml`, `docs/cloud-deploy.md`)**\n  - Template passes `sam validate --lint` but hasn't been deployed to a real AWS account yet. Having a live API Gateway + Lambda + DynamoDB + Amplify URL strengthens the AWS submission.\n\n---\n\n### 3. Pre-Submission Checklist (from `docs/submission.md`)\n\n- [ ] Run at least one usability session and record findings/changes in `docs/usability-session.md`\n- [ ] Record and verify the < 3 min demo video (`docs/demo-script.md`) while signed out\n- [ ] Complete AWS Builder Center student verification & team registration checks\n",
-          "reactions": {
-            "url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/reactions",
-            "total_count": 0,
-            "+1": 0,
-            "-1": 0,
-            "laugh": 0,
-            "hooray": 0,
-            "confused": 0,
-            "heart": 0,
-            "rocket": 0,
-            "eyes": 0
-          },
-          "timeline_url": "https://api.github.com/repos/JakkulaVeerababu/ShaadiOS/issues/1/timeline",
-          "performed_via_github_app": null,
-          "state_reason": "completed",
-          "pinned_comment": null
-        }
-      }
-    },
-    {
-      "id": "23955303048",
-      "type": "MemberEvent",
-      "repo": "JakkulaVeerababu/ShaadiOS",
-      "created_at": "2026-12-18T10:24:40Z",
-      "payload": {
-        "member": {
-          "login": "Rahul-pamula",
-          "id": 153642358,
-          "node_id": "U_kgDOCShldg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/Rahul-pamula",
-          "html_url": "https://github.com/Rahul-pamula",
-          "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-          "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-          "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-          "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-          "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-          "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "action": "added"
-      }
     }
   ],
   "recentStats": {
-    "commits": 2401,
-    "prs": 638,
+    "commits": 2403,
+    "prs": 639,
     "issues": 739
   }
 }
