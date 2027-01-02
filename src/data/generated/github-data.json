@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T05:18:22.803Z",
+  "updatedAt": "2027-01-02T04:48:26.503Z",
   "contributions": {
-    "totalLastYear": 3509,
+    "totalLastYear": 3511,
     "days": [
       {
         "date": "2025-12-28",
@@ -1850,6 +1850,11 @@
       },
       {
         "date": "2027-01-01",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2027-01-02",
         "count": 0,
         "level": 0
       }
@@ -1891,6 +1896,612 @@
     "updated_at": "2026-12-26T07:59:59Z"
   },
   "activityFeed": [
+    {
+      "id": "25658657433",
+      "type": "IssuesEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2027-01-01T08:44:05Z",
+      "payload": {
+        "action": "opened",
+        "issue": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069",
+          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/comments",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/events",
+          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1069",
+          "id": 7426676332,
+          "node_id": "I_kwDOT91lnM8AAAABuqoWbA",
+          "number": 1069,
+          "title": "feat(web): add opt-in zero-login Live Sandbox (?demo=true) on GitHub Pages",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 11922713298,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+              "name": "type:feature",
+              "color": "1d76db",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11922713848,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+              "name": "priority:high",
+              "color": "b60205",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11927109748,
+              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+              "name": "type:frontend",
+              "color": "0075ca",
+              "default": false,
+              "description": "Frontend / UI work",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2027-01-01T08:43:55Z",
+          "updated_at": "2027-01-01T08:43:55Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Problem\n\nVisitors clicking `https://rahul-pamula.github.io/gitpick/` currently hit a **GitHub OAuth login wall** (or BYOB Supabase setup screen) before seeing Mission Control. Although `apps/web/src/mocks/demoBackend.ts` already powers local UI preview via `npm --prefix apps/web run dev:demo`, it is strictly gated behind `import.meta.env.DEV && import.meta.env.VITE_DEMO_MODE === 'true'` and stripped from production builds.\n\nAs a result, first-time visitors must either clone the repo and install Node.js 22+ or grant OAuth scopes before experiencing GitPick's core workflow.\n\n## Proposed Solution\n\nExpose an **explicit, opt-in Live Sandbox** directly on the hosted GitHub Pages app so anyone can explore Discovery and the full contribution pipeline in one click with zero login:\n\n1. **Opt-in runtime Sandbox mode (`?demo=true` / button click):**\n   - Activate sandbox mode **only** when the user explicitly visits `https://rahul-pamula.github.io/gitpick/?demo=true` (or clicks **Try Live Demo (No Login)** on `Landing.tsx`).\n   - Persist the flag in `sessionStorage` (e.g. `gitpick_sandbox_mode = 'true'`) so navigating between tabs and refreshing keeps the visitor inside the sandbox.\n   - **Strict safety boundary:** Never auto-fallback to sandbox when real Supabase fails or is unconfigured; never call `fetch()` or touch real `localStorage` OAuth tokens while in sandbox mode; lazy-load `demoBackend.ts` via dynamic `import()` so signed-in users incur zero extra bundle weight.\n   - Keep `isDemoMode()` strictly dev-only so existing dev/security contracts remain clean.\n\n2. **Update Landing hero CTAs (`apps/web/src/pages/Landing.tsx`):**\n   - Primary CTA: **Try Live Demo (No Login)** → enters the pre-populated sandbox directly.\n   - Secondary CTA: **Sign in with GitHub** → normal OAuth flow.\n   - Move **BYOB Setup** to the secondary link row below alongside **Optional MCP Setup**.\n\n3. **Polish Sandbox UX & instant payoff:**\n   - Pre-populate **Discovery** with 3–5 realistic sample issues immediately visible (without requiring the visitor to click `Scan Now` first).\n   - Keep stage transitions (`Saved → Claimed → Assigned → Review → Merged → Dropped`), **Claim This Issue**, and **Auto-claim** interactive with clear confirmation feedback (e.g., *\"Simulated in sandbox — nothing posted to GitHub\"*).\n   - Update the banner in `apps/web/src/components/Layout.tsx` to show `Live Sandbox · Sample data (no login)` with quick **Reset sample data** and **Sign in with GitHub** actions (clearing `sessionStorage` on exit).\n\n## Where to Look in the Codebase\n\n- `apps/web/src/mocks/demoBackend.ts` (existing seeded client & `sessionStorage` persistence)\n- `apps/web/src/services/supabase.ts` (client selection & strict safety guard)\n- `apps/web/src/pages/Landing.tsx` (hero CTAs around lines 276–304)\n- `apps/web/src/components/Layout.tsx` (sandbox banner & exit action)\n- `apps/web/src/mocks/demoBackend.test.ts` & `apps/web/e2e/` (unit & Playwright coverage)\n\n## Acceptance Criteria\n\n- [ ] Visiting `?demo=true` or clicking **Try Live Demo (No Login)** opens Mission Control with pre-populated Discovery and all 6 pipeline stages with zero OAuth or backend calls.\n- [ ] Refreshing or navigating across `/app/*` stays in sandbox mode; clicking **Sign in with GitHub** / **Sign out** clears sandbox mode and returns to the real auth flow.\n- [ ] Sandbox mode never activates automatically on network/Supabase errors and never reads/writes real OAuth tokens.\n- [ ] `demoBackend.ts` is lazy-loaded (not bundled eagerly into the main signed-in chunk).\n- [ ] Unit tests, Playwright E2E tests (including a fresh-incognito `?demo=true` smoke test), `lint`, `build`, and `node scripts/security-audit.js` pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        }
+      }
+    },
+    {
+      "id": "25658651964",
+      "type": "IssuesEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2027-01-01T08:43:57Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069",
+          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/comments",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/events",
+          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1069",
+          "id": 7426676332,
+          "node_id": "I_kwDOT91lnM8AAAABuqoWbA",
+          "number": 1069,
+          "title": "feat(web): add opt-in zero-login Live Sandbox (?demo=true) on GitHub Pages",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 11922713298,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+              "name": "type:feature",
+              "color": "1d76db",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11922713848,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+              "name": "priority:high",
+              "color": "b60205",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11927109748,
+              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+              "name": "type:frontend",
+              "color": "0075ca",
+              "default": false,
+              "description": "Frontend / UI work",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2027-01-01T08:43:55Z",
+          "updated_at": "2027-01-01T08:43:55Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Problem\n\nVisitors clicking `https://rahul-pamula.github.io/gitpick/` currently hit a **GitHub OAuth login wall** (or BYOB Supabase setup screen) before seeing Mission Control. Although `apps/web/src/mocks/demoBackend.ts` already powers local UI preview via `npm --prefix apps/web run dev:demo`, it is strictly gated behind `import.meta.env.DEV && import.meta.env.VITE_DEMO_MODE === 'true'` and stripped from production builds.\n\nAs a result, first-time visitors must either clone the repo and install Node.js 22+ or grant OAuth scopes before experiencing GitPick's core workflow.\n\n## Proposed Solution\n\nExpose an **explicit, opt-in Live Sandbox** directly on the hosted GitHub Pages app so anyone can explore Discovery and the full contribution pipeline in one click with zero login:\n\n1. **Opt-in runtime Sandbox mode (`?demo=true` / button click):**\n   - Activate sandbox mode **only** when the user explicitly visits `https://rahul-pamula.github.io/gitpick/?demo=true` (or clicks **Try Live Demo (No Login)** on `Landing.tsx`).\n   - Persist the flag in `sessionStorage` (e.g. `gitpick_sandbox_mode = 'true'`) so navigating between tabs and refreshing keeps the visitor inside the sandbox.\n   - **Strict safety boundary:** Never auto-fallback to sandbox when real Supabase fails or is unconfigured; never call `fetch()` or touch real `localStorage` OAuth tokens while in sandbox mode; lazy-load `demoBackend.ts` via dynamic `import()` so signed-in users incur zero extra bundle weight.\n   - Keep `isDemoMode()` strictly dev-only so existing dev/security contracts remain clean.\n\n2. **Update Landing hero CTAs (`apps/web/src/pages/Landing.tsx`):**\n   - Primary CTA: **Try Live Demo (No Login)** → enters the pre-populated sandbox directly.\n   - Secondary CTA: **Sign in with GitHub** → normal OAuth flow.\n   - Move **BYOB Setup** to the secondary link row below alongside **Optional MCP Setup**.\n\n3. **Polish Sandbox UX & instant payoff:**\n   - Pre-populate **Discovery** with 3–5 realistic sample issues immediately visible (without requiring the visitor to click `Scan Now` first).\n   - Keep stage transitions (`Saved → Claimed → Assigned → Review → Merged → Dropped`), **Claim This Issue**, and **Auto-claim** interactive with clear confirmation feedback (e.g., *\"Simulated in sandbox — nothing posted to GitHub\"*).\n   - Update the banner in `apps/web/src/components/Layout.tsx` to show `Live Sandbox · Sample data (no login)` with quick **Reset sample data** and **Sign in with GitHub** actions (clearing `sessionStorage` on exit).\n\n## Where to Look in the Codebase\n\n- `apps/web/src/mocks/demoBackend.ts` (existing seeded client & `sessionStorage` persistence)\n- `apps/web/src/services/supabase.ts` (client selection & strict safety guard)\n- `apps/web/src/pages/Landing.tsx` (hero CTAs around lines 276–304)\n- `apps/web/src/components/Layout.tsx` (sandbox banner & exit action)\n- `apps/web/src/mocks/demoBackend.test.ts` & `apps/web/e2e/` (unit & Playwright coverage)\n\n## Acceptance Criteria\n\n- [ ] Visiting `?demo=true` or clicking **Try Live Demo (No Login)** opens Mission Control with pre-populated Discovery and all 6 pipeline stages with zero OAuth or backend calls.\n- [ ] Refreshing or navigating across `/app/*` stays in sandbox mode; clicking **Sign in with GitHub** / **Sign out** clears sandbox mode and returns to the real auth flow.\n- [ ] Sandbox mode never activates automatically on network/Supabase errors and never reads/writes real OAuth tokens.\n- [ ] `demoBackend.ts` is lazy-loaded (not bundled eagerly into the main signed-in chunk).\n- [ ] Unit tests, Playwright E2E tests (including a fresh-incognito `?demo=true` smoke test), `lint`, `build`, and `node scripts/security-audit.js` pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "label": {
+          "id": 11927109748,
+          "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+          "name": "type:frontend",
+          "color": "0075ca",
+          "default": false,
+          "description": "Frontend / UI work",
+          "archived_at": null,
+          "archived_by": null
+        },
+        "labels": [
+          {
+            "id": 11922713298,
+            "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+            "name": "type:feature",
+            "color": "1d76db",
+            "default": false,
+            "description": "",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 11922713848,
+            "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+            "name": "priority:high",
+            "color": "b60205",
+            "default": false,
+            "description": "",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 11927109748,
+            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+            "name": "type:frontend",
+            "color": "0075ca",
+            "default": false,
+            "description": "Frontend / UI work",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "25658651864",
+      "type": "IssuesEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2027-01-01T08:43:57Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069",
+          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/comments",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/events",
+          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1069",
+          "id": 7426676332,
+          "node_id": "I_kwDOT91lnM8AAAABuqoWbA",
+          "number": 1069,
+          "title": "feat(web): add opt-in zero-login Live Sandbox (?demo=true) on GitHub Pages",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 11922713298,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+              "name": "type:feature",
+              "color": "1d76db",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11922713848,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+              "name": "priority:high",
+              "color": "b60205",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11927109748,
+              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+              "name": "type:frontend",
+              "color": "0075ca",
+              "default": false,
+              "description": "Frontend / UI work",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2027-01-01T08:43:55Z",
+          "updated_at": "2027-01-01T08:43:55Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Problem\n\nVisitors clicking `https://rahul-pamula.github.io/gitpick/` currently hit a **GitHub OAuth login wall** (or BYOB Supabase setup screen) before seeing Mission Control. Although `apps/web/src/mocks/demoBackend.ts` already powers local UI preview via `npm --prefix apps/web run dev:demo`, it is strictly gated behind `import.meta.env.DEV && import.meta.env.VITE_DEMO_MODE === 'true'` and stripped from production builds.\n\nAs a result, first-time visitors must either clone the repo and install Node.js 22+ or grant OAuth scopes before experiencing GitPick's core workflow.\n\n## Proposed Solution\n\nExpose an **explicit, opt-in Live Sandbox** directly on the hosted GitHub Pages app so anyone can explore Discovery and the full contribution pipeline in one click with zero login:\n\n1. **Opt-in runtime Sandbox mode (`?demo=true` / button click):**\n   - Activate sandbox mode **only** when the user explicitly visits `https://rahul-pamula.github.io/gitpick/?demo=true` (or clicks **Try Live Demo (No Login)** on `Landing.tsx`).\n   - Persist the flag in `sessionStorage` (e.g. `gitpick_sandbox_mode = 'true'`) so navigating between tabs and refreshing keeps the visitor inside the sandbox.\n   - **Strict safety boundary:** Never auto-fallback to sandbox when real Supabase fails or is unconfigured; never call `fetch()` or touch real `localStorage` OAuth tokens while in sandbox mode; lazy-load `demoBackend.ts` via dynamic `import()` so signed-in users incur zero extra bundle weight.\n   - Keep `isDemoMode()` strictly dev-only so existing dev/security contracts remain clean.\n\n2. **Update Landing hero CTAs (`apps/web/src/pages/Landing.tsx`):**\n   - Primary CTA: **Try Live Demo (No Login)** → enters the pre-populated sandbox directly.\n   - Secondary CTA: **Sign in with GitHub** → normal OAuth flow.\n   - Move **BYOB Setup** to the secondary link row below alongside **Optional MCP Setup**.\n\n3. **Polish Sandbox UX & instant payoff:**\n   - Pre-populate **Discovery** with 3–5 realistic sample issues immediately visible (without requiring the visitor to click `Scan Now` first).\n   - Keep stage transitions (`Saved → Claimed → Assigned → Review → Merged → Dropped`), **Claim This Issue**, and **Auto-claim** interactive with clear confirmation feedback (e.g., *\"Simulated in sandbox — nothing posted to GitHub\"*).\n   - Update the banner in `apps/web/src/components/Layout.tsx` to show `Live Sandbox · Sample data (no login)` with quick **Reset sample data** and **Sign in with GitHub** actions (clearing `sessionStorage` on exit).\n\n## Where to Look in the Codebase\n\n- `apps/web/src/mocks/demoBackend.ts` (existing seeded client & `sessionStorage` persistence)\n- `apps/web/src/services/supabase.ts` (client selection & strict safety guard)\n- `apps/web/src/pages/Landing.tsx` (hero CTAs around lines 276–304)\n- `apps/web/src/components/Layout.tsx` (sandbox banner & exit action)\n- `apps/web/src/mocks/demoBackend.test.ts` & `apps/web/e2e/` (unit & Playwright coverage)\n\n## Acceptance Criteria\n\n- [ ] Visiting `?demo=true` or clicking **Try Live Demo (No Login)** opens Mission Control with pre-populated Discovery and all 6 pipeline stages with zero OAuth or backend calls.\n- [ ] Refreshing or navigating across `/app/*` stays in sandbox mode; clicking **Sign in with GitHub** / **Sign out** clears sandbox mode and returns to the real auth flow.\n- [ ] Sandbox mode never activates automatically on network/Supabase errors and never reads/writes real OAuth tokens.\n- [ ] `demoBackend.ts` is lazy-loaded (not bundled eagerly into the main signed-in chunk).\n- [ ] Unit tests, Playwright E2E tests (including a fresh-incognito `?demo=true` smoke test), `lint`, `build`, and `node scripts/security-audit.js` pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "label": {
+          "id": 11927109748,
+          "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+          "name": "type:frontend",
+          "color": "0075ca",
+          "default": false,
+          "description": "Frontend / UI work",
+          "archived_at": null,
+          "archived_by": null
+        },
+        "labels": [
+          {
+            "id": 11922713298,
+            "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+            "name": "type:feature",
+            "color": "1d76db",
+            "default": false,
+            "description": "",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 11922713848,
+            "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+            "name": "priority:high",
+            "color": "b60205",
+            "default": false,
+            "description": "",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 11927109748,
+            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+            "name": "type:frontend",
+            "color": "0075ca",
+            "default": false,
+            "description": "Frontend / UI work",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "25658651754",
+      "type": "IssuesEvent",
+      "repo": "Rahul-pamula/gitpick",
+      "created_at": "2027-01-01T08:43:56Z",
+      "payload": {
+        "action": "labeled",
+        "issue": {
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069",
+          "repository_url": "https://api.github.com/repos/Rahul-pamula/gitpick",
+          "labels_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/labels{/name}",
+          "comments_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/comments",
+          "events_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/events",
+          "html_url": "https://github.com/Rahul-pamula/gitpick/issues/1069",
+          "id": 7426676332,
+          "node_id": "I_kwDOT91lnM8AAAABuqoWbA",
+          "number": 1069,
+          "title": "feat(web): add opt-in zero-login Live Sandbox (?demo=true) on GitHub Pages",
+          "user": {
+            "login": "Rahul-pamula",
+            "id": 153642358,
+            "node_id": "U_kgDOCShldg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Rahul-pamula",
+            "html_url": "https://github.com/Rahul-pamula",
+            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
+            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
+            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
+            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
+            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "labels": [
+            {
+              "id": 11922713298,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+              "name": "type:feature",
+              "color": "1d76db",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11922713848,
+              "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+              "name": "priority:high",
+              "color": "b60205",
+              "default": false,
+              "description": "",
+              "archived_at": null,
+              "archived_by": null
+            },
+            {
+              "id": 11927109748,
+              "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+              "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+              "name": "type:frontend",
+              "color": "0075ca",
+              "default": false,
+              "description": "Frontend / UI work",
+              "archived_at": null,
+              "archived_by": null
+            }
+          ],
+          "state": "open",
+          "locked": false,
+          "assignees": [],
+          "milestone": null,
+          "comments": 0,
+          "created_at": "2027-01-01T08:43:55Z",
+          "updated_at": "2027-01-01T08:43:55Z",
+          "closed_at": null,
+          "assignee": null,
+          "issue_field_values": [],
+          "type": null,
+          "active_lock_reason": null,
+          "sub_issues_summary": {
+            "total": 0,
+            "completed": 0,
+            "percent_completed": 0
+          },
+          "issue_dependencies_summary": {
+            "blocked_by": 0,
+            "total_blocked_by": 0,
+            "blocking": 0,
+            "total_blocking": 0
+          },
+          "body": "## Problem\n\nVisitors clicking `https://rahul-pamula.github.io/gitpick/` currently hit a **GitHub OAuth login wall** (or BYOB Supabase setup screen) before seeing Mission Control. Although `apps/web/src/mocks/demoBackend.ts` already powers local UI preview via `npm --prefix apps/web run dev:demo`, it is strictly gated behind `import.meta.env.DEV && import.meta.env.VITE_DEMO_MODE === 'true'` and stripped from production builds.\n\nAs a result, first-time visitors must either clone the repo and install Node.js 22+ or grant OAuth scopes before experiencing GitPick's core workflow.\n\n## Proposed Solution\n\nExpose an **explicit, opt-in Live Sandbox** directly on the hosted GitHub Pages app so anyone can explore Discovery and the full contribution pipeline in one click with zero login:\n\n1. **Opt-in runtime Sandbox mode (`?demo=true` / button click):**\n   - Activate sandbox mode **only** when the user explicitly visits `https://rahul-pamula.github.io/gitpick/?demo=true` (or clicks **Try Live Demo (No Login)** on `Landing.tsx`).\n   - Persist the flag in `sessionStorage` (e.g. `gitpick_sandbox_mode = 'true'`) so navigating between tabs and refreshing keeps the visitor inside the sandbox.\n   - **Strict safety boundary:** Never auto-fallback to sandbox when real Supabase fails or is unconfigured; never call `fetch()` or touch real `localStorage` OAuth tokens while in sandbox mode; lazy-load `demoBackend.ts` via dynamic `import()` so signed-in users incur zero extra bundle weight.\n   - Keep `isDemoMode()` strictly dev-only so existing dev/security contracts remain clean.\n\n2. **Update Landing hero CTAs (`apps/web/src/pages/Landing.tsx`):**\n   - Primary CTA: **Try Live Demo (No Login)** → enters the pre-populated sandbox directly.\n   - Secondary CTA: **Sign in with GitHub** → normal OAuth flow.\n   - Move **BYOB Setup** to the secondary link row below alongside **Optional MCP Setup**.\n\n3. **Polish Sandbox UX & instant payoff:**\n   - Pre-populate **Discovery** with 3–5 realistic sample issues immediately visible (without requiring the visitor to click `Scan Now` first).\n   - Keep stage transitions (`Saved → Claimed → Assigned → Review → Merged → Dropped`), **Claim This Issue**, and **Auto-claim** interactive with clear confirmation feedback (e.g., *\"Simulated in sandbox — nothing posted to GitHub\"*).\n   - Update the banner in `apps/web/src/components/Layout.tsx` to show `Live Sandbox · Sample data (no login)` with quick **Reset sample data** and **Sign in with GitHub** actions (clearing `sessionStorage` on exit).\n\n## Where to Look in the Codebase\n\n- `apps/web/src/mocks/demoBackend.ts` (existing seeded client & `sessionStorage` persistence)\n- `apps/web/src/services/supabase.ts` (client selection & strict safety guard)\n- `apps/web/src/pages/Landing.tsx` (hero CTAs around lines 276–304)\n- `apps/web/src/components/Layout.tsx` (sandbox banner & exit action)\n- `apps/web/src/mocks/demoBackend.test.ts` & `apps/web/e2e/` (unit & Playwright coverage)\n\n## Acceptance Criteria\n\n- [ ] Visiting `?demo=true` or clicking **Try Live Demo (No Login)** opens Mission Control with pre-populated Discovery and all 6 pipeline stages with zero OAuth or backend calls.\n- [ ] Refreshing or navigating across `/app/*` stays in sandbox mode; clicking **Sign in with GitHub** / **Sign out** clears sandbox mode and returns to the real auth flow.\n- [ ] Sandbox mode never activates automatically on network/Supabase errors and never reads/writes real OAuth tokens.\n- [ ] `demoBackend.ts` is lazy-loaded (not bundled eagerly into the main signed-in chunk).\n- [ ] Unit tests, Playwright E2E tests (including a fresh-incognito `?demo=true` smoke test), `lint`, `build`, and `node scripts/security-audit.js` pass.",
+          "reactions": {
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/reactions",
+            "total_count": 0,
+            "+1": 0,
+            "-1": 0,
+            "laugh": 0,
+            "hooray": 0,
+            "confused": 0,
+            "heart": 0,
+            "rocket": 0,
+            "eyes": 0
+          },
+          "timeline_url": "https://api.github.com/repos/Rahul-pamula/gitpick/issues/1069/timeline",
+          "performed_via_github_app": null,
+          "state_reason": null,
+          "pinned_comment": null
+        },
+        "label": {
+          "id": 11927109748,
+          "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+          "name": "type:frontend",
+          "color": "0075ca",
+          "default": false,
+          "description": "Frontend / UI work",
+          "archived_at": null,
+          "archived_by": null
+        },
+        "labels": [
+          {
+            "id": 11922713298,
+            "node_id": "LA_kwDOT91lnM8AAAACxqYq0g",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:feature",
+            "name": "type:feature",
+            "color": "1d76db",
+            "default": false,
+            "description": "",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 11922713848,
+            "node_id": "LA_kwDOT91lnM8AAAACxqYs-A",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/priority:high",
+            "name": "priority:high",
+            "color": "b60205",
+            "default": false,
+            "description": "",
+            "archived_at": null,
+            "archived_by": null
+          },
+          {
+            "id": 11927109748,
+            "node_id": "LA_kwDOT91lnM8AAAACxulAdA",
+            "url": "https://api.github.com/repos/Rahul-pamula/gitpick/labels/type:frontend",
+            "name": "type:frontend",
+            "color": "0075ca",
+            "default": false,
+            "description": "Frontend / UI work",
+            "archived_at": null,
+            "archived_by": null
+          }
+        ]
+      }
+    },
     {
       "id": "25402660002",
       "type": "IssuesEvent",
@@ -3147,168 +3758,11 @@
           }
         }
       }
-    },
-    {
-      "id": "24613526092",
-      "type": "PullRequestEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-23T17:32:55Z",
-      "payload": {
-        "action": "opened",
-        "number": 1066,
-        "pull_request": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/pulls/1066",
-          "id": 6008252474,
-          "number": 1066,
-          "head": {
-            "ref": "docs/update-readme-preview",
-            "sha": "46910f2ea5b73d9b8c3694f0313709d1a7785e46",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          },
-          "base": {
-            "ref": "main",
-            "sha": "17bcd2dca199a29b5355757680493f36143c5265",
-            "repo": {
-              "id": 1339909532,
-              "url": "https://api.github.com/repos/Rahul-pamula/gitpick",
-              "name": "gitpick"
-            }
-          }
-        }
-      }
-    },
-    {
-      "id": "24612403897",
-      "type": "ReleaseEvent",
-      "repo": "Rahul-pamula/gitpick",
-      "created_at": "2026-12-23T17:24:24Z",
-      "payload": {
-        "action": "published",
-        "release": {
-          "url": "https://api.github.com/repos/Rahul-pamula/gitpick/releases/494959444",
-          "assets_url": "https://api.github.com/repos/Rahul-pamula/gitpick/releases/494959444/assets",
-          "upload_url": "https://uploads.github.com/repos/Rahul-pamula/gitpick/releases/494959444/assets{?name,label}",
-          "html_url": "https://github.com/Rahul-pamula/gitpick/releases/tag/prod-fe-v0.1.12",
-          "id": 494959444,
-          "author": {
-            "login": "Rahul-pamula",
-            "id": 153642358,
-            "node_id": "U_kgDOCShldg",
-            "avatar_url": "https://avatars.githubusercontent.com/u/153642358?v=4",
-            "gravatar_id": "",
-            "url": "https://api.github.com/users/Rahul-pamula",
-            "html_url": "https://github.com/Rahul-pamula",
-            "followers_url": "https://api.github.com/users/Rahul-pamula/followers",
-            "following_url": "https://api.github.com/users/Rahul-pamula/following{/other_user}",
-            "gists_url": "https://api.github.com/users/Rahul-pamula/gists{/gist_id}",
-            "starred_url": "https://api.github.com/users/Rahul-pamula/starred{/owner}{/repo}",
-            "subscriptions_url": "https://api.github.com/users/Rahul-pamula/subscriptions",
-            "organizations_url": "https://api.github.com/users/Rahul-pamula/orgs",
-            "repos_url": "https://api.github.com/users/Rahul-pamula/repos",
-            "events_url": "https://api.github.com/users/Rahul-pamula/events{/privacy}",
-            "received_events_url": "https://api.github.com/users/Rahul-pamula/received_events",
-            "type": "User",
-            "user_view_type": "public",
-            "site_admin": false
-          },
-          "node_id": "RE_kwDOT91lnM4dgHtU",
-          "tag_name": "prod-fe-v0.1.12",
-          "target_commitish": "main",
-          "name": "prod-fe-v0.1.12",
-          "draft": false,
-          "immutable": false,
-          "prerelease": false,
-          "created_at": "2026-12-19T16:33:20Z",
-          "updated_at": "2026-12-23T17:27:10Z",
-          "published_at": "2026-12-23T17:24:24Z",
-          "assets": [],
-          "tarball_url": "https://api.github.com/repos/Rahul-pamula/gitpick/tarball/prod-fe-v0.1.12",
-          "zipball_url": "https://api.github.com/repos/Rahul-pamula/gitpick/zipball/prod-fe-v0.1.12",
-          "body": "This release introduces stage-specific colors for Mission Control workflow tabs and pipeline action buttons, making it easier to distinguish Claimed, Assigned, Review, Merged, and Dropped issues at a glance. It also includes a dev-only Demo Mode (`dev:demo`) for local UI testing without backend credentials, along with restored step-by-step documentation across the GitPick Docs hub.\n\n## New Contributors\n* @adityawaghamare04 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/71\n* @saiteja00743 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/123\n* @Rudra-1509 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/124\n* @shubhambaghel34 made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/498\n* @junioralcineu made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/1013\n* @srisaranyamylavarapu made their first contribution in https://github.com/Rahul-pamula/gitpick/pull/1064",
-          "mentions_count": 6,
-          "mentions": [
-            {
-              "avatar_url": "https://avatars.githubusercontent.com/u/21123907?v=4",
-              "login": "shubhambaghel34",
-              "profile_name": "Shubham_Baghel",
-              "profile_url": "https://github.com/shubhambaghel34",
-              "avatar_user_actor": true
-            },
-            {
-              "avatar_url": "https://avatars.githubusercontent.com/u/136784743?v=4",
-              "login": "saiteja00743",
-              "profile_name": "GAJAVELLI SAI TEJA",
-              "profile_url": "https://github.com/saiteja00743",
-              "avatar_user_actor": true
-            },
-            {
-              "avatar_url": "https://avatars.githubusercontent.com/u/168374658?v=4",
-              "login": "adityawaghamare04",
-              "profile_name": "Aditya Waghamare",
-              "profile_url": "https://github.com/adityawaghamare04",
-              "avatar_user_actor": true
-            },
-            {
-              "avatar_url": "https://avatars.githubusercontent.com/u/191955248?v=4",
-              "login": "Rudra-1509",
-              "profile_name": "Rudranil Mondal",
-              "profile_url": "https://github.com/Rudra-1509",
-              "avatar_user_actor": true
-            },
-            {
-              "avatar_url": "https://avatars.githubusercontent.com/u/254868641?v=4",
-              "login": "srisaranyamylavarapu",
-              "profile_name": "Mylavarapu Sri Saranya",
-              "profile_url": "https://github.com/srisaranyamylavarapu",
-              "avatar_user_actor": true
-            },
-            {
-              "avatar_url": "https://avatars.githubusercontent.com/u/271543029?v=4",
-              "login": "junioralcineu",
-              "profile_name": "Alcineu Junior Silva dos Santos ",
-              "profile_url": "https://github.com/junioralcineu",
-              "avatar_user_actor": true
-            }
-          ],
-          "short_description_html": "<p>This release introduces stage-specific colors for Mission Control workflow tabs and pipeline action buttons, making it easier to distinguish Claimed, Assigned, Review, Merged, and Dropped issues at…</p>",
-          "is_short_description_html_truncated": true
-        }
-      }
-    },
-    {
-      "id": "30803016685",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/loom",
-      "created_at": "2026-12-19T19:01:09Z",
-      "payload": {
-        "repository_id": 1503482997,
-        "push_id": 55530497007,
-        "ref": "refs/heads/fix/models-keys-5280",
-        "head": "0b11e417ae010732f0baf207439317be6e7bbbe5",
-        "before": "9a8da7417d819051b99e2b1f867d487b26cea6fb"
-      }
-    },
-    {
-      "id": "30797739178",
-      "type": "PushEvent",
-      "repo": "Rahul-pamula/loom",
-      "created_at": "2026-12-19T18:57:35Z",
-      "payload": {
-        "repository_id": 1503482997,
-        "push_id": 55530153860,
-        "ref": "refs/heads/fix/models-keys-5280",
-        "head": "9a8da7417d819051b99e2b1f867d487b26cea6fb",
-        "before": "f06532f22935f8387b6d6fb9e632f6b298b05654"
-      }
     }
   ],
   "recentStats": {
-    "commits": 2411,
+    "commits": 2413,
     "prs": 639,
-    "issues": 741
+    "issues": 742
   }
 }
